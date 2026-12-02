@@ -112,7 +112,7 @@ export function Icon({ name }: { name: IconName }) {
 }
 
 export function Logo({ size = 96 }: { size?: number }) {
-  return <img src="/icon.svg" width={size} height={size} alt="ShuleVibes" class="logo" />;
+  return <img src={`${import.meta.env.BASE_URL}icon.svg`} width={size} height={size} alt="ShuleVibes" class="logo" />;
 }
 
 export function Timer({ seconds, onEnd }: { seconds: number; onEnd: () => void }) {

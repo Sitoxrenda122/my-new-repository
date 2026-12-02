@@ -168,7 +168,7 @@ function Viewer({ id, exam, source, keyId }: { id: string; exam: Exam; source: s
         if (source === 'b') {
           const path = (await builtInPapers(exam, id))[keyId];
           if (!path) throw new Error('missing');
-          src = { url: '/' + path.replace(/^\//, '') };
+          src = { url: import.meta.env.BASE_URL + path.replace(/^\//, '') };
           setTitle(`NECTA ${examLabel(exam)} ${keyId}`);
         } else {
           const p = await getMyPaper(keyId);

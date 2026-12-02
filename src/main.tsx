@@ -22,7 +22,7 @@ async function remind() {
   if (localStorage.getItem('shulevibes.reminded') === today()) return;
   localStorage.setItem('shulevibes.reminded', today());
   const reg = await navigator.serviceWorker?.ready;
-  const opts = { body: t('reminderBody'), icon: '/icon-192.png' };
+  const opts = { body: t('reminderBody'), icon: `${import.meta.env.BASE_URL}icon-192.png` };
   if (reg) reg.showNotification(t('reminderTitle'), opts);
   else new Notification(t('reminderTitle'), opts);
 }

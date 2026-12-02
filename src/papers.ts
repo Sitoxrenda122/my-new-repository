@@ -40,7 +40,7 @@ export function resetPapersCache() {
 export async function builtInPapers(exam: Exam, subject: string): Promise<Record<string, string>> {
   if (!catalog) {
     try {
-      const res = await fetch('/papers/index.json');
+      const res = await fetch(`${import.meta.env.BASE_URL}papers/index.json`);
       catalog = res.ok ? await res.json() : {};
     } catch {
       catalog = {};
