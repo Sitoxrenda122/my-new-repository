@@ -3,16 +3,18 @@ import { registerSW } from 'virtual:pwa-register';
 import { App } from './app';
 import { getState, today } from './store';
 import { t } from './i18n';
+import { isNative } from './native';
 import './styles.css';
 
 render(<App />, document.getElementById('app')!);
 
-registerSW({ immediate: true });
+// The APK ships its files inside the app, so the offline service worker is only for the web version.
+if (!isNative) registerSW({ immediate: true });
 
 // Evening reminder: if notifications are on and the learner hasn't studied today.
 async function remind() {
   const s = getState();
-  if (!s.user || !s.notify || s.lastStudyDay === today()) return;
+  if (isNative || !s.user || !s.notify || s.lastStudyDay === today()) return;
   if (new Date().getHours() < 17) return;
   if (!('Notification' in window) || Notification.permission !== 'granted') return;
   if (localStorage.getItem('shulevibes.reminded') === today()) return;

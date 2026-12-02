@@ -3,6 +3,7 @@ import { getState, logOut, setState } from '../store';
 import { PACKS, orderedSubjects, subjectName, subjectProgress } from '../content';
 import { Bar, Header, Row, go } from '../components/ui';
 import { AccountForm } from './Onboarding';
+import { disableNativeReminder, enableNativeReminder, isNative } from '../native';
 
 export function Profile({ route }: { route: string[] }) {
   const s = getState();
@@ -12,7 +13,20 @@ export function Profile({ route }: { route: string[] }) {
   const initials = u.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
   const subjects = orderedSubjects().filter((id) => u.subjects.includes(id) && PACKS[id]);
 
+  // Re-schedule the Android reminder so its text follows the new language.
+  const setLang = (lang: 'en' | 'sw') => {
+    setState({ lang });
+    if (isNative && s.notify) enableNativeReminder().catch(() => {});
+  };
+
   const toggleNotify = async () => {
+    if (isNative) {
+      if (s.notify) {
+        await disableNativeReminder();
+        return setState({ notify: false });
+      }
+      return (await enableNativeReminder()) ? setState({ notify: true }) : alert(t('notifyBlocked'));
+    }
     if (s.notify) return setState({ notify: false });
     if (!('Notification' in window)) return alert(t('notifyBlocked'));
     const perm = await Notification.requestPermission();
@@ -57,10 +71,10 @@ export function Profile({ route }: { route: string[] }) {
           title={t('language')}
           right={
             <span class="seg">
-              <button class={s.lang === 'en' ? 'on' : ''} aria-pressed={s.lang === 'en'} onClick={() => setState({ lang: 'en' })}>
+              <button class={s.lang === 'en' ? 'on' : ''} aria-pressed={s.lang === 'en'} onClick={() => setLang('en')}>
                 EN
               </button>
-              <button class={s.lang === 'sw' ? 'on' : ''} aria-pressed={s.lang === 'sw'} onClick={() => setState({ lang: 'sw' })}>
+              <button class={s.lang === 'sw' ? 'on' : ''} aria-pressed={s.lang === 'sw'} onClick={() => setLang('sw')}>
                 SW
               </button>
             </span>
@@ -75,6 +89,7 @@ export function Profile({ route }: { route: string[] }) {
           title={t('logOut')}
           onClick={() => {
             if (confirm(t('logOutConfirm'))) {
+              if (isNative) disableNativeReminder().catch(() => {});
               logOut();
               location.hash = '';
             }

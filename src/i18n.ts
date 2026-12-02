@@ -95,6 +95,7 @@ const en = {
   free: 'ShuleVibes is 100% free. Everything is open to everyone.',
   reminderTitle: 'ShuleVibes',
   reminderBody: "You haven't studied today. Soma kijanja - 10 minutes is enough!",
+  reminderDaily: 'Time to study! Soma kijanja - 10 minutes is enough.',
   offlineReady: 'Ready to use offline',
   minutes: 'min',
 };
@@ -192,6 +193,7 @@ const sw: typeof en = {
   free: 'ShuleVibes ni bure 100%. Kila kitu kiko wazi kwa kila mtu.',
   reminderTitle: 'ShuleVibes',
   reminderBody: 'Hujasoma leo. Soma kijanja - dakika 10 zinatosha!',
+  reminderDaily: 'Wakati wa kusoma! Soma kijanja - dakika 10 zinatosha.',
   offlineReady: 'Tayari kutumika bila intaneti',
   minutes: 'dak',
 };

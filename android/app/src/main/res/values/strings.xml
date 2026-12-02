@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ShuleVibes</string>
+    <string name="title_activity_main">ShuleVibes</string>
+    <string name="package_name">tz.shulevibes.app</string>
+    <string name="custom_url_scheme">tz.shulevibes.app</string>
+</resources>
