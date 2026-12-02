@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'preact/hooks';
 import { t } from '../i18n';
 import { getState, markCardSeen, markNoteRead, setState } from '../store';
-import { PACKS, PAPER_YEARS, loadPapers, orderedSubjects, subjectName, subjectProgress } from '../content';
+import { PACKS, orderedSubjects, subjectName, subjectProgress } from '../content';
+import { Papers } from './Papers';
 import { Bar, Header, Row, go } from '../components/ui';
 
 export function Study({ route }: { route: string[] }) {
@@ -10,7 +11,7 @@ export function Study({ route }: { route: string[] }) {
   if (kind === 'notes' && arg != null) return <NotePage id={id} topic={Number(arg)} />;
   if (kind === 'notes') return <NotesList id={id} />;
   if (kind === 'cards') return <Flashcards id={id} />;
-  if (kind === 'papers') return <Papers id={id} />;
+  if (kind === 'papers') return <Papers id={id} rest={route.slice(3)} />;
   return <Subject id={id} />;
 }
 
@@ -148,29 +149,6 @@ function Flashcards({ id }: { id: string }) {
         >
           {flipped ? t('gotIt') : t('next')}
         </button>
-      </div>
-    </main>
-  );
-}
-
-function Papers({ id }: { id: string }) {
-  const [papers, setPapers] = useState<Record<string, string> | null>(null);
-  useEffect(() => {
-    loadPapers().then((all) => setPapers(all[id] ?? {}));
-    if (PACKS[id]) setState({ last: { subject: id, kind: 'papers' } });
-  }, [id]);
-  return (
-    <main class="page">
-      <Header title={`${t('pastPapers')} · ${subjectName(id)}`} back />
-      <div class="list">
-        {PAPER_YEARS.map((y) => {
-          const url = papers?.[String(y)];
-          return url ? (
-            <Row icon="paper" title={`NECTA ${y}`} onClick={() => window.open('/' + url.replace(/^\//, ''), '_blank')} />
-          ) : (
-            <Row icon="paper" title={`NECTA ${y}`} sub={t('notAdded')} muted />
-          );
-        })}
       </div>
     </main>
   );

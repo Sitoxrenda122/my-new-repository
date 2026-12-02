@@ -31,6 +31,7 @@ export type State = {
   last: Last | null;
   notify: boolean;
   lastStudyDay: string | null;
+  theme: 'auto' | 'light' | 'dark';
 };
 
 const KEY = 'shulevibes.v1';
@@ -44,6 +45,7 @@ const fresh = (lang: Lang = 'en'): State => ({
   last: null,
   notify: false,
   lastStudyDay: null,
+  theme: 'auto',
 });
 
 function load(): State {
@@ -83,8 +85,55 @@ export function markStudied() {
   if (state.lastStudyDay !== today()) setState({ lastStudyDay: today() });
 }
 
+// Progress of logged-out accounts, kept on this phone by email so signing back in restores it.
+const SAVED = 'shulevibes.saved';
+type Saved = Pick<State, 'notesRead' | 'cardsSeen' | 'results' | 'last'>;
+const emailKey = (e: string) => e.trim().toLowerCase();
+
+function readSaved(): Record<string, Saved> {
+  try {
+    return JSON.parse(localStorage.getItem(SAVED) || '{}');
+  } catch {
+    return {};
+  }
+}
+function writeSaved(all: Record<string, Saved>) {
+  try {
+    localStorage.setItem(SAVED, JSON.stringify(all));
+  } catch {
+    /* ignore */
+  }
+}
+
+/** Log out but keep this account's progress on the phone. */
 export function logOut() {
-  setState(fresh(state.lang));
+  if (state.user) {
+    const all = readSaved();
+    all[emailKey(state.user.email)] = { notesRead: state.notesRead, cardsSeen: state.cardsSeen, results: state.results, last: state.last };
+    writeSaved(all);
+  }
+  setState({ ...fresh(state.lang), theme: state.theme });
+}
+
+/** Delete the account and all its progress from this phone. */
+export function deleteAccount() {
+  if (state.user) {
+    const all = readSaved();
+    delete all[emailKey(state.user.email)];
+    writeSaved(all);
+  }
+  setState({ ...fresh(state.lang), theme: state.theme });
+}
+
+/** Sign up / sign back in: restores saved progress when the email was used on this phone before. */
+export function signIn(user: User) {
+  const all = readSaved();
+  const prev = all[emailKey(user.email)];
+  if (prev) {
+    delete all[emailKey(user.email)];
+    writeSaved(all);
+  }
+  setState({ user, ...(prev ?? {}) });
 }
 
 function addUnique(list: number[] | undefined, n: number) {

@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { CLASSES, t } from '../i18n';
-import { getState, setState, type User } from '../store';
+import { getState, setState, signIn, type User } from '../store';
 import { SUBJECTS } from '../content';
 import { Header, Icon, Logo, go } from '../components/ui';
 
@@ -73,9 +73,10 @@ export function AccountForm(props: { initial?: User; title: string; submitLabel:
     e.preventDefault();
     setTried(true);
     if (!valid) return;
-    setState({
-      user: { name: f.name.trim(), school: f.school.trim(), cls: f.cls, email: f.email.trim(), subjects },
-    });
+    const user = { name: f.name.trim(), school: f.school.trim(), cls: f.cls, email: f.email.trim(), subjects };
+    // New sign-up may be a returning learner: restore their saved progress. Editing the profile just updates it.
+    if (props.initial) setState({ user });
+    else signIn(user);
     props.onDone();
   };
 

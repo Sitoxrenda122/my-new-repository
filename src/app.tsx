@@ -36,7 +36,9 @@ export function App() {
           <div class="tabs-inner">
             {TABS.map((x) => (
               <button class={`tab ${tab === x.id ? 'active' : ''}`} aria-current={tab === x.id ? 'page' : undefined} onClick={() => go(x.id)}>
-                <Icon name={x.icon} />
+                <span class="tab-pill">
+                  <Icon name={x.icon} />
+                </span>
                 {x.label()}
               </button>
             ))}

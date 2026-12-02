@@ -4,8 +4,10 @@ import { App } from './app';
 import { getState, today } from './store';
 import { t } from './i18n';
 import { isNative } from './native';
+import { initTheme } from './theme';
 import './styles.css';
 
+initTheme(); // before first paint, so dark mode never flashes light
 render(<App />, document.getElementById('app')!);
 
 // The APK ships its files inside the app, so the offline service worker is only for the web version.

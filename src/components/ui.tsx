@@ -54,6 +54,7 @@ export function Row(props: {
   icon?: IconName;
   onClick?: () => void;
   muted?: boolean;
+  danger?: boolean;
 }) {
   const inner = (
     <>
@@ -70,7 +71,7 @@ export function Row(props: {
     </>
   );
   return props.onClick ? (
-    <button class={`row ${props.muted ? 'muted' : ''}`} onClick={props.onClick}>
+    <button class={`row ${props.muted ? 'muted' : ''} ${props.danger ? 'danger' : ''}`} onClick={props.onClick}>
       {inner}
     </button>
   ) : (
@@ -79,7 +80,7 @@ export function Row(props: {
 }
 
 export type IconName =
-  | 'home' | 'book' | 'pencil' | 'user' | 'back' | 'chevron' | 'paper' | 'notes' | 'cards' | 'clock' | 'check';
+  | 'home' | 'book' | 'pencil' | 'user' | 'back' | 'chevron' | 'paper' | 'notes' | 'cards' | 'clock' | 'check' | 'logout' | 'gear' | 'trash' | 'moon' | 'bell' | 'globe' | 'broom';
 
 const paths: Record<IconName, string> = {
   home: 'M3 11 12 3l9 8M5 9.5V21h5v-6h4v6h5V9.5',
@@ -93,6 +94,13 @@ const paths: Record<IconName, string> = {
   cards: 'M4 7h12v13H4zM8 4h12v13',
   clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',
   check: 'M5 12.5l4.5 4.5L19 7',
+  logout: 'M14 4H6v16h8M10 12h11M17 8l4 4-4 4',
+  gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z',
+  trash: 'M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3',
+  moon: 'M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z',
+  bell: 'M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4',
+  globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z',
+  broom: 'M14 4l6 6M17 7l-7 7M6 12l6 6-3 3H3v-6z',
 };
 
 export function Icon({ name }: { name: IconName }) {

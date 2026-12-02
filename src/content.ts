@@ -85,17 +85,3 @@ export function necta(percent: number): string {
   if (percent >= 30) return 'D';
   return 'F';
 }
-
-export const PAPER_YEARS = Array.from({ length: 12 }, (_, i) => 2026 - i);
-
-let papersCache: Record<string, Record<string, string>> | null = null;
-export async function loadPapers(): Promise<Record<string, Record<string, string>>> {
-  if (papersCache) return papersCache;
-  try {
-    const res = await fetch('/papers/index.json');
-    papersCache = res.ok ? await res.json() : {};
-  } catch {
-    papersCache = {};
-  }
-  return papersCache!;
-}
