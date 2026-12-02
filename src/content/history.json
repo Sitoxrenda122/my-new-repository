@@ -1,0 +1,225 @@
+{
+  "id": "history",
+  "name": { "en": "History", "sw": "Historia" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Sources and Importance of History",
+      "points": [
+        "History is the study of past human activities and how they shaped the present.",
+        "Oral traditions pass history from one generation to another through stories, songs, proverbs and legends.",
+        "Archaeology studies the past through material remains such as tools, bones, pottery and buildings.",
+        "Written records include books, diaries, letters, newspapers and official documents.",
+        "Museums and archives store historical objects and documents for study.",
+        "Historical sites in Tanzania include Olduvai Gorge, Kilwa Kisiwani and Isimila.",
+        "Oral traditions can be distorted or exaggerated as they are passed on over time.",
+        "History helps us understand our identity, learn from past mistakes and plan for the future."
+      ]
+    },
+    {
+      "topic": "Evolution of Man and Technology",
+      "points": [
+        "Human evolution is the gradual biological change of man from ape-like ancestors to modern man.",
+        "Olduvai Gorge in northern Tanzania is one of the most important sites for the study of early man.",
+        "Mary Leakey discovered the skull of Zinjanthropus at Olduvai Gorge in 1959.",
+        "The main stages of evolution taught include Homo habilis, Homo erectus and Homo sapiens.",
+        "Homo habilis means 'handy man' because he made simple stone tools.",
+        "The Stone Age is divided into the Early, Middle and Late Stone Age.",
+        "The discovery and control of fire gave warmth, protection from animals and a way to cook food.",
+        "The use of iron improved farming, hunting and warfare, leading to larger settled communities."
+      ]
+    },
+    {
+      "topic": "Social and Economic Systems in Pre-colonial Africa",
+      "points": [
+        "Pre-colonial African societies had different modes of production such as communalism, slavery and feudalism.",
+        "Under communalism, the means of production were owned collectively and produce was shared.",
+        "Feudalism was based on land ownership, where landlords controlled land and peasants worked it.",
+        "Ntemi was a system of chiefdom-based rule among the Nyamwezi and Sukuma.",
+        "Nyarubanja was a feudal land system found in Buhaya, in north-western Tanzania.",
+        "Long-distance trade connected the interior of East Africa with the coast in the nineteenth century.",
+        "The Nyamwezi, Yao and Kamba were important groups in long-distance trade.",
+        "Major trade goods from the interior were ivory and slaves, exchanged for cloth, beads and guns."
+      ]
+    },
+    {
+      "topic": "Colonial Conquest and African Resistance",
+      "points": [
+        "The Berlin Conference of 1884–1885 laid down rules for the European partition of Africa.",
+        "Carl Peters signed treaties with local chiefs that helped Germany claim Tanganyika.",
+        "Tanganyika became part of German East Africa.",
+        "The Abushiri resistance on the coast (1888–1889) opposed the German East Africa Company.",
+        "Chief Mkwawa led the Hehe in strong resistance against German rule.",
+        "The Maji Maji war (1905–1907) was a major uprising against German rule in southern Tanganyika.",
+        "Kinjikitile Ngwale gave fighters 'maji' (water) which he claimed would turn German bullets into water.",
+        "Causes of Maji Maji included forced cotton growing, harsh taxation and brutal treatment by German agents.",
+        "Resistance failed mainly because of the Germans' superior weapons and the disunity of African societies."
+      ]
+    },
+    {
+      "topic": "Colonial Economy and Administration",
+      "points": [
+        "Colonial economies were set up to produce raw materials for European industries.",
+        "Cash crops in Tanganyika included sisal, cotton, coffee and tea.",
+        "Colonial taxes, such as the hut tax, forced Africans to work for wages or grow cash crops.",
+        "Transport systems like railways were built mainly to carry raw materials to the ports.",
+        "The Germans used direct rule through officials called akidas and jumbes.",
+        "After the First World War, Tanganyika was placed under British rule as a League of Nations mandate.",
+        "After the Second World War, Tanganyika became a United Nations trust territory under Britain.",
+        "The British used indirect rule, governing through local chiefs."
+      ]
+    },
+    {
+      "topic": "Nationalism, Independence and Post-independence Tanzania",
+      "points": [
+        "The Tanganyika African National Union (TANU) was formed on 7 July 1954 under Julius Nyerere.",
+        "Tanganyika gained independence peacefully on 9 December 1961.",
+        "Tanganyika became a republic on 9 December 1962 with Julius Nyerere as President.",
+        "The Zanzibar Revolution took place on 12 January 1964.",
+        "Tanganyika and Zanzibar united on 26 April 1964 to form the United Republic of Tanzania.",
+        "The Arusha Declaration of 1967 introduced the policy of Socialism and Self-Reliance (Ujamaa).",
+        "Chama Cha Mapinduzi (CCM) was formed in 1977 by merging TANU and the Afro-Shirazi Party.",
+        "Tanzania reintroduced multiparty politics in 1992."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Date of Tanganyika's independence", "a": "9 December 1961" },
+    { "q": "Date of the Union of Tanganyika and Zanzibar", "a": "26 April 1964" },
+    { "q": "Year of the Arusha Declaration", "a": "1967" },
+    { "q": "Years of the Maji Maji war", "a": "1905–1907" },
+    { "q": "Date TANU was formed", "a": "7 July 1954" },
+    { "q": "Date of the Zanzibar Revolution", "a": "12 January 1964" },
+    { "q": "Spiritual leader of the Maji Maji war", "a": "Kinjikitile Ngwale" },
+    { "q": "Hehe chief who resisted German rule", "a": "Chief Mkwawa" },
+    { "q": "Conference that set rules for partitioning Africa", "a": "Berlin Conference, 1884–1885" },
+    { "q": "Site where Zinjanthropus was discovered", "a": "Olduvai Gorge" },
+    { "q": "Archaeologist who discovered Zinjanthropus in 1959", "a": "Mary Leakey" },
+    { "q": "First President of Tanganyika and Tanzania", "a": "Julius Kambarage Nyerere" },
+    { "q": "Party formed in 1977 from TANU and ASP", "a": "Chama Cha Mapinduzi (CCM)" },
+    { "q": "Ujamaa", "a": "Tanzanian policy of socialism and self-reliance" },
+    { "q": "Archaeology", "a": "Study of the past through material remains" }
+  ],
+  "questions": [
+    {
+      "q": "Tanganyika attained her independence on:",
+      "options": ["9 December 1961", "26 April 1964", "12 January 1964", "7 July 1954"],
+      "answer": 0,
+      "explain": "Tanganyika became independent from Britain on 9 December 1961."
+    },
+    {
+      "q": "The United Republic of Tanzania was formed on:",
+      "options": ["9 December 1962", "26 April 1964", "5 February 1967", "12 January 1964"],
+      "answer": 1,
+      "explain": "Tanganyika and Zanzibar united on 26 April 1964."
+    },
+    {
+      "q": "The Maji Maji war was fought against:",
+      "options": ["The British", "The Portuguese", "The Germans", "The Arabs"],
+      "answer": 2,
+      "explain": "Maji Maji (1905–1907) was an uprising against German colonial rule."
+    },
+    {
+      "q": "Which policy did the Arusha Declaration of 1967 introduce?",
+      "options": ["Indirect rule", "Multiparty democracy", "Structural adjustment", "Socialism and Self-Reliance"],
+      "answer": 3,
+      "explain": "The Arusha Declaration introduced Ujamaa, the policy of Socialism and Self-Reliance."
+    },
+    {
+      "q": "Who gave Maji Maji fighters water believed to protect them from bullets?",
+      "options": ["Kinjikitile Ngwale", "Chief Mkwawa", "Abushiri", "Carl Peters"],
+      "answer": 0,
+      "explain": "Kinjikitile Ngwale gave out 'maji' that he claimed would turn bullets into water."
+    },
+    {
+      "q": "The skull of Zinjanthropus was discovered at:",
+      "options": ["Isimila", "Olduvai Gorge", "Kilwa Kisiwani", "Engaruka"],
+      "answer": 1,
+      "explain": "Mary Leakey discovered Zinjanthropus at Olduvai Gorge in 1959."
+    },
+    {
+      "q": "The political party that led Tanganyika to independence was:",
+      "options": ["CCM", "ASP", "TANU", "TAA"],
+      "answer": 2,
+      "explain": "TANU, formed in 1954, led the struggle for Tanganyika's independence."
+    },
+    {
+      "q": "The Berlin Conference of 1884–1885 was held to:",
+      "options": ["Abolish the slave trade", "Grant independence to African states", "Form the League of Nations", "Set rules for the partition of Africa"],
+      "answer": 3,
+      "explain": "European powers met in Berlin to agree on rules for dividing Africa."
+    },
+    {
+      "q": "Which of the following is an example of a written source of history?",
+      "options": ["A diary", "A legend", "A stone tool", "A song"],
+      "answer": 0,
+      "explain": "A diary is a written record, while legends and songs are oral and tools are archaeological."
+    },
+    {
+      "q": "Chief Mkwawa led the resistance of which people against the Germans?",
+      "options": ["Nyamwezi", "Hehe", "Chagga", "Yao"],
+      "answer": 1,
+      "explain": "Chief Mkwawa led the Hehe in their resistance to German rule."
+    },
+    {
+      "q": "After the First World War, Tanganyika became a mandate territory of the League of Nations under:",
+      "options": ["Germany", "France", "Britain", "Belgium"],
+      "answer": 2,
+      "explain": "Britain took over Tanganyika as a League of Nations mandate after Germany's defeat."
+    },
+    {
+      "q": "Chama Cha Mapinduzi (CCM) was formed in 1977 by merging:",
+      "options": ["TANU and UTP", "ASP and ZNP", "TAA and TANU", "TANU and ASP"],
+      "answer": 3,
+      "explain": "CCM was formed by merging TANU of Tanganyika and the Afro-Shirazi Party of Zanzibar."
+    },
+    {
+      "q": "The Zanzibar Revolution took place on:",
+      "options": ["12 January 1964", "9 December 1961", "26 April 1964", "7 July 1954"],
+      "answer": 0,
+      "explain": "The Zanzibar Revolution occurred on 12 January 1964."
+    },
+    {
+      "q": "Which early man is known as the 'handy man' for making simple stone tools?",
+      "options": ["Homo sapiens", "Homo habilis", "Homo erectus", "Zinjanthropus"],
+      "answer": 1,
+      "explain": "Homo habilis means 'handy man' because he made simple tools."
+    },
+    {
+      "q": "Which colonial administrative system governed through local chiefs?",
+      "options": ["Direct rule", "Assimilation", "Indirect rule", "Association"],
+      "answer": 2,
+      "explain": "Under indirect rule the British used traditional chiefs to govern the people."
+    },
+    {
+      "q": "The main goods from the interior during the long-distance trade were:",
+      "options": ["Cloth and beads", "Guns and gunpowder", "Coffee and tea", "Ivory and slaves"],
+      "answer": 3,
+      "explain": "Ivory and slaves were carried from the interior to the coast for exchange."
+    },
+    {
+      "q": "Which of these was a major cause of the Maji Maji war?",
+      "options": ["Forced cotton growing", "The Arusha Declaration", "The Second World War", "The building of the TAZARA railway"],
+      "answer": 0,
+      "explain": "Africans were forced to grow cotton under harsh conditions, which caused deep anger."
+    },
+    {
+      "q": "Under German rule, local administrators who worked for the colonial government were called:",
+      "options": ["Ntemi", "Akidas and jumbes", "Native Authorities", "Regional Commissioners"],
+      "answer": 1,
+      "explain": "The Germans used akidas and jumbes to carry out direct rule."
+    },
+    {
+      "q": "Nyarubanja was a feudal land system found among the:",
+      "options": ["Nyamwezi", "Chagga", "Haya", "Makonde"],
+      "answer": 2,
+      "explain": "Nyarubanja was a feudal land tenure system in Buhaya."
+    },
+    {
+      "q": "Tanzania reintroduced multiparty politics in:",
+      "options": ["1965", "1977", "1985", "1992"],
+      "answer": 3,
+      "explain": "Multiparty politics was reintroduced in Tanzania in 1992."
+    }
+  ]
+}

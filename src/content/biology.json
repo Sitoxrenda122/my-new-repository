@@ -1,0 +1,126 @@
+{
+  "id": "biology",
+  "name": { "en": "Biology", "sw": "Biolojia" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Cell Structure and Organisation",
+      "points": [
+        "The cell is the basic structural and functional unit of all living things.",
+        "The nucleus controls the activities of the cell and contains the genetic material (DNA).",
+        "The cell membrane is selectively permeable: it controls what enters and leaves the cell.",
+        "Mitochondria are the sites of aerobic respiration, where energy is released from food.",
+        "Ribosomes are the sites of protein synthesis.",
+        "Plant cells have a cellulose cell wall, chloroplasts and a large permanent vacuole; animal cells lack these.",
+        "Chloroplasts contain chlorophyll, which traps light energy for photosynthesis.",
+        "Levels of organisation: cell → tissue → organ → organ system → organism."
+      ]
+    },
+    {
+      "topic": "Classification of Living Things",
+      "points": [
+        "Classification is the grouping of living things according to their similarities and differences.",
+        "The five kingdoms are Monera, Protoctista, Fungi, Plantae and Animalia.",
+        "Members of kingdom Monera (e.g. bacteria) are prokaryotes: they have no true nucleus.",
+        "The main taxonomic ranks are Kingdom, Phylum, Class, Order, Family, Genus and Species.",
+        "Binomial nomenclature, introduced by Carolus Linnaeus, gives each organism a genus name and a species name.",
+        "The genus name begins with a capital letter and the species name with a small letter, e.g. Homo sapiens.",
+        "Scientific names are written in italics when printed, or underlined separately when handwritten.",
+        "Viruses are not placed in any kingdom because they show life characteristics only inside living host cells."
+      ]
+    },
+    {
+      "topic": "Nutrition",
+      "points": [
+        "Green plants are autotrophs: they make their own food by photosynthesis.",
+        "Photosynthesis: carbon dioxide + water → glucose + oxygen, in the presence of light and chlorophyll.",
+        "Animals are heterotrophs: they obtain food from other organisms.",
+        "A balanced diet contains carbohydrates, proteins, fats, vitamins, mineral salts, water and roughage in correct proportions.",
+        "Digestion of starch begins in the mouth, where salivary amylase changes starch to maltose.",
+        "In the stomach, pepsin begins the digestion of proteins in acidic conditions provided by hydrochloric acid.",
+        "Bile is produced by the liver, stored in the gall bladder, and emulsifies fats.",
+        "Digested food is absorbed in the small intestine (ileum), whose villi give a large surface area.",
+        "Deficiency diseases include scurvy (vitamin C), rickets (vitamin D), goitre (iodine) and kwashiorkor (protein)."
+      ]
+    },
+    {
+      "topic": "Transport in Living Things",
+      "points": [
+        "The human heart has four chambers: two atria and two ventricles.",
+        "Arteries carry blood away from the heart; veins carry blood towards the heart.",
+        "The pulmonary artery is the only artery that carries deoxygenated blood (to the lungs).",
+        "Veins have valves that prevent the backflow of blood.",
+        "Capillaries have walls one cell thick, allowing exchange of materials between blood and tissues.",
+        "Red blood cells contain haemoglobin, which carries oxygen; mature mammalian red blood cells have no nucleus.",
+        "White blood cells defend the body against disease, and platelets help blood to clot.",
+        "In plants, xylem transports water and mineral salts, while phloem transports manufactured food (translocation).",
+        "Transpiration is the loss of water vapour from a plant, mainly through the stomata of leaves."
+      ]
+    },
+    {
+      "topic": "Gaseous Exchange and Respiration",
+      "points": [
+        "Respiration is the breakdown of food in living cells to release energy.",
+        "Aerobic respiration: glucose + oxygen → carbon dioxide + water + energy.",
+        "Anaerobic respiration releases energy without oxygen and releases less energy than aerobic respiration.",
+        "In yeast, anaerobic respiration (fermentation) produces ethanol and carbon dioxide.",
+        "In human muscles during vigorous exercise, anaerobic respiration produces lactic acid.",
+        "In humans, gaseous exchange takes place in the alveoli of the lungs.",
+        "Respiratory surfaces are thin, moist, have a large surface area and a rich blood supply.",
+        "Fish carry out gaseous exchange using gills, and plants use stomata and lenticels."
+      ]
+    },
+    {
+      "topic": "Reproduction",
+      "points": [
+        "Asexual reproduction involves one parent and produces offspring identical to the parent.",
+        "Sexual reproduction involves the fusion of male and female gametes (fertilisation).",
+        "In human males, sperm are produced in the testes; in females, ova (eggs) are produced in the ovaries.",
+        "In humans, fertilisation normally takes place in the oviduct (fallopian tube).",
+        "The fertilised egg (zygote) implants and develops in the uterus.",
+        "Pollination is the transfer of pollen grains from the anther to the stigma.",
+        "Self-pollination occurs within the same flower or plant; cross-pollination occurs between different plants of the same species.",
+        "After fertilisation in flowering plants, the ovule becomes the seed and the ovary becomes the fruit."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Cell", "a": "Basic structural and functional unit of life" },
+    { "q": "Mitochondrion", "a": "Site of aerobic respiration in the cell" },
+    { "q": "Chloroplast", "a": "Organelle containing chlorophyll for photosynthesis" },
+    { "q": "Osmosis", "a": "Movement of water across a selectively permeable membrane" },
+    { "q": "Diffusion", "a": "Movement of particles from high to low concentration" },
+    { "q": "Photosynthesis", "a": "Plants making glucose from carbon dioxide, water and light" },
+    { "q": "Enzyme", "a": "Biological catalyst made of protein" },
+    { "q": "Haemoglobin", "a": "Red pigment that carries oxygen in blood" },
+    { "q": "Xylem", "a": "Transports water and mineral salts in plants" },
+    { "q": "Phloem", "a": "Transports manufactured food in plants" },
+    { "q": "Alveoli", "a": "Air sacs where gaseous exchange occurs in lungs" },
+    { "q": "Binomial nomenclature", "a": "Naming organisms by genus and species" },
+    { "q": "Pollination", "a": "Transfer of pollen from anther to stigma" },
+    { "q": "Fertilisation", "a": "Fusion of male and female gametes" },
+    { "q": "Disease caused by lack of vitamin C", "a": "Scurvy" }
+  ],
+  "questions": [
+    { "q": "Which organelle is the site of aerobic respiration in a cell?", "options": ["Ribosome", "Nucleus", "Mitochondrion", "Vacuole"], "answer": 2, "explain": "Mitochondria release energy from food by aerobic respiration." },
+    { "q": "Which structure is found in plant cells but NOT in animal cells?", "options": ["Cell wall", "Cell membrane", "Cytoplasm", "Nucleus"], "answer": 0, "explain": "Plant cells have a cellulose cell wall; animal cells do not." },
+    { "q": "Who introduced the binomial system of naming organisms?", "options": ["Charles Darwin", "Robert Hooke", "Gregor Mendel", "Carolus Linnaeus"], "answer": 3, "explain": "Carolus Linnaeus introduced binomial nomenclature." },
+    { "q": "Which kingdom contains organisms that have no true nucleus?", "options": ["Fungi", "Monera", "Protoctista", "Plantae"], "answer": 1, "explain": "Monera (e.g. bacteria) are prokaryotes without a true nucleus." },
+    { "q": "Which enzyme starts the digestion of starch in the mouth?", "options": ["Pepsin", "Salivary amylase", "Lipase", "Trypsin"], "answer": 1, "explain": "Salivary amylase in saliva changes starch to maltose." },
+    { "q": "Lack of vitamin D in children causes:", "options": ["Scurvy", "Goitre", "Night blindness", "Rickets"], "answer": 3, "explain": "Vitamin D is needed for strong bones; its deficiency causes rickets." },
+    { "q": "Bile is produced by the:", "options": ["Liver", "Gall bladder", "Pancreas", "Stomach"], "answer": 0, "explain": "Bile is made in the liver and only stored in the gall bladder." },
+    { "q": "Which gas is released as a by-product of photosynthesis?", "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"], "answer": 2, "explain": "Photosynthesis produces glucose and releases oxygen." },
+    { "q": "Which blood vessel carries deoxygenated blood from the heart to the lungs?", "options": ["Pulmonary vein", "Aorta", "Vena cava", "Pulmonary artery"], "answer": 3, "explain": "The pulmonary artery takes deoxygenated blood to the lungs." },
+    { "q": "Which plant tissue transports water from the roots to the leaves?", "options": ["Phloem", "Xylem", "Cambium", "Epidermis"], "answer": 1, "explain": "Xylem transports water and mineral salts upwards." },
+    { "q": "Which blood components are cell fragments that help blood to clot?", "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma proteins"], "answer": 2, "explain": "Platelets are cell fragments involved in blood clotting." },
+    { "q": "What are the products of anaerobic respiration in yeast?", "options": ["Ethanol and carbon dioxide", "Lactic acid only", "Water and carbon dioxide", "Oxygen and glucose"], "answer": 0, "explain": "Yeast ferments sugar to ethanol and carbon dioxide." },
+    { "q": "In humans, gaseous exchange takes place in the:", "options": ["Alveoli", "Trachea", "Bronchi", "Larynx"], "answer": 0, "explain": "Alveoli are thin, moist and well supplied with blood for gas exchange." },
+    { "q": "The loss of water vapour from the leaves of a plant is called:", "options": ["Osmosis", "Guttation", "Transpiration", "Translocation"], "answer": 2, "explain": "Transpiration is evaporation of water vapour, mainly through stomata." },
+    { "q": "In humans, fertilisation normally takes place in the:", "options": ["Uterus", "Oviduct (fallopian tube)", "Ovary", "Vagina"], "answer": 1, "explain": "Sperm meet the ovum in the oviduct." },
+    { "q": "The transfer of pollen grains from the anther to the stigma is called:", "options": ["Fertilisation", "Germination", "Seed dispersal", "Pollination"], "answer": 3, "explain": "Pollination is the transfer of pollen from anther to stigma." },
+    { "q": "Which is the correct way of writing the scientific name of a human being?", "options": ["homo sapiens", "Homo Sapiens", "HOMO SAPIENS", "Homo sapiens"], "answer": 3, "explain": "The genus starts with a capital letter and the species with a small letter." },
+    { "q": "Viruses are not placed in any kingdom mainly because they:", "options": ["Reproduce only inside living host cells", "Have cell walls made of cellulose", "Carry out photosynthesis", "Have many nuclei"], "answer": 0, "explain": "Viruses show life characteristics only inside living host cells." },
+    { "q": "Which disease is caused by a lack of iodine in the diet?", "options": ["Anaemia", "Kwashiorkor", "Goitre", "Marasmus"], "answer": 2, "explain": "Iodine is needed to make thyroid hormone; its lack causes goitre." },
+    { "q": "Mature mammalian red blood cells lack which structure, leaving more room for haemoglobin?", "options": ["Cell membrane", "Nucleus", "Cytoplasm", "Haemoglobin"], "answer": 1, "explain": "Having no nucleus gives more space to carry haemoglobin." }
+  ]
+}

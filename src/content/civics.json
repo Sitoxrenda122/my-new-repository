@@ -1,0 +1,225 @@
+{
+  "id": "civics",
+  "name": { "en": "Civics", "sw": "Uraia" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Our Nation and National Symbols",
+      "points": [
+        "The United Republic of Tanzania was formed by the union of Tanganyika and Zanzibar on 26 April 1964.",
+        "National symbols identify the nation and promote unity and patriotism.",
+        "Tanzania's national symbols include the national flag, coat of arms, national anthem, Uhuru Torch and the national language.",
+        "The national flag has four colours: green, gold (yellow), black and blue.",
+        "Green stands for natural vegetation, gold for mineral wealth, black for the people and blue for water bodies.",
+        "The motto on the coat of arms is 'Uhuru na Umoja' (Freedom and Unity).",
+        "The national anthem is 'Mungu Ibariki Afrika'.",
+        "The Uhuru Torch was first lit on top of Mount Kilimanjaro at independence in 1961.",
+        "Kiswahili is the national language and unites people from many ethnic groups."
+      ]
+    },
+    {
+      "topic": "The Constitution and Government of Tanzania",
+      "points": [
+        "A constitution is the basic law of a country that sets out how it is governed.",
+        "The current Constitution of the United Republic of Tanzania was adopted in 1977.",
+        "Government has three pillars: the Executive, the Legislature (Parliament) and the Judiciary.",
+        "The Executive implements laws and is headed by the President.",
+        "Parliament makes laws; it consists of the President and the National Assembly.",
+        "The Judiciary interprets laws and settles disputes; the Court of Appeal is the highest court.",
+        "Separation of powers prevents any one organ of government from abusing power.",
+        "Zanzibar has its own Revolutionary Government and House of Representatives for non-union matters."
+      ]
+    },
+    {
+      "topic": "Democracy and Elections",
+      "points": [
+        "Democracy is government of the people, by the people and for the people.",
+        "In direct democracy people make decisions themselves; in representative democracy they elect leaders.",
+        "Free and fair elections are a key feature of democracy.",
+        "In Tanzania, a citizen aged 18 years and above may register and vote.",
+        "General elections in Tanzania are held every five years.",
+        "A multiparty system allows more than one political party to compete for power.",
+        "Rule of law means everyone, including leaders, is subject to the law.",
+        "Freedom of expression and a free press allow citizens to take part in public affairs."
+      ]
+    },
+    {
+      "topic": "Human Rights",
+      "points": [
+        "Human rights are basic rights and freedoms that every person has simply because they are human.",
+        "The Universal Declaration of Human Rights was adopted by the United Nations on 10 December 1948.",
+        "Examples of human rights include the right to life, education, equality and freedom of worship.",
+        "Rights go together with responsibilities, such as obeying laws and respecting others' rights.",
+        "Tanzania's Bill of Rights is contained in its Constitution.",
+        "Children have special rights, including the right to protection, education and play.",
+        "Human rights abuses include torture, discrimination, child labour and denial of education.",
+        "Courts and human rights institutions help protect people when their rights are violated."
+      ]
+    },
+    {
+      "topic": "Local Government",
+      "points": [
+        "Local government is the system by which people in a local area manage their own affairs.",
+        "Local government brings government services closer to the people.",
+        "Tanzania has rural authorities, such as district and village councils, and urban authorities, such as city, municipal and town councils.",
+        "The village assembly consists of all adult residents of a village.",
+        "Local authorities raise revenue through local taxes, levies, fees and grants from central government.",
+        "Local authorities provide services such as primary education, health centres, water and local roads.",
+        "Councillors are elected by the people to represent wards in the council.",
+        "Problems of local government include shortage of funds, corruption and low community participation."
+      ]
+    },
+    {
+      "topic": "Promotion of Life Skills",
+      "points": [
+        "Life skills are abilities that help a person deal effectively with the demands and challenges of daily life.",
+        "Self-awareness is knowing your own strengths, weaknesses, values and feelings.",
+        "Assertiveness is expressing your views and needs honestly while respecting others.",
+        "Decision-making involves identifying options, weighing consequences and choosing the best one.",
+        "Effective communication includes listening carefully and speaking clearly.",
+        "Peer pressure can lead young people into risky behaviour such as drug abuse.",
+        "Refusal skills help a person say 'no' to harmful actions.",
+        "Life skills help young people avoid risks such as HIV infection, early pregnancy and drug abuse."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Motto on Tanzania's coat of arms", "a": "Uhuru na Umoja (Freedom and Unity)" },
+    { "q": "Tanzania's national anthem", "a": "Mungu Ibariki Afrika" },
+    { "q": "Year the current Tanzanian Constitution was adopted", "a": "1977" },
+    { "q": "Date the UDHR was adopted", "a": "10 December 1948" },
+    { "q": "Minimum voting age in Tanzania", "a": "18 years" },
+    { "q": "Organ of government that makes laws", "a": "Parliament (the Legislature)" },
+    { "q": "Organ of government that interprets laws", "a": "The Judiciary" },
+    { "q": "Head of the Executive in Tanzania", "a": "The President" },
+    { "q": "Highest court in Tanzania", "a": "Court of Appeal" },
+    { "q": "Meaning of blue on the national flag", "a": "Water bodies such as lakes and ocean" },
+    { "q": "Meaning of gold on the national flag", "a": "Mineral wealth" },
+    { "q": "Where the Uhuru Torch was first lit", "a": "Top of Mount Kilimanjaro" },
+    { "q": "Democracy", "a": "Government of, by and for the people" },
+    { "q": "Assertiveness", "a": "Expressing your views honestly while respecting others" },
+    { "q": "Frequency of general elections in Tanzania", "a": "Every five years" }
+  ],
+  "questions": [
+    {
+      "q": "The motto of the United Republic of Tanzania is:",
+      "options": ["Uhuru na Umoja", "Uhuru na Kazi", "Uhuru ni Kazi", "Umoja ni Nguvu"],
+      "answer": 0,
+      "explain": "'Uhuru na Umoja' (Freedom and Unity) appears on the coat of arms."
+    },
+    {
+      "q": "The organ of government responsible for making laws is:",
+      "options": ["The Judiciary", "The Legislature", "The Executive", "The Police Force"],
+      "answer": 1,
+      "explain": "The Legislature (Parliament) makes laws."
+    },
+    {
+      "q": "The black colour on the Tanzanian flag represents:",
+      "options": ["Mineral wealth", "Water bodies", "The people", "Natural vegetation"],
+      "answer": 2,
+      "explain": "Black on the national flag stands for the people of Tanzania."
+    },
+    {
+      "q": "The Universal Declaration of Human Rights was adopted on:",
+      "options": ["26 April 1964", "9 December 1961", "24 October 1945", "10 December 1948"],
+      "answer": 3,
+      "explain": "The UN General Assembly adopted the UDHR on 10 December 1948."
+    },
+    {
+      "q": "The current Constitution of the United Republic of Tanzania was adopted in:",
+      "options": ["1977", "1961", "1964", "1992"],
+      "answer": 0,
+      "explain": "The permanent Constitution of the United Republic was adopted in 1977."
+    },
+    {
+      "q": "The minimum age for a Tanzanian citizen to vote is:",
+      "options": ["16 years", "18 years", "21 years", "25 years"],
+      "answer": 1,
+      "explain": "Citizens aged 18 and above may register and vote."
+    },
+    {
+      "q": "The highest court in Tanzania is the:",
+      "options": ["High Court", "Resident Magistrate's Court", "Court of Appeal", "Primary Court"],
+      "answer": 2,
+      "explain": "The Court of Appeal of Tanzania is the highest court."
+    },
+    {
+      "q": "Government of the people, by the people and for the people is called:",
+      "options": ["Monarchy", "Dictatorship", "Oligarchy", "Democracy"],
+      "answer": 3,
+      "explain": "This is the common definition of democracy."
+    },
+    {
+      "q": "The principle that no single organ of government should hold all power is called:",
+      "options": ["Separation of powers", "Rule of law", "Decentralisation", "Universal suffrage"],
+      "answer": 0,
+      "explain": "Separation of powers divides authority among the Executive, Legislature and Judiciary."
+    },
+    {
+      "q": "The ability to express your feelings and views honestly while respecting others is:",
+      "options": ["Empathy", "Assertiveness", "Self-esteem", "Negotiation"],
+      "answer": 1,
+      "explain": "Assertiveness means standing up for yourself respectfully."
+    },
+    {
+      "q": "The Uhuru Torch was first lit at independence on:",
+      "options": ["Mount Meru", "Mount Rungwe", "Mount Kilimanjaro", "Mount Hanang"],
+      "answer": 2,
+      "explain": "The Uhuru Torch was lit on Mount Kilimanjaro in 1961."
+    },
+    {
+      "q": "Which of the following is a responsibility rather than a right of a citizen?",
+      "options": ["Freedom of worship", "Right to education", "Right to life", "Paying taxes"],
+      "answer": 3,
+      "explain": "Paying taxes is a duty citizens owe to the nation."
+    },
+    {
+      "q": "The main purpose of local government is to:",
+      "options": ["Bring government services closer to the people", "Make laws for the whole country", "Interpret the Constitution", "Command the armed forces"],
+      "answer": 0,
+      "explain": "Local government lets people manage local affairs and receive services nearby."
+    },
+    {
+      "q": "Which of these is NOT a national symbol of Tanzania?",
+      "options": ["The national flag", "A political party card", "The coat of arms", "The national anthem"],
+      "answer": 1,
+      "explain": "A party card belongs to a political party, not to the nation."
+    },
+    {
+      "q": "General elections in Tanzania are held every:",
+      "options": ["Three years", "Four years", "Five years", "Seven years"],
+      "answer": 2,
+      "explain": "Tanzania holds general elections every five years."
+    },
+    {
+      "q": "The Parliament of the United Republic of Tanzania consists of:",
+      "options": ["The Cabinet and the Judiciary", "The Prime Minister and the Cabinet", "The Chief Justice and the National Assembly", "The President and the National Assembly"],
+      "answer": 3,
+      "explain": "Under the Constitution, Parliament is made up of the President and the National Assembly."
+    },
+    {
+      "q": "The national language of Tanzania is:",
+      "options": ["Kiswahili", "English", "Arabic", "Kisukuma"],
+      "answer": 0,
+      "explain": "Kiswahili is the national language and unites Tanzanians."
+    },
+    {
+      "q": "A student who says 'no' firmly when friends offer drugs is using:",
+      "options": ["Critical thinking", "Refusal skills", "Empathy", "Creative thinking"],
+      "answer": 1,
+      "explain": "Refusal skills help a person resist pressure to do harmful things."
+    },
+    {
+      "q": "The principle that every person, including leaders, must obey the law is called:",
+      "options": ["Separation of powers", "Universal suffrage", "Rule of law", "Checks and balances"],
+      "answer": 2,
+      "explain": "Rule of law means no one is above the law."
+    },
+    {
+      "q": "In Tanzania, the village assembly is made up of:",
+      "options": ["Only elected councillors", "Only the village chairperson and executive officer", "District officials", "All adult residents of the village"],
+      "answer": 3,
+      "explain": "The village assembly includes all adult members living in the village."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "chemistry",
+  "name": { "en": "Chemistry", "sw": "Kemia" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Introduction to Chemistry and Laboratory Safety",
+      "points": [
+        "Chemistry is the study of the composition, properties and changes of matter.",
+        "Laboratory rules: never eat, drink or taste chemicals in the laboratory, and follow the teacher's instructions.",
+        "Warning signs on containers show hazards such as flammable, corrosive, toxic and explosive substances.",
+        "A first aid kit is used to give immediate help to an injured person before medical help arrives.",
+        "The Bunsen burner is the main source of heat in the laboratory.",
+        "A luminous flame (air hole closed) is yellow, sooty and less hot.",
+        "A non-luminous flame (air hole open) is blue, not sooty and hotter, so it is used for heating.",
+        "The scientific procedure: identify the problem, form a hypothesis, experiment, observe, analyse data and conclude."
+      ]
+    },
+    {
+      "topic": "Matter",
+      "points": [
+        "Matter is anything that has mass and occupies space.",
+        "Matter exists in three states: solid, liquid and gas.",
+        "Changes of state include melting, freezing, evaporation, condensation and sublimation.",
+        "Sublimation is the change from solid directly to gas; iodine and ammonium chloride sublime on heating.",
+        "A physical change forms no new substance and is easily reversed; a chemical change forms a new substance.",
+        "An element contains only one kind of atom; a compound contains two or more elements chemically combined.",
+        "A mixture contains substances that are physically combined and can be separated by physical methods.",
+        "Separation methods include filtration, evaporation, distillation, fractional distillation, chromatography, sublimation and magnetism."
+      ]
+    },
+    {
+      "topic": "Air, Combustion and Rusting",
+      "points": [
+        "Air is a mixture of gases, mainly nitrogen (about 78%) and oxygen (about 21%) by volume.",
+        "Air also contains small amounts of argon, carbon dioxide and water vapour.",
+        "Oxygen can be prepared by decomposing hydrogen peroxide using manganese(IV) oxide as a catalyst.",
+        "Oxygen relights a glowing splint.",
+        "Combustion (burning) needs fuel, oxygen and heat — the fire triangle.",
+        "A fire is put out by removing any one side of the fire triangle.",
+        "Water must not be used on electrical or oil fires; carbon dioxide extinguishers are suitable for electrical fires.",
+        "Rusting of iron requires both water and oxygen.",
+        "Rusting is prevented by painting, oiling, greasing or galvanising (coating with zinc)."
+      ]
+    },
+    {
+      "topic": "Water",
+      "points": [
+        "Water is a compound of hydrogen and oxygen with the formula H₂O.",
+        "Pure water boils at 100 °C and freezes at 0 °C at standard atmospheric pressure.",
+        "Water is called the universal solvent because it dissolves many substances.",
+        "Anhydrous copper(II) sulphate turns from white to blue in the presence of water.",
+        "Anhydrous cobalt(II) chloride turns from blue to pink in the presence of water.",
+        "Hard water does not easily form lather with soap.",
+        "Temporary hardness is caused by dissolved calcium or magnesium hydrogencarbonate and is removed by boiling.",
+        "Permanent hardness is caused by calcium or magnesium sulphates and chlorides and is removed by washing soda or ion exchange.",
+        "Water treatment includes sedimentation, filtration and chlorination to kill germs."
+      ]
+    },
+    {
+      "topic": "Atomic Structure and the Periodic Table",
+      "points": [
+        "An atom has a nucleus containing protons (positive) and neutrons (neutral).",
+        "Electrons (negative) move around the nucleus in energy levels (shells).",
+        "Atomic number is the number of protons; mass number is the number of protons plus neutrons.",
+        "Isotopes are atoms of the same element with different numbers of neutrons.",
+        "Electrons fill shells in the order 2, 8, 8 for the first 20 elements (e.g. sodium is 2, 8, 1).",
+        "In the periodic table, the group number equals the number of outer (valence) electrons.",
+        "The period number equals the number of occupied electron shells.",
+        "Group 1 are alkali metals, Group 7 are halogens, and Group 8 (0) are noble gases.",
+        "Noble gases are unreactive because they have full outer electron shells."
+      ]
+    },
+    {
+      "topic": "Acids, Bases and Salts",
+      "points": [
+        "Acids have a pH below 7 and turn blue litmus paper red.",
+        "Bases have a pH above 7 and turn red litmus paper blue; a soluble base is called an alkali.",
+        "A neutral solution has a pH of 7.",
+        "Phenolphthalein is colourless in acids and pink in alkalis.",
+        "Methyl orange is red in acids and yellow in alkalis.",
+        "Neutralisation: acid + base → salt + water.",
+        "Acid + reactive metal → salt + hydrogen.",
+        "Acid + carbonate → salt + water + carbon dioxide."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Element", "a": "Substance made of only one kind of atom" },
+    { "q": "Compound", "a": "Two or more elements chemically combined" },
+    { "q": "Mixture", "a": "Substances physically combined, separable by physical methods" },
+    { "q": "Sublimation", "a": "Solid changing directly into gas" },
+    { "q": "Atomic number", "a": "Number of protons in an atom" },
+    { "q": "Mass number", "a": "Total number of protons and neutrons" },
+    { "q": "Isotopes", "a": "Same element, different numbers of neutrons" },
+    { "q": "Catalyst", "a": "Speeds up a reaction without being used up" },
+    { "q": "Neutralisation", "a": "Acid and base react to form salt and water" },
+    { "q": "Alkali", "a": "A base that dissolves in water" },
+    { "q": "Noble gases", "a": "Unreactive Group 8 elements with full outer shells" },
+    { "q": "Rusting", "a": "Corrosion of iron needing water and oxygen" },
+    { "q": "Anhydrous copper(II) sulphate with water", "a": "Turns from white to blue" },
+    { "q": "Galvanising", "a": "Coating iron with zinc to prevent rusting" },
+    { "q": "Chromatography", "a": "Separates coloured components of a mixture, e.g. ink" }
+  ],
+  "questions": [
+    { "q": "Which Bunsen burner flame is best for heating in the laboratory?", "options": ["Luminous flame", "Non-luminous flame", "Yellow sooty flame", "Flame with the air hole closed"], "answer": 1, "explain": "The non-luminous flame is hotter and does not produce soot." },
+    { "q": "Which of the following substances sublimes when heated?", "options": ["Sodium chloride", "Sand", "Copper metal", "Iodine"], "answer": 3, "explain": "Iodine changes directly from solid to vapour on heating." },
+    { "q": "Which method is used to separate a mixture of ethanol and water?", "options": ["Fractional distillation", "Filtration", "Decantation", "Using a magnet"], "answer": 0, "explain": "Ethanol and water are miscible liquids with different boiling points." },
+    { "q": "Which gas is the most abundant in air?", "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"], "answer": 2, "explain": "Nitrogen makes up about 78% of air by volume." },
+    { "q": "What is the test for oxygen gas?", "options": ["It turns lime water milky", "It burns with a pop sound", "It relights a glowing splint", "It turns blue litmus red"], "answer": 2, "explain": "Oxygen supports combustion and relights a glowing splint." },
+    { "q": "Rusting of iron requires:", "options": ["Water and oxygen", "Oxygen only", "Water only", "Nitrogen and water"], "answer": 0, "explain": "Iron rusts only when both water and oxygen are present." },
+    { "q": "What colour change occurs when anhydrous cobalt(II) chloride is exposed to water?", "options": ["Pink to blue", "White to blue", "Blue to white", "Blue to pink"], "answer": 3, "explain": "Anhydrous cobalt(II) chloride is blue and turns pink with water." },
+    { "q": "Temporary hardness of water can be removed by:", "options": ["Filtration", "Boiling", "Chlorination", "Sedimentation"], "answer": 1, "explain": "Boiling decomposes hydrogencarbonates and precipitates calcium carbonate." },
+    { "q": "An atom has mass number 23 and atomic number 11. How many neutrons does it have?", "options": ["12", "11", "23", "34"], "answer": 0, "explain": "Neutrons = mass number − atomic number = 23 − 11 = 12." },
+    { "q": "What is the electron arrangement of chlorine (atomic number 17)?", "options": ["2, 8, 8", "2, 7, 8", "2, 8, 7", "8, 8, 1"], "answer": 2, "explain": "17 electrons fill shells as 2, 8 and then 7." },
+    { "q": "An element with electron arrangement 2, 8, 1 is found in:", "options": ["Group 2, Period 1", "Group 1, Period 3", "Group 3, Period 1", "Group 8, Period 3"], "answer": 1, "explain": "One outer electron means Group 1; three shells means Period 3." },
+    { "q": "Isotopes of an element differ in their number of:", "options": ["Protons", "Electrons", "Electron shells", "Neutrons"], "answer": 3, "explain": "Isotopes have the same protons but different numbers of neutrons." },
+    { "q": "What is the pH of a neutral solution?", "options": ["1", "14", "5", "7"], "answer": 3, "explain": "A neutral solution such as pure water has a pH of 7." },
+    { "q": "An acid reacts with a carbonate to form a salt, water and:", "options": ["Hydrogen", "Carbon dioxide", "Oxygen", "Chlorine"], "answer": 1, "explain": "Carbonates release carbon dioxide when reacting with acids." },
+    { "q": "What is the colour of phenolphthalein in an alkaline solution?", "options": ["Pink", "Colourless", "Yellow", "Red"], "answer": 0, "explain": "Phenolphthalein is colourless in acid and pink in alkali." },
+    { "q": "The products of a neutralisation reaction are:", "options": ["Salt and hydrogen", "Base and water", "Salt and water", "Acid and salt"], "answer": 2, "explain": "Acid + base → salt + water." },
+    { "q": "Which of the following is a compound?", "options": ["Water", "Air", "Oxygen", "Brass"], "answer": 0, "explain": "Water is hydrogen and oxygen chemically combined; air and brass are mixtures." },
+    { "q": "Which of the following is a chemical change?", "options": ["Melting of ice", "Dissolving sugar in water", "Boiling water", "Burning charcoal"], "answer": 3, "explain": "Burning forms new substances such as carbon dioxide." },
+    { "q": "Noble gases are unreactive because they:", "options": ["Are metals", "Have full outer electron shells", "Have no protons", "Are liquids at room temperature"], "answer": 1, "explain": "A full outer shell is stable, so they do not easily gain, lose or share electrons." },
+    { "q": "Which is the most suitable extinguisher for an electrical fire?", "options": ["Water", "Soapy water", "Carbon dioxide extinguisher", "Wet sack"], "answer": 2, "explain": "Carbon dioxide does not conduct electricity and cuts off oxygen." }
+  ]
+}

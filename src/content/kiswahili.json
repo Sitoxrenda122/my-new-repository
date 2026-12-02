@@ -1,0 +1,127 @@
+{
+  "id": "kiswahili",
+  "name": { "en": "Kiswahili", "sw": "Kiswahili" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Aina za Maneno",
+      "points": [
+        "Kiswahili kina aina nane za maneno: nomino, viwakilishi, vitenzi, vivumishi, vielezi, viunganishi, vihusishi na vihisishi.",
+        "Nomino (N) ni neno linalotaja mtu, kitu, mahali, hali au dhana, mfano: Asha, meza, Mwanza, furaha.",
+        "Kiwakilishi (W) ni neno linalosimama badala ya nomino, mfano: mimi, wewe, yeye, sisi, ninyi, wao.",
+        "Kitenzi (T) ni neno linaloonyesha tendo au hali, mfano: anasoma, alikuwa, wamelala.",
+        "Kivumishi (V) ni neno linaloeleza zaidi kuhusu nomino, mfano: mtoto mzuri, vitabu vitatu.",
+        "Kielezi (E) ni neno linaloeleza zaidi kuhusu kitenzi, kivumishi au kielezi kingine, mfano: alikimbia haraka.",
+        "Kiunganishi (U) huunganisha maneno au sentensi, mfano: na, lakini, kwa sababu.",
+        "Kihusishi (H) huonyesha uhusiano kati ya maneno, mfano: juu ya, chini ya; kihisishi (I) huonyesha hisia, mfano: Lo! Kumbe! Ala!"
+      ]
+    },
+    {
+      "topic": "Ngeli za Nomino",
+      "points": [
+        "Ngeli ni makundi ya nomino yanayopangwa kwa kuzingatia upatanisho wa kisarufi katika sentensi.",
+        "Ngeli ya A-WA: mtoto – watoto (Mtoto analala – Watoto wanalala).",
+        "Ngeli ya KI-VI: kiti – viti (Kiti kimevunjika – Viti vimevunjika).",
+        "Ngeli ya LI-YA: jicho – macho, tunda – matunda (Tunda limeoza – Matunda yameoza).",
+        "Ngeli ya U-I: mti – miti (Mti umeanguka – Miti imeanguka).",
+        "Ngeli ya U-ZI: ukuta – kuta, ufunguo – funguo (Ukuta umejengwa – Kuta zimejengwa).",
+        "Ngeli ya I-ZI: nyumba – nyumba, ndizi – ndizi (Nyumba imejengwa – Nyumba zimejengwa).",
+        "Ngeli ya U-YA: ugonjwa – magonjwa; ngeli ya YA-YA: maji, mafuta (Maji yamemwagika).",
+        "Ngeli ya KU ni ya vitenzi-jina, mfano: Kuimba kunafurahisha; ngeli ya PA-KU-MU ni ya mahali, mfano: Mahali pale pana watu."
+      ]
+    },
+    {
+      "topic": "Mnyambuliko wa Vitenzi na Nyakati",
+      "points": [
+        "Mnyambuliko ni uongezaji wa viambishi kwenye mzizi wa kitenzi ili kupata maana mpya.",
+        "Kauli ya kutenda: Juma anapika chakula.",
+        "Kauli ya kutendwa: Chakula kinapikwa na Juma.",
+        "Kauli ya kutendea: Mama anampikia mtoto.",
+        "Kauli ya kutendana: Ali na Ana wanapendana.",
+        "Kauli ya kutendesha: Mwalimu anawasomesha wanafunzi.",
+        "Kauli ya kutendeka: Kazi hii inafanyika.",
+        "Kauli ya kutendua huonyesha kinyume cha tendo, mfano: funga – fungua, vaa – vua.",
+        "Viambishi vya nyakati: -li- (uliopita), -na- (uliopo), -ta- (ujao) na -me- (timilifu), mfano: alisoma, anasoma, atasoma, amesoma."
+      ]
+    },
+    {
+      "topic": "Fasihi Simulizi",
+      "points": [
+        "Fasihi simulizi ni sanaa inayotumia lugha ya mdomo na hurithishwa kutoka kizazi kimoja hadi kingine.",
+        "Tanzu kuu za fasihi simulizi ni hadithi, semi, ushairi na sanaa za maonyesho.",
+        "Hadithi hujumuisha ngano, visasili, visakale, hekaya na soga.",
+        "Semi hujumuisha methali, vitendawili, nahau, misemo, mafumbo na lakabu.",
+        "Fanani ni msanii anayewasilisha kazi ya fasihi simulizi; hadhira ni wasikilizaji na watazamaji.",
+        "Fasihi simulizi huwasilishwa ana kwa ana, hivyo fanani na hadhira hushirikiana moja kwa moja.",
+        "Dhima zake ni kuburudisha, kuelimisha, kuonya, kuhifadhi historia na kudumisha utamaduni wa jamii.",
+        "Mfano wa methali: 'Haraka haraka haina baraka' – mambo yafanywe kwa utulivu na umakini."
+      ]
+    },
+    {
+      "topic": "Fasihi Andishi",
+      "points": [
+        "Fasihi andishi ni fasihi inayowasilishwa kwa njia ya maandishi.",
+        "Tanzu kuu za fasihi andishi ni riwaya, tamthilia, hadithi fupi na ushairi.",
+        "Riwaya ni hadithi ndefu ya kubuni yenye wahusika wengi, matukio mengi na msuko changamani.",
+        "Tamthilia ni kazi iliyoandikwa kwa mtindo wa mazungumzo ya wahusika ili iigizwe jukwaani.",
+        "Fani ni jinsi kazi ilivyosanifiwa: msuko, wahusika, mandhari, matumizi ya lugha, muundo na mtindo.",
+        "Maudhui ni kile kinachozungumzwa katika kazi: dhamira, ujumbe, migogoro, falsafa, msimamo na mtazamo.",
+        "Dhamira ni wazo kuu au lengo la mwandishi; ujumbe ni funzo analolipata msomaji.",
+        "Ushairi wa kimapokeo hufuata kanuni za vina na mizani; ushairi huru hauzingatii kanuni hizo.",
+        "Shairi lenye mistari minne katika kila ubeti huitwa tarbia."
+      ]
+    },
+    {
+      "topic": "Utungaji: Insha na Barua",
+      "points": [
+        "Insha ina kichwa na sehemu kuu tatu: utangulizi, kiini na hitimisho.",
+        "Kila aya katika kiini cha insha ieleze hoja moja kuu kwa ufasaha.",
+        "Barua rasmi ina anwani mbili: anwani ya mwandishi (juu kulia) na anwani ya mpokeaji (kushoto).",
+        "Barua rasmi huwa na tarehe, salamu kama 'Ndugu,' na kichwa cha barua kinachoanza na 'YAH:'.",
+        "Barua rasmi hufungwa kwa maneno kama 'Wako mtiifu,' ikifuatiwa na sahihi na jina kamili la mwandishi.",
+        "Barua ya kirafiki ina anwani ya mwandishi pekee, salamu kama 'Mpendwa rafiki yangu,' na lugha ya kirafiki.",
+        "Muhtasari ni ufupisho wa habari kwa maneno machache bila kupoteza hoja kuu.",
+        "Tumia lugha sanifu, alama sahihi za uakifishaji na epuka kurudiarudia maneno."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Nomino", "a": "Neno linalotaja mtu, kitu, mahali au hali" },
+    { "q": "Kitenzi", "a": "Neno linaloonyesha tendo au hali" },
+    { "q": "Kivumishi", "a": "Neno linaloeleza zaidi kuhusu nomino" },
+    { "q": "Kielezi", "a": "Neno linaloeleza zaidi kuhusu kitenzi" },
+    { "q": "Kiwakilishi", "a": "Neno linalosimama badala ya nomino" },
+    { "q": "Ngeli", "a": "Makundi ya nomino kwa upatanisho wa kisarufi" },
+    { "q": "Methali", "a": "Usemi mfupi wa kimapokeo wenye funzo" },
+    { "q": "Kitendawili", "a": "Fumbo fupi linalohitaji jibu" },
+    { "q": "Fanani", "a": "Msanii anayewasilisha fasihi simulizi" },
+    { "q": "Hadhira", "a": "Wasikilizaji au watazamaji wa kazi ya fasihi" },
+    { "q": "Mizani", "a": "Idadi ya silabi katika mstari wa shairi" },
+    { "q": "Vina", "a": "Silabi zinazofanana katika vipande vya mistari" },
+    { "q": "Ubeti", "a": "Kifungu cha mistari katika shairi" },
+    { "q": "Tamthilia", "a": "Kazi ya fasihi iliyoandikwa ili iigizwe jukwaani" },
+    { "q": "Riwaya", "a": "Hadithi ndefu ya kubuni yenye wahusika wengi" }
+  ],
+  "questions": [
+    { "q": "Katika sentensi 'Alikimbia haraka', neno 'haraka' ni aina gani ya neno?", "options": ["Kivumishi", "Kielezi", "Kitenzi", "Nomino"], "answer": 1, "explain": "Neno 'haraka' linaeleza jinsi tendo la kukimbia lilivyofanyika, hivyo ni kielezi." },
+    { "q": "Nomino 'kiti' iko katika ngeli gani?", "options": ["LI-YA", "U-I", "KI-VI", "A-WA"], "answer": 2, "explain": "Kiti – viti: 'Kiti kimevunjika – Viti vimevunjika', hivyo ni ngeli ya KI-VI." },
+    { "q": "Wingi wa neno 'jicho' ni upi?", "options": ["jicho", "vicho", "micho", "macho"], "answer": 3, "explain": "'Jicho' liko katika ngeli ya LI-YA na wingi wake ni 'macho'." },
+    { "q": "Kauli ya kutendwa ya kitenzi 'pika' ni ipi?", "options": ["pikwa", "pikia", "pikana", "pikisha"], "answer": 0, "explain": "Kauli ya kutendwa huonyesha kitu kufanyiwa tendo, mfano 'Chakula kinapikwa'." },
+    { "q": "Sentensi 'Mama anapika chakula' iko katika wakati gani?", "options": ["Uliopita", "Ujao", "Uliopo", "Timilifu"], "answer": 2, "explain": "Kiambishi '-na-' huonyesha wakati uliopo." },
+    { "q": "Methali ni kipera cha utanzu upi wa fasihi simulizi?", "options": ["Hadithi", "Ushairi", "Sanaa za maonyesho", "Semi"], "answer": 3, "explain": "Methali, vitendawili, nahau na misemo ni vipera vya utanzu wa semi." },
+    { "q": "Tegua kitendawili: 'Nyumba yangu haina mlango.'", "options": ["Yai", "Kisima", "Mti", "Jua"], "answer": 0, "explain": "Yai limefungwa pande zote bila mlango, hivyo ndilo jibu la kitendawili hiki." },
+    { "q": "Msanii anayesimulia hadithi mbele ya hadhira katika fasihi simulizi huitwa nani?", "options": ["Hadhira", "Mhakiki", "Fanani", "Mchapishaji"], "answer": 2, "explain": "Fanani ndiye msanii anayewasilisha kazi ya fasihi simulizi kwa hadhira." },
+    { "q": "Idadi ya silabi katika mstari mmoja wa shairi huitwa?", "options": ["Mizani", "Vina", "Ubeti", "Kibwagizo"], "answer": 0, "explain": "Mizani ni idadi ya silabi zilizomo katika mstari wa shairi." },
+    { "q": "Shairi lenye mistari minne katika kila ubeti huitwa?", "options": ["Tathlitha", "Tarbia", "Takhmisa", "Tathnia"], "answer": 1, "explain": "Tarbia ni shairi la mistari minne kila ubeti (tathnia ni miwili, tathlitha mitatu, takhmisa mitano)." },
+    { "q": "Utanzu wa fasihi andishi ulioandikwa kwa mtindo wa mazungumzo ili uigizwe jukwaani ni upi?", "options": ["Riwaya", "Hadithi fupi", "Ushairi", "Tamthilia"], "answer": 3, "explain": "Tamthilia huandikwa kwa mazungumzo ya wahusika kwa ajili ya kuigizwa jukwaani." },
+    { "q": "Katika sentensi 'Nilitaka kuja lakini mvua ilinyesha', neno 'lakini' ni aina gani ya neno?", "options": ["Kiunganishi", "Kihusishi", "Kielezi", "Kihisishi"], "answer": 0, "explain": "'Lakini' huunganisha sentensi mbili, hivyo ni kiunganishi." },
+    { "q": "Barua rasmi huwa na anwani ngapi?", "options": ["Moja", "Mbili", "Tatu", "Nne"], "answer": 1, "explain": "Barua rasmi ina anwani ya mwandishi na anwani ya mpokeaji." },
+    { "q": "Sehemu ya insha inayobeba hoja kuu huitwa?", "options": ["Utangulizi", "Hitimisho", "Kiini", "Kichwa"], "answer": 2, "explain": "Kiini ndicho sehemu ya insha inayoeleza na kufafanua hoja kuu." },
+    { "q": "Kinyume cha kitenzi 'funga' kwa kauli ya kutendua ni kipi?", "options": ["fungwa", "fungia", "fungana", "fungua"], "answer": 3, "explain": "Kauli ya kutendua huonyesha kinyume cha tendo: funga – fungua." },
+    { "q": "Kitenzi 'wanapendana' kiko katika kauli gani?", "options": ["Kutendana", "Kutendwa", "Kutendesha", "Kutendea"], "answer": 0, "explain": "Kiambishi '-an-' huonyesha tendo linalofanywa na pande mbili kwa pamoja, yaani kauli ya kutendana." },
+    { "q": "Neno 'mwalimu' lina silabi ngapi?", "options": ["Mbili", "Nne", "Tatu", "Tano"], "answer": 2, "explain": "Mwalimu lina silabi tatu: mwa-li-mu." },
+    { "q": "Methali 'Haba na haba hujaza kibaba' inafunza nini?", "options": ["Haraka ina faida kubwa", "Kidogo kidogo hukusanyika kuwa kingi", "Usimwamini mtu yeyote", "Mgeni huleta baraka"], "answer": 1, "explain": "Methali hii inafunza kwamba kuweka kidogo kidogo hatimaye huleta kitu kikubwa." },
+    { "q": "Wingi wa neno 'ukuta' ni upi?", "options": ["maukuta", "kuta", "vikuta", "mikuta"], "answer": 1, "explain": "'Ukuta' uko katika ngeli ya U-ZI na wingi wake ni 'kuta'." },
+    { "q": "Wazo kuu au lengo la mwandishi katika kazi ya fasihi huitwa?", "options": ["Mandhari", "Msuko", "Mtindo", "Dhamira"], "answer": 3, "explain": "Dhamira ni wazo kuu au lengo ambalo mwandishi anakusudia kuliwasilisha." }
+  ]
+}

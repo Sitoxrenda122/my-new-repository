@@ -1,0 +1,125 @@
+{
+  "id": "english",
+  "name": { "en": "English", "sw": "Kiingereza" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Parts of Speech",
+      "points": [
+        "English has eight parts of speech: noun, pronoun, verb, adjective, adverb, preposition, conjunction and interjection.",
+        "A noun names a person, place, thing or idea, e.g. Juma, Dodoma, book, honesty.",
+        "A pronoun is used in place of a noun, e.g. he, she, it, they.",
+        "A verb shows an action or a state, e.g. run, write, is, seem.",
+        "An adjective describes a noun, e.g. 'a tall tree', 'three books'.",
+        "An adverb modifies a verb, an adjective or another adverb, often telling how, when or where, e.g. quickly, yesterday, here.",
+        "A preposition shows the relationship between a noun and other words, e.g. in, on, under, at.",
+        "A conjunction joins words or clauses (and, but, because); an interjection shows sudden feeling (Oh! Wow!)."
+      ]
+    },
+    {
+      "topic": "Tenses",
+      "points": [
+        "Tense shows the time of an action: past, present or future.",
+        "Simple present is used for habits and general truths: 'She walks to school every day.'",
+        "In the simple present, add -s or -es to the verb after he, she or it: 'He watches TV.'",
+        "Present continuous (am/is/are + verb-ing) shows an action happening now: 'They are reading.'",
+        "Simple past shows a completed action in the past: 'We visited Arusha last year.'",
+        "Present perfect (has/have + past participle) links the past to the present: 'I have finished my work.'",
+        "Past perfect (had + past participle) shows an action completed before another past action: 'The bus had left when we arrived.'",
+        "Simple future uses will/shall + base verb: 'I will travel tomorrow.'"
+      ]
+    },
+    {
+      "topic": "Active and Passive Voice",
+      "points": [
+        "In the active voice, the subject does the action: 'Juma kicked the ball.'",
+        "In the passive voice, the subject receives the action: 'The ball was kicked by Juma.'",
+        "The passive is formed with the correct form of 'be' + past participle.",
+        "The tense does not change when you change a sentence from active to passive.",
+        "Simple present passive: 'Rice is grown in Morogoro.'",
+        "Present continuous passive: 'The road is being repaired.'",
+        "Present perfect passive: 'The letter has been posted.'",
+        "The 'by ...' phrase can be left out when the doer is unknown or unimportant: 'My bag was stolen.'"
+      ]
+    },
+    {
+      "topic": "Direct and Reported Speech",
+      "points": [
+        "Direct speech gives the speaker's exact words inside quotation marks: She said, 'I am hungry.'",
+        "Reported (indirect) speech gives the meaning without quotation marks, often using 'that': She said that she was hungry.",
+        "When the reporting verb is in the past, tenses usually move one step back: am/is becomes was, will becomes would.",
+        "Simple past usually becomes past perfect: 'I saw him' becomes 'she said that she had seen him'.",
+        "Pronouns change to match the speaker: 'I' may become 'he' or 'she'.",
+        "Time and place words change: now → then, today → that day, tomorrow → the next day, here → there.",
+        "Reported yes/no questions use 'if' or 'whether' and normal word order: He asked if I was ready.",
+        "Reported commands use 'to' + verb: 'Sit down' becomes 'He told me to sit down'."
+      ]
+    },
+    {
+      "topic": "Letter and Composition Writing",
+      "points": [
+        "A formal letter has two addresses: the writer's address (top right) and the receiver's address (left side).",
+        "A formal letter also has the date, a salutation (Dear Sir/Madam), a heading starting with 'RE:', the body and a closing.",
+        "End a letter that begins 'Dear Sir/Madam' with 'Yours faithfully'; end one to a named person with 'Yours sincerely'.",
+        "A friendly (informal) letter has only the writer's address and uses a warm, personal tone.",
+        "A composition has an introduction, body paragraphs and a conclusion.",
+        "Each paragraph should develop one main idea, starting with a clear topic sentence.",
+        "Narrative compositions tell a story, descriptive ones describe a person, place or event, and argumentative ones give a view with reasons.",
+        "Plan before you write, use correct punctuation, and check spelling and grammar at the end."
+      ]
+    },
+    {
+      "topic": "Literature in English",
+      "points": [
+        "The main genres of literature are the novel, the play (drama), poetry and the short story.",
+        "Form is how a work is written: plot, characters, setting, language use and style.",
+        "Content is what a work is about: themes, messages, conflicts and the writer's point of view.",
+        "Plot is the sequence of events; setting is the time and place in which the story happens.",
+        "Characters can be major or minor; the main character is called the protagonist.",
+        "A theme is a main idea (e.g. corruption, love, betrayal); a message is the lesson the reader learns.",
+        "Common figures of speech include simile, metaphor, personification, hyperbole and irony.",
+        "Poetry uses stanzas, rhyme, rhythm and imagery to express feelings and ideas.",
+        "In literature answers, support every point with evidence from the text you have read."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Noun", "a": "Word naming a person, place, thing or idea" },
+    { "q": "Verb", "a": "Word showing an action or state" },
+    { "q": "Adjective", "a": "Word that describes a noun" },
+    { "q": "Adverb", "a": "Word modifying a verb, adjective or another adverb" },
+    { "q": "Pronoun", "a": "Word used in place of a noun" },
+    { "q": "Simile", "a": "Comparison using 'like' or 'as'" },
+    { "q": "Metaphor", "a": "Direct comparison without 'like' or 'as'" },
+    { "q": "Personification", "a": "Giving human qualities to non-human things" },
+    { "q": "Hyperbole", "a": "Deliberate exaggeration for effect" },
+    { "q": "Theme", "a": "Main idea of a literary work" },
+    { "q": "Plot", "a": "Sequence of events in a story" },
+    { "q": "Setting", "a": "Time and place where a story happens" },
+    { "q": "Passive voice", "a": "Subject receives the action of the verb" },
+    { "q": "Past participle of 'write'", "a": "written" },
+    { "q": "Closing for a letter beginning 'Dear Sir'", "a": "Yours faithfully" }
+  ],
+  "questions": [
+    { "q": "She ___ to school every day.", "options": ["go", "goes", "going", "gone"], "answer": 1, "explain": "With 'she' in the simple present, the verb takes -es: 'goes'." },
+    { "q": "Change into the passive voice: 'The teacher marked the books.'", "options": ["The books are marked by the teacher.", "The teacher was marked by the books.", "The books were marked by the teacher.", "The books had marked the teacher."], "answer": 2, "explain": "The simple past passive is 'were' + past participle, and the object 'the books' becomes the subject." },
+    { "q": "Change into reported speech: He said, 'I am tired.'", "options": ["He said that he is tired.", "He said that I was tired.", "He said that he had been tiring.", "He said that he was tired."], "answer": 3, "explain": "'I' becomes 'he' and 'am' moves back to 'was' after a past reporting verb." },
+    { "q": "You are a student, ___?", "options": ["aren't you", "are you", "isn't it", "don't you"], "answer": 0, "explain": "A positive statement with 'are' takes the negative tag 'aren't you'." },
+    { "q": "What is the plural of 'child'?", "options": ["childs", "childes", "children", "childrens"], "answer": 2, "explain": "'Child' has an irregular plural: 'children'." },
+    { "q": "Identify the adverb: 'She sang beautifully at the party.'", "options": ["She", "sang", "party", "beautifully"], "answer": 3, "explain": "'Beautifully' tells us how she sang, so it modifies the verb." },
+    { "q": "Choose the word closest in meaning to 'begin'.", "options": ["commence", "finish", "delay", "stop"], "answer": 0, "explain": "'Commence' means to start or begin." },
+    { "q": "Choose the opposite of 'generous'.", "options": ["kind", "mean", "rich", "helpful"], "answer": 1, "explain": "A generous person gives freely; a mean person is unwilling to give." },
+    { "q": "If I were rich, I ___ a big house.", "options": ["would buy", "will buy", "buy", "bought"], "answer": 0, "explain": "The second conditional uses 'if + past' with 'would + base verb'." },
+    { "q": "By the time we arrived at the station, the train ___.", "options": ["has left", "leaves", "had left", "is leaving"], "answer": 2, "explain": "The past perfect shows the train left before another past action (our arrival)." },
+    { "q": "Halima is good ___ Mathematics.", "options": ["in", "on", "with", "at"], "answer": 3, "explain": "The correct expression is 'good at' a subject or skill." },
+    { "q": "'Her teeth are as white as snow' is an example of a:", "options": ["metaphor", "simile", "personification", "hyperbole"], "answer": 1, "explain": "It compares two things using 'as ... as', which makes it a simile." },
+    { "q": "The sequence of events in a story is called the:", "options": ["setting", "theme", "plot", "style"], "answer": 2, "explain": "Plot is the arrangement of events in a story." },
+    { "q": "Which closing is correct for a formal letter that begins 'Dear Sir'?", "options": ["Yours faithfully", "Yours lovingly", "Your friend", "Best wishes"], "answer": 0, "explain": "Letters beginning 'Dear Sir/Madam' end with 'Yours faithfully'." },
+    { "q": "'The wind whispered through the trees' is an example of:", "options": ["simile", "irony", "hyperbole", "personification"], "answer": 3, "explain": "Whispering is a human action given to the wind, which is personification." },
+    { "q": "Identify the conjunction: 'I was tired but I continued working.'", "options": ["tired", "but", "continued", "working"], "answer": 1, "explain": "'But' joins the two clauses, so it is a conjunction." },
+    { "q": "What is the comparative form of 'good'?", "options": ["gooder", "more good", "better", "best"], "answer": 2, "explain": "'Good' is irregular: good, better, best; 'better' is the comparative." },
+    { "q": "I ___ my homework already.", "options": ["have finished", "has finished", "finishing", "am finish"], "answer": 0, "explain": "'Already' goes with the present perfect, and 'I' takes 'have' + past participle." },
+    { "q": "Neither the teacher nor the students ___ in the classroom.", "options": ["was", "were", "is", "has been"], "answer": 1, "explain": "With 'neither ... nor', the verb agrees with the nearer subject, 'students', which is plural." },
+    { "q": "___ honest man returned the lost wallet.", "options": ["A", "Much", "Few", "An"], "answer": 3, "explain": "'Honest' begins with a vowel sound (the h is silent), so we use 'an'." }
+  ]
+}

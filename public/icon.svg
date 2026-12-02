@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#FACC15"/>
+  <!-- graduation cap -->
+  <polygon points="256,92 386,146 256,200 126,146" fill="#FFFFFF"/>
+  <path d="M176 168 v40 c0 20 160 20 160 0 v-40 l-80 33 z" fill="#FFFFFF"/>
+  <rect x="372" y="146" width="8" height="58" fill="#FFFFFF"/>
+  <circle cx="376" cy="210" r="10" fill="#FFFFFF"/>
+  <!-- open book -->
+  <path d="M96 252 c60 -14 112 -6 160 26 c48 -32 100 -40 160 -26 v168 c-60 -14 -112 -6 -160 26 c-48 -32 -100 -40 -160 -26 z" fill="#14532D"/>
+  <path d="M116 268 c48 -9 92 -2 130 22 v138 c-38 -22 -82 -28 -130 -20 z" fill="#FFFFFF"/>
+  <path d="M396 268 c-48 -9 -92 -2 -130 22 v138 c38 -22 82 -28 130 -20 z" fill="#FFFFFF"/>
+</svg>

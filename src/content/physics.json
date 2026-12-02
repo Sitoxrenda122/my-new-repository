@@ -1,0 +1,125 @@
+{
+  "id": "physics",
+  "name": { "en": "Physics", "sw": "Fizikia" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Measurement",
+      "points": [
+        "Fundamental SI units: length – metre (m), mass – kilogram (kg), time – second (s).",
+        "Other SI base units include the ampere (A) for current and the kelvin (K) for temperature.",
+        "A metre rule measures length to the nearest 0.1 cm (1 mm).",
+        "A vernier caliper measures to 0.01 cm; a micrometer screw gauge measures to 0.01 mm.",
+        "Mass is measured with a beam balance; weight is measured with a spring balance.",
+        "The volume of an irregular solid is found by displacement of water in a measuring cylinder.",
+        "Density = mass ÷ volume; its SI unit is kg/m³.",
+        "The density of pure water is 1 g/cm³ (1000 kg/m³)."
+      ]
+    },
+    {
+      "topic": "Force",
+      "points": [
+        "A force is a push or a pull; its SI unit is the newton (N).",
+        "A force can change the shape, speed or direction of motion of a body.",
+        "Weight is the force of gravity on a body: W = mg, where g ≈ 10 N/kg on Earth.",
+        "Mass is the quantity of matter in a body and does not change from place to place; weight does.",
+        "Friction is a force that opposes relative motion between surfaces in contact.",
+        "Hooke's law: the extension of a spring is directly proportional to the load, provided the elastic limit is not exceeded.",
+        "Cohesion is attraction between molecules of the same substance; adhesion is attraction between different substances.",
+        "Surface tension makes a liquid surface behave like a stretched elastic skin."
+      ]
+    },
+    {
+      "topic": "Archimedes' Principle and Law of Flotation",
+      "points": [
+        "Upthrust is the upward force exerted by a fluid on a body immersed in it.",
+        "Archimedes' principle: when a body is wholly or partly immersed in a fluid, it experiences an upthrust equal to the weight of fluid displaced.",
+        "Upthrust = weight in air − apparent weight in the fluid.",
+        "Law of flotation: a floating body displaces a weight of fluid equal to its own weight.",
+        "A body floats if its density is less than that of the fluid, and sinks if its density is greater.",
+        "Relative density = density of substance ÷ density of water; it has no unit.",
+        "A hydrometer is used to measure the relative density of liquids.",
+        "Ships float because their shape displaces a large volume of water."
+      ]
+    },
+    {
+      "topic": "Pressure",
+      "points": [
+        "Pressure is force acting normally per unit area: P = F ÷ A.",
+        "The SI unit of pressure is the pascal (Pa), equal to 1 N/m².",
+        "Pressure in a liquid increases with depth: P = ρgh.",
+        "Liquid pressure acts equally in all directions at the same depth and does not depend on the shape of the container.",
+        "Atmospheric pressure is the pressure exerted by the weight of air above the Earth's surface.",
+        "Atmospheric pressure is measured with a barometer and decreases with altitude.",
+        "Pascal's principle: pressure applied to an enclosed fluid is transmitted equally throughout the fluid.",
+        "The hydraulic press and hydraulic brakes work on Pascal's principle."
+      ]
+    },
+    {
+      "topic": "Light",
+      "points": [
+        "Light travels in straight lines (rectilinear propagation), which explains shadows and eclipses.",
+        "The speed of light in a vacuum is about 3 × 10⁸ m/s.",
+        "A pinhole camera forms a real, inverted image.",
+        "Laws of reflection: the angle of incidence equals the angle of reflection.",
+        "The incident ray, the reflected ray and the normal all lie in the same plane.",
+        "A plane mirror image is virtual, upright, the same size, laterally inverted and as far behind the mirror as the object is in front.",
+        "Refraction is the bending of light as it passes from one medium to another, due to a change in speed.",
+        "Refractive index n = sin i ÷ sin r (Snell's law)."
+      ]
+    },
+    {
+      "topic": "Current Electricity",
+      "points": [
+        "Electric current is the rate of flow of electric charge; its SI unit is the ampere (A).",
+        "Current is measured with an ammeter connected in series with the component.",
+        "Potential difference is measured in volts (V) with a voltmeter connected in parallel.",
+        "Ohm's law: V = IR, provided temperature and other physical conditions remain constant.",
+        "Resistance is measured in ohms (Ω).",
+        "Resistors in series: R = R₁ + R₂ + …",
+        "Resistors in parallel: 1/R = 1/R₁ + 1/R₂ + …",
+        "Conductors (e.g. copper) allow current to flow easily; insulators (e.g. rubber, plastic) do not.",
+        "A fuse melts and breaks the circuit when the current becomes too large."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "SI unit of force", "a": "Newton (N)" },
+    { "q": "SI unit of pressure", "a": "Pascal (Pa)" },
+    { "q": "Density", "a": "Mass per unit volume" },
+    { "q": "Weight", "a": "Force of gravity acting on a body" },
+    { "q": "Upthrust", "a": "Upward force exerted by a fluid" },
+    { "q": "Archimedes' principle", "a": "Upthrust equals weight of fluid displaced" },
+    { "q": "Hooke's law", "a": "Extension proportional to load within elastic limit" },
+    { "q": "Micrometer screw gauge accuracy", "a": "0.01 mm" },
+    { "q": "Speed of light in a vacuum", "a": "About 3 × 10⁸ m/s" },
+    { "q": "Ohm's law", "a": "V = IR at constant temperature" },
+    { "q": "Ammeter", "a": "Measures current; connected in series" },
+    { "q": "Voltmeter", "a": "Measures potential difference; connected in parallel" },
+    { "q": "Refraction", "a": "Bending of light passing between media" },
+    { "q": "Lateral inversion", "a": "Left–right reversal of a plane mirror image" },
+    { "q": "Friction", "a": "Force opposing motion between surfaces in contact" }
+  ],
+  "questions": [
+    { "q": "What is the SI unit of mass?", "options": ["Gram", "Newton", "Pound", "Kilogram"], "answer": 3, "explain": "The kilogram is the SI base unit of mass." },
+    { "q": "Which instrument measures the diameter of a thin wire most accurately?", "options": ["Metre rule", "Micrometer screw gauge", "Tape measure", "Vernier caliper"], "answer": 1, "explain": "A micrometer screw gauge reads to 0.01 mm." },
+    { "q": "A block has a mass of 200 g and a volume of 50 cm³. What is its density?", "options": ["0.25 g/cm³", "10 g/cm³", "4 g/cm³", "250 g/cm³"], "answer": 2, "explain": "Density = 200 g ÷ 50 cm³ = 4 g/cm³." },
+    { "q": "What is the weight of a 5 kg mass on Earth? (Take g = 10 N/kg)", "options": ["50 N", "5 N", "0.5 N", "500 N"], "answer": 0, "explain": "W = mg = 5 × 10 = 50 N." },
+    { "q": "Which force opposes motion between two surfaces in contact?", "options": ["Upthrust", "Friction", "Tension", "Weight"], "answer": 1, "explain": "Friction always opposes relative motion between surfaces." },
+    { "q": "A spring stretches 2 cm under a load of 4 N. What is its extension under 10 N, within the elastic limit?", "options": ["5 cm", "4 cm", "2.5 cm", "20 cm"], "answer": 0, "explain": "By Hooke's law, extension = (10 ÷ 4) × 2 cm = 5 cm." },
+    { "q": "A body floats in a liquid when:", "options": ["It has no weight", "Its density is greater than that of the liquid", "The upthrust equals its weight", "The liquid pressure is zero"], "answer": 2, "explain": "By the law of flotation, a floating body's weight equals the upthrust." },
+    { "q": "A stone weighs 10 N in air and 6 N when fully immersed in water. What is the upthrust?", "options": ["16 N", "6 N", "10 N", "4 N"], "answer": 3, "explain": "Upthrust = 10 N − 6 N = 4 N." },
+    { "q": "A force of 100 N acts on an area of 2 m². What pressure does it exert?", "options": ["200 Pa", "0.02 Pa", "50 Pa", "102 Pa"], "answer": 2, "explain": "P = F ÷ A = 100 ÷ 2 = 50 Pa." },
+    { "q": "Pressure in a liquid does NOT depend on the:", "options": ["Depth", "Density of the liquid", "Acceleration due to gravity", "Shape of the container"], "answer": 3, "explain": "P = ρgh, so the shape of the container has no effect." },
+    { "q": "Which instrument is used to measure atmospheric pressure?", "options": ["Barometer", "Hydrometer", "Thermometer", "Ammeter"], "answer": 0, "explain": "A barometer measures atmospheric pressure." },
+    { "q": "A ray of light strikes a plane mirror at an angle of incidence of 30°. What is the angle of reflection?", "options": ["60°", "30°", "90°", "15°"], "answer": 1, "explain": "The angle of reflection equals the angle of incidence." },
+    { "q": "The image formed by a plane mirror is:", "options": ["Real and inverted", "Virtual and laterally inverted", "Real and magnified", "Virtual and diminished"], "answer": 1, "explain": "A plane mirror image is virtual, upright, same size and laterally inverted." },
+    { "q": "The bending of light as it passes from air into glass is called:", "options": ["Reflection", "Diffraction", "Refraction", "Lateral inversion"], "answer": 2, "explain": "Light bends at the boundary because its speed changes." },
+    { "q": "Which observation shows that light travels in straight lines?", "options": ["Formation of a rainbow", "Appearance of a mirage", "Magnification by a lens", "Formation of shadows"], "answer": 3, "explain": "Shadows form because light cannot bend around opaque objects." },
+    { "q": "A potential difference of 12 V is applied across a 4 Ω resistor. What current flows?", "options": ["3 A", "48 A", "0.33 A", "16 A"], "answer": 0, "explain": "I = V ÷ R = 12 ÷ 4 = 3 A." },
+    { "q": "What is the total resistance of a 2 Ω and a 3 Ω resistor connected in series?", "options": ["1.2 Ω", "6 Ω", "1 Ω", "5 Ω"], "answer": 3, "explain": "In series, R = 2 Ω + 3 Ω = 5 Ω." },
+    { "q": "How is an ammeter connected in a circuit?", "options": ["In parallel with the component", "Across the battery terminals only", "In series with the component", "Between the earth and live wires"], "answer": 2, "explain": "An ammeter must carry the same current as the component, so it goes in series." },
+    { "q": "Which of the following is a good conductor of electricity?", "options": ["Copper", "Rubber", "Dry wood", "Plastic"], "answer": 0, "explain": "Copper has free electrons that carry current easily." },
+    { "q": "What is the SI unit of electrical resistance?", "options": ["Ampere", "Ohm", "Volt", "Watt"], "answer": 1, "explain": "Resistance is measured in ohms (Ω)." }
+  ]
+}

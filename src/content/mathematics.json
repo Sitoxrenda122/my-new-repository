@@ -1,0 +1,126 @@
+{
+  "id": "mathematics",
+  "name": { "en": "Mathematics", "sw": "Hisabati" },
+  "level": "olevel",
+  "notes": [
+    {
+      "topic": "Indices and Logarithms",
+      "points": [
+        "To multiply powers of the same base, add the indices: a^m × a^n = a^(m+n).",
+        "To divide powers of the same base, subtract the indices: a^m ÷ a^n = a^(m−n).",
+        "A power of a power multiplies the indices: (a^m)^n = a^(mn).",
+        "a^0 = 1 for any non-zero a, and a^(−n) = 1/a^n.",
+        "A fractional index means a root: a^(1/n) = ⁿ√a, e.g. 8^(1/3) = 2.",
+        "If a^x = N then log_a N = x; e.g. 10² = 100 means log₁₀ 100 = 2.",
+        "log(MN) = log M + log N and log(M/N) = log M − log N.",
+        "log(M^n) = n log M; also log_a a = 1 and log_a 1 = 0.",
+        "Standard form writes a number as A × 10^n where 1 ≤ A < 10, e.g. 45 000 = 4.5 × 10⁴."
+      ]
+    },
+    {
+      "topic": "Algebraic Expressions and Factorisation",
+      "points": [
+        "Like terms have the same variables and powers; only like terms can be added or subtracted.",
+        "To expand brackets, multiply every term in one bracket by every term in the other: (a + b)(c + d) = ac + ad + bc + bd.",
+        "(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b².",
+        "Difference of two squares: a² − b² = (a − b)(a + b).",
+        "Always take out the highest common factor first, e.g. 6x + 9 = 3(2x + 3).",
+        "To factorise x² + bx + c, find two numbers that multiply to c and add to b, e.g. x² + 5x + 6 = (x + 2)(x + 3).",
+        "Simplify algebraic fractions by factorising the numerator and denominator, then cancelling common factors.",
+        "To change the subject of a formula, do the same operation to both sides, e.g. v = u + at gives t = (v − u)/a."
+      ]
+    },
+    {
+      "topic": "Linear, Simultaneous and Quadratic Equations",
+      "points": [
+        "A linear equation has the variable to the power 1, e.g. 2x + 3 = 11 gives 2x = 8, so x = 4.",
+        "Whatever you do to one side of an equation, you must do to the other side.",
+        "Simultaneous equations can be solved by substitution or by elimination.",
+        "Elimination example: x + y = 7 and x − y = 1; adding gives 2x = 8, so x = 4 and y = 3.",
+        "A quadratic equation has the form ax² + bx + c = 0, where a ≠ 0.",
+        "Quadratics are solved by factorisation, completing the square, or the formula x = (−b ± √(b² − 4ac)) / 2a.",
+        "If (x − 2)(x − 3) = 0, then x − 2 = 0 or x − 3 = 0, so x = 2 or x = 3.",
+        "The discriminant b² − 4ac: positive gives two real roots, zero gives one repeated root, negative gives no real roots."
+      ]
+    },
+    {
+      "topic": "Coordinate Geometry",
+      "points": [
+        "A point is written as (x, y): x is the horizontal position and y is the vertical position.",
+        "Gradient of a line through (x₁, y₁) and (x₂, y₂): m = (y₂ − y₁)/(x₂ − x₁).",
+        "The equation of a straight line is y = mx + c, where m is the gradient and c is the y-intercept.",
+        "Midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+        "Distance between two points = √((x₂ − x₁)² + (y₂ − y₁)²).",
+        "Parallel lines have equal gradients.",
+        "Perpendicular lines have gradients whose product is −1, i.e. m₁ × m₂ = −1.",
+        "To find the x-intercept put y = 0; to find the y-intercept put x = 0."
+      ]
+    },
+    {
+      "topic": "Pythagoras' Theorem and Trigonometry",
+      "points": [
+        "In a right-angled triangle the hypotenuse is the longest side and is opposite the right angle.",
+        "Pythagoras' theorem: c² = a² + b², e.g. sides 3 cm and 4 cm give a hypotenuse of 5 cm.",
+        "sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH CAH TOA).",
+        "Special values: sin 30° = 1/2, cos 60° = 1/2 and tan 45° = 1.",
+        "sin 60° = cos 30° = √3/2, and sin 45° = cos 45° = √2/2.",
+        "Useful identities: tan θ = sin θ / cos θ and sin²θ + cos²θ = 1.",
+        "The angle of elevation is measured upwards from the horizontal; the angle of depression is measured downwards from the horizontal.",
+        "For any triangle, sine rule: a/sin A = b/sin B = c/sin C; cosine rule: a² = b² + c² − 2bc cos A."
+      ]
+    },
+    {
+      "topic": "Statistics and Probability",
+      "points": [
+        "Mean = sum of all values ÷ number of values.",
+        "Median is the middle value after arranging the data in order; for an even number of values, take the mean of the two middle values.",
+        "Mode is the value that occurs most often.",
+        "Range = largest value − smallest value.",
+        "For grouped data, mean = Σfx ÷ Σf, where x is the class mark (mid-value) of each class.",
+        "Data can be displayed using bar charts, pie charts, histograms and frequency polygons.",
+        "In a pie chart, the angle of a sector = (frequency ÷ total frequency) × 360°.",
+        "Probability of an event = number of favourable outcomes ÷ total number of possible outcomes.",
+        "Probability lies between 0 (impossible) and 1 (certain), and P(not A) = 1 − P(A)."
+      ]
+    }
+  ],
+  "flashcards": [
+    { "q": "Pythagoras' theorem", "a": "c² = a² + b² (c is the hypotenuse)" },
+    { "q": "Quadratic formula", "a": "x = (−b ± √(b² − 4ac)) / 2a" },
+    { "q": "Gradient of a line through two points", "a": "m = (y₂ − y₁)/(x₂ − x₁)" },
+    { "q": "Equation of a straight line", "a": "y = mx + c" },
+    { "q": "a^m × a^n", "a": "a^(m+n)" },
+    { "q": "log(MN)", "a": "log M + log N" },
+    { "q": "sin θ in a right-angled triangle", "a": "Opposite ÷ hypotenuse" },
+    { "q": "cos θ in a right-angled triangle", "a": "Adjacent ÷ hypotenuse" },
+    { "q": "tan θ in a right-angled triangle", "a": "Opposite ÷ adjacent" },
+    { "q": "Sum of interior angles of an n-sided polygon", "a": "(n − 2) × 180°" },
+    { "q": "Simple interest formula", "a": "I = PRT/100" },
+    { "q": "Area of a circle", "a": "πr²" },
+    { "q": "Mode of a set of data", "a": "The value that occurs most often" },
+    { "q": "Factorise a² − b²", "a": "(a − b)(a + b)" },
+    { "q": "Probability of an impossible event", "a": "0" }
+  ],
+  "questions": [
+    { "q": "Simplify 2³ × 2⁴.", "options": ["2¹²", "2⁷", "4⁷", "2¹"], "answer": 1, "explain": "Add the indices when multiplying the same base: 3 + 4 = 7, so 2⁷ = 128." },
+    { "q": "Find the value of log₁₀ 1000.", "options": ["30", "100", "3", "0.3"], "answer": 2, "explain": "10³ = 1000, so log₁₀ 1000 = 3." },
+    { "q": "Solve 3x − 5 = 16.", "options": ["x = 7", "x = 11/3", "x = 3", "x = 21"], "answer": 0, "explain": "3x = 16 + 5 = 21, so x = 21 ÷ 3 = 7." },
+    { "q": "Factorise x² − 9.", "options": ["(x − 9)(x + 1)", "(x − 3)²", "(x + 9)(x − 1)", "(x − 3)(x + 3)"], "answer": 3, "explain": "x² − 9 is a difference of two squares: x² − 3² = (x − 3)(x + 3)." },
+    { "q": "Solve x² − 5x + 6 = 0.", "options": ["x = −2 or x = −3", "x = 2 or x = 3", "x = 1 or x = 6", "x = −1 or x = 6"], "answer": 1, "explain": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3." },
+    { "q": "Find the gradient of the line through (1, 2) and (3, 8).", "options": ["3", "1/3", "2", "6"], "answer": 0, "explain": "m = (8 − 2)/(3 − 1) = 6/2 = 3." },
+    { "q": "A right-angled triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse.", "options": ["14 cm", "12 cm", "10 cm", "48 cm"], "answer": 2, "explain": "c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10 cm." },
+    { "q": "What is the exact value of sin 30°?", "options": ["√3/2", "1", "1/2", "√2/2"], "answer": 2, "explain": "sin 30° = 1/2 is a standard special-angle value." },
+    { "q": "Find the mean of 4, 7, 9, 10 and 15.", "options": ["10", "7", "45", "9"], "answer": 3, "explain": "Sum = 4 + 7 + 9 + 10 + 15 = 45 and 45 ÷ 5 = 9." },
+    { "q": "A bag has 3 red balls and 5 blue balls. What is the probability of picking a red ball at random?", "options": ["3/5", "5/8", "3/8", "1/3"], "answer": 2, "explain": "There are 3 red balls out of 3 + 5 = 8 balls, so P(red) = 3/8." },
+    { "q": "Evaluate 16^(1/2) × 27^(1/3).", "options": ["7", "12", "43", "36"], "answer": 1, "explain": "16^(1/2) = 4 and 27^(1/3) = 3, so 4 × 3 = 12." },
+    { "q": "What is the sum of the interior angles of a hexagon?", "options": ["540°", "1080°", "360°", "720°"], "answer": 3, "explain": "(n − 2) × 180° = (6 − 2) × 180° = 720°." },
+    { "q": "Find the simple interest on TZS 200,000 at 5% per annum for 3 years.", "options": ["TZS 30,000", "TZS 10,000", "TZS 3,000", "TZS 230,000"], "answer": 0, "explain": "I = PRT/100 = 200,000 × 5 × 3 ÷ 100 = 30,000." },
+    { "q": "Find the midpoint of the line joining (2, 4) and (6, −2).", "options": ["(8, 2)", "(4, 3)", "(4, 1)", "(2, −3)"], "answer": 2, "explain": "Midpoint = ((2 + 6)/2, (4 + (−2))/2) = (4, 1)." },
+    { "q": "Which is the equation of the line with gradient 2 passing through (0, −3)?", "options": ["y = −3x + 2", "y = 2x + 3", "y = 3x − 2", "y = 2x − 3"], "answer": 3, "explain": "Using y = mx + c with m = 2 and y-intercept c = −3 gives y = 2x − 3." },
+    { "q": "Solve the simultaneous equations x + y = 7 and x − y = 1.", "options": ["x = 3, y = 4", "x = 4, y = 3", "x = 5, y = 2", "x = 6, y = 1"], "answer": 1, "explain": "Adding gives 2x = 8, so x = 4, then y = 7 − 4 = 3." },
+    { "q": "Expand (x + 3)(x − 2).", "options": ["x² + x − 6", "x² − x − 6", "x² + 5x − 6", "x² − 6"], "answer": 0, "explain": "x² − 2x + 3x − 6 = x² + x − 6." },
+    { "q": "Find the median of 3, 8, 5, 12, 7, 10.", "options": ["7", "8", "6.5", "7.5"], "answer": 3, "explain": "In order: 3, 5, 7, 8, 10, 12; the middle values are 7 and 8, so the median is (7 + 8)/2 = 7.5." },
+    { "q": "Find the area of a circle of radius 7 cm (take π = 22/7).", "options": ["44 cm²", "154 cm²", "49 cm²", "308 cm²"], "answer": 1, "explain": "A = πr² = 22/7 × 7 × 7 = 154 cm²." },
+    { "q": "Given log 2 = 0.3010, find log 8.", "options": ["0.9030", "2.4080", "0.6020", "1.2040"], "answer": 0, "explain": "log 8 = log 2³ = 3 × 0.3010 = 0.9030." }
+  ]
+}
