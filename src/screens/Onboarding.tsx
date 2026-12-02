@@ -1,8 +1,8 @@
 import { useState } from 'preact/hooks';
 import { CLASSES, t } from '../i18n';
-import { getState, setState } from '../store';
+import { getState, setState, type User } from '../store';
 import { SUBJECTS } from '../content';
-import { Icon, Logo, go } from '../components/ui';
+import { Header, Icon, Logo, go } from '../components/ui';
 
 export function Onboarding() {
   const [step, setStep] = useState<'welcome' | 'lang' | 'signup'>('welcome');
@@ -49,9 +49,15 @@ function Language({ next }: { next: () => void }) {
 }
 
 function SignUp() {
+  return <AccountForm title={t('signUp')} submitLabel={t('createAccount')} onDone={() => go('home')} />;
+}
+
+/** Shared by sign-up and Edit Profile. */
+export function AccountForm(props: { initial?: User; title: string; submitLabel: string; back?: boolean; onDone: () => void }) {
   const lang = getState().lang;
-  const [f, setF] = useState({ name: '', school: '', cls: '', email: '' });
-  const [subjects, setSubjects] = useState<string[]>([]);
+  const init = props.initial;
+  const [f, setF] = useState({ name: init?.name ?? '', school: init?.school ?? '', cls: init?.cls ?? '', email: init?.email ?? '' });
+  const [subjects, setSubjects] = useState<string[]>(init?.subjects ?? []);
   const [tried, setTried] = useState(false);
 
   const errs = {
@@ -70,7 +76,7 @@ function SignUp() {
     setState({
       user: { name: f.name.trim(), school: f.school.trim(), cls: f.cls, email: f.email.trim(), subjects },
     });
-    go('home');
+    props.onDone();
   };
 
   const input = (key: 'name' | 'school' | 'email', type: 'text' | 'email' = 'text', auto = '') => (
@@ -89,9 +95,7 @@ function SignUp() {
 
   return (
     <main class="page no-nav">
-      <header class="header">
-        <h1>{t('signUp')}</h1>
-      </header>
+      <Header title={props.title} back={props.back} />
       <form onSubmit={submit} noValidate>
         {input('name', 'text', 'name')}
         {input('school', 'text', 'organization')}
@@ -126,7 +130,7 @@ function SignUp() {
           {tried && errs.subjects && <small class="err">{errs.subjects}</small>}
         </div>
         <button class="btn" type="submit">
-          {t('createAccount')}
+          {props.submitLabel}
         </button>
         <p class="note" style={{ textAlign: 'center' }}>
           {t('savedOnPhone')}

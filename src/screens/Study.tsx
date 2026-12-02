@@ -19,7 +19,9 @@ function SubjectList() {
     <main class="page">
       <Header title={t('study')} />
       <div class="list">
-        {orderedSubjects().map((id) =>
+        {orderedSubjects()
+          .filter((id) => PACKS[id] || getState().user?.subjects.includes(id))
+          .map((id) =>
           PACKS[id] ? (
             <Row icon="book" title={subjectName(id)} sub={`${t('formLevel')} · ${subjectProgress(id)}%`} onClick={() => go(`study/${id}`)} />
           ) : (

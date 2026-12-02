@@ -3,7 +3,7 @@ import { getState } from './store';
 export type Lang = 'en' | 'sw';
 
 const en = {
-  welcome: 'Welcome to ShuleVibes',
+  welcome: 'Karibu to ShuleVibes',
   tagline: 'Soma Kijanja, Study Smart',
   forAll: 'For Standard 1 to Form 6 - 100% Free',
   getStarted: 'Get Started',
@@ -30,7 +30,10 @@ const en = {
   goodEvening: 'Good evening',
   todaysLearning: "Today's Learning",
   yourProgress: 'Your Progress',
-  continueLeft: 'Continue where you left off',
+  continueLeft: 'Continue Learning',
+  editProfile: 'Edit Profile',
+  save: 'Save',
+  complete: 'complete',
   nothingYet: 'Nothing yet. Open a subject to start.',
   readNotes: 'Read notes',
   takeQuiz: '10-question quiz',
@@ -124,7 +127,10 @@ const sw: typeof en = {
   goodEvening: 'Habari za jioni',
   todaysLearning: 'Mafunzo ya Leo',
   yourProgress: 'Maendeleo Yako',
-  continueLeft: 'Endelea ulipoishia',
+  continueLeft: 'Endelea Kujifunza',
+  editProfile: 'Hariri Wasifu',
+  save: 'Hifadhi',
+  complete: 'imekamilika',
   nothingYet: 'Bado hakuna. Fungua somo kuanza.',
   readNotes: 'Soma notisi',
   takeQuiz: 'Jaribio la maswali 10',

@@ -195,3 +195,15 @@ h2 { font-size: 19px; margin: 24px 0 8px; }
 .seg button.on { background: var(--yellow); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.big-num { font-size: 36px; font-weight: 800; margin: 0 0 10px; line-height: 1.1; }
+.big-num span { font-size: 17px; font-weight: 600; color: var(--muted); }
+
+.me { display: flex; align-items: center; gap: 14px; margin: 16px 0 8px; }
+.me-badge {
+  width: 64px; height: 64px; flex: none; border-radius: 16px;
+  display: grid; place-items: center; background: var(--yellow); color: #111;
+  font-size: 26px; font-weight: 800;
+}
+.me h2 { margin: 0; font-size: 22px; }
+.me p { margin: 2px 0 0; color: var(--muted); }

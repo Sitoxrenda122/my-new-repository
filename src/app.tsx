@@ -30,7 +30,7 @@ export function App() {
       {tab === 'home' && <Home />}
       {tab === 'study' && <Study route={route} />}
       {tab === 'exercise' && <Exercise route={route} />}
-      {tab === 'profile' && <Profile />}
+      {tab === 'profile' && <Profile route={route} />}
       {!focus && (
         <nav class="tabs" aria-label="Main">
           <div class="tabs-inner">

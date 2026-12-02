@@ -22,15 +22,15 @@ export function Home() {
     const next = PACKS[id].notes.findIndex((_, i) => !read.includes(i));
     if (next >= 0)
       items.push({
-        title: PACKS[id].notes[next].topic,
-        sub: `${t('readNotes')} · ${subjectName(id)}`,
+        title: subjectName(id),
+        sub: `${t('readNotes')} · ${PACKS[id].notes[next].topic}`,
         icon: 'notes',
         path: `study/${id}/notes/${next}`,
       });
   }
   if (mine.length) {
     const id = mine[new Date().getDate() % mine.length];
-    items.push({ title: t('takeQuiz'), sub: subjectName(id), icon: 'pencil', path: `exercise/quiz/${id}` });
+    items.push({ title: subjectName(id), sub: t('takeQuiz'), icon: 'pencil', path: `exercise/quiz/${id}` });
   }
 
   const last = s.last && PACKS[s.last.subject] ? s.last : null;
@@ -68,11 +68,13 @@ export function Home() {
 
       <h2>{t('yourProgress')}</h2>
       <div class="box">
-        <div class="bar-label">
-          <span>{mine.map(subjectName).join(', ') || '-'}</span>
-          <span>{progress}%</span>
-        </div>
+        <p class="big-num">
+          {progress}% <span>{t('complete')}</span>
+        </p>
         <Bar value={progress} />
+        <p class="note" style={{ margin: '8px 0 0' }}>
+          {mine.map(subjectName).join(' · ') || '-'}
+        </p>
       </div>
 
       <h2>{t('continueLeft')}</h2>

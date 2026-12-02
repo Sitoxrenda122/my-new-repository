@@ -27,7 +27,7 @@ no fake data.
 ## Screens
 
 ### Onboarding
-1. **Welcome** — logo, "Welcome to ShuleVibes", "Soma Kijanja, Study Smart",
+1. **Welcome** — logo, "Karibu to ShuleVibes", "Soma Kijanja, Study Smart",
    "For Standard 1 to Form 6 - 100% Free", yellow **Get Started**.
 2. **Choose language** — "Choose your language / Chagua lugha yako", two big options English / Kiswahili,
    yellow **Continue**.
@@ -35,12 +35,15 @@ no fake data.
    (multi-select chips), yellow **Create Account**.
 
 ### After sign up — only 4 pages (bottom tabs)
-1. **Home** — "Good morning, Amina · Form 3", Today's Learning list, Your Progress (straight bar),
-   Continue where you left off.
-2. **Study – Masomo** — subjects list; inside each: Past Papers 2015–2026, 1-page Notes, Flashcards. Offline.
+1. **Home** — "Good morning, Amina · Form 3", Today's Learning (subject first, e.g. Biology, Mathematics),
+   Your Progress (big percentage + straight bar), Continue Learning.
+2. **Study – Masomo** — subjects that have content plus the learner's own choices; inside each: Past Papers 2015–2026, 1-page Notes, Flashcards. Offline.
 3. **Exercise – Mazoezi** — Quiz (10 questions + timer), Mock Exam NECTA-style with timer, Past Results list.
-4. **Profile – Wasifu** — Name, School, Class, Email, progress per subject (simple bars),
-   Settings: Language, Notifications, Log Out.
+4. **Profile – Wasifu** — name + class header, School, Email, Edit Profile, progress per subject
+   (simple bars), Settings: Language, Notifications, Log Out.
+
+*Spec V2 (replaces V1): "Karibu to ShuleVibes", subject-first Today's Learning, big progress %,
+"Continue Learning", Edit Profile.*
 
 ## Technical decisions
 
