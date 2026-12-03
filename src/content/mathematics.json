@@ -1,6 +1,9 @@
 {
   "id": "mathematics",
-  "name": { "en": "Mathematics", "sw": "Hisabati" },
+  "name": {
+    "en": "Mathematics",
+    "sw": "Hisabati"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -85,42 +88,515 @@
     }
   ],
   "flashcards": [
-    { "q": "Pythagoras' theorem", "a": "c² = a² + b² (c is the hypotenuse)" },
-    { "q": "Quadratic formula", "a": "x = (−b ± √(b² − 4ac)) / 2a" },
-    { "q": "Gradient of a line through two points", "a": "m = (y₂ − y₁)/(x₂ − x₁)" },
-    { "q": "Equation of a straight line", "a": "y = mx + c" },
-    { "q": "a^m × a^n", "a": "a^(m+n)" },
-    { "q": "log(MN)", "a": "log M + log N" },
-    { "q": "sin θ in a right-angled triangle", "a": "Opposite ÷ hypotenuse" },
-    { "q": "cos θ in a right-angled triangle", "a": "Adjacent ÷ hypotenuse" },
-    { "q": "tan θ in a right-angled triangle", "a": "Opposite ÷ adjacent" },
-    { "q": "Sum of interior angles of an n-sided polygon", "a": "(n − 2) × 180°" },
-    { "q": "Simple interest formula", "a": "I = PRT/100" },
-    { "q": "Area of a circle", "a": "πr²" },
-    { "q": "Mode of a set of data", "a": "The value that occurs most often" },
-    { "q": "Factorise a² − b²", "a": "(a − b)(a + b)" },
-    { "q": "Probability of an impossible event", "a": "0" }
+    {
+      "q": "Pythagoras' theorem",
+      "a": "c² = a² + b² (c is the hypotenuse)"
+    },
+    {
+      "q": "Quadratic formula",
+      "a": "x = (−b ± √(b² − 4ac)) / 2a"
+    },
+    {
+      "q": "Gradient of a line through two points",
+      "a": "m = (y₂ − y₁)/(x₂ − x₁)"
+    },
+    {
+      "q": "Equation of a straight line",
+      "a": "y = mx + c"
+    },
+    {
+      "q": "a^m × a^n",
+      "a": "a^(m+n)"
+    },
+    {
+      "q": "log(MN)",
+      "a": "log M + log N"
+    },
+    {
+      "q": "sin θ in a right-angled triangle",
+      "a": "Opposite ÷ hypotenuse"
+    },
+    {
+      "q": "cos θ in a right-angled triangle",
+      "a": "Adjacent ÷ hypotenuse"
+    },
+    {
+      "q": "tan θ in a right-angled triangle",
+      "a": "Opposite ÷ adjacent"
+    },
+    {
+      "q": "Sum of interior angles of an n-sided polygon",
+      "a": "(n − 2) × 180°"
+    },
+    {
+      "q": "Simple interest formula",
+      "a": "I = PRT/100"
+    },
+    {
+      "q": "Area of a circle",
+      "a": "πr²"
+    },
+    {
+      "q": "Mode of a set of data",
+      "a": "The value that occurs most often"
+    },
+    {
+      "q": "Factorise a² − b²",
+      "a": "(a − b)(a + b)"
+    },
+    {
+      "q": "Probability of an impossible event",
+      "a": "0"
+    }
   ],
   "questions": [
-    { "q": "Simplify 2³ × 2⁴.", "options": ["2¹²", "2⁷", "4⁷", "2¹"], "answer": 1, "explain": "Add the indices when multiplying the same base: 3 + 4 = 7, so 2⁷ = 128." },
-    { "q": "Find the value of log₁₀ 1000.", "options": ["30", "100", "3", "0.3"], "answer": 2, "explain": "10³ = 1000, so log₁₀ 1000 = 3." },
-    { "q": "Solve 3x − 5 = 16.", "options": ["x = 7", "x = 11/3", "x = 3", "x = 21"], "answer": 0, "explain": "3x = 16 + 5 = 21, so x = 21 ÷ 3 = 7." },
-    { "q": "Factorise x² − 9.", "options": ["(x − 9)(x + 1)", "(x − 3)²", "(x + 9)(x − 1)", "(x − 3)(x + 3)"], "answer": 3, "explain": "x² − 9 is a difference of two squares: x² − 3² = (x − 3)(x + 3)." },
-    { "q": "Solve x² − 5x + 6 = 0.", "options": ["x = −2 or x = −3", "x = 2 or x = 3", "x = 1 or x = 6", "x = −1 or x = 6"], "answer": 1, "explain": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3." },
-    { "q": "Find the gradient of the line through (1, 2) and (3, 8).", "options": ["3", "1/3", "2", "6"], "answer": 0, "explain": "m = (8 − 2)/(3 − 1) = 6/2 = 3." },
-    { "q": "A right-angled triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse.", "options": ["14 cm", "12 cm", "10 cm", "48 cm"], "answer": 2, "explain": "c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10 cm." },
-    { "q": "What is the exact value of sin 30°?", "options": ["√3/2", "1", "1/2", "√2/2"], "answer": 2, "explain": "sin 30° = 1/2 is a standard special-angle value." },
-    { "q": "Find the mean of 4, 7, 9, 10 and 15.", "options": ["10", "7", "45", "9"], "answer": 3, "explain": "Sum = 4 + 7 + 9 + 10 + 15 = 45 and 45 ÷ 5 = 9." },
-    { "q": "A bag has 3 red balls and 5 blue balls. What is the probability of picking a red ball at random?", "options": ["3/5", "5/8", "3/8", "1/3"], "answer": 2, "explain": "There are 3 red balls out of 3 + 5 = 8 balls, so P(red) = 3/8." },
-    { "q": "Evaluate 16^(1/2) × 27^(1/3).", "options": ["7", "12", "43", "36"], "answer": 1, "explain": "16^(1/2) = 4 and 27^(1/3) = 3, so 4 × 3 = 12." },
-    { "q": "What is the sum of the interior angles of a hexagon?", "options": ["540°", "1080°", "360°", "720°"], "answer": 3, "explain": "(n − 2) × 180° = (6 − 2) × 180° = 720°." },
-    { "q": "Find the simple interest on TZS 200,000 at 5% per annum for 3 years.", "options": ["TZS 30,000", "TZS 10,000", "TZS 3,000", "TZS 230,000"], "answer": 0, "explain": "I = PRT/100 = 200,000 × 5 × 3 ÷ 100 = 30,000." },
-    { "q": "Find the midpoint of the line joining (2, 4) and (6, −2).", "options": ["(8, 2)", "(4, 3)", "(4, 1)", "(2, −3)"], "answer": 2, "explain": "Midpoint = ((2 + 6)/2, (4 + (−2))/2) = (4, 1)." },
-    { "q": "Which is the equation of the line with gradient 2 passing through (0, −3)?", "options": ["y = −3x + 2", "y = 2x + 3", "y = 3x − 2", "y = 2x − 3"], "answer": 3, "explain": "Using y = mx + c with m = 2 and y-intercept c = −3 gives y = 2x − 3." },
-    { "q": "Solve the simultaneous equations x + y = 7 and x − y = 1.", "options": ["x = 3, y = 4", "x = 4, y = 3", "x = 5, y = 2", "x = 6, y = 1"], "answer": 1, "explain": "Adding gives 2x = 8, so x = 4, then y = 7 − 4 = 3." },
-    { "q": "Expand (x + 3)(x − 2).", "options": ["x² + x − 6", "x² − x − 6", "x² + 5x − 6", "x² − 6"], "answer": 0, "explain": "x² − 2x + 3x − 6 = x² + x − 6." },
-    { "q": "Find the median of 3, 8, 5, 12, 7, 10.", "options": ["7", "8", "6.5", "7.5"], "answer": 3, "explain": "In order: 3, 5, 7, 8, 10, 12; the middle values are 7 and 8, so the median is (7 + 8)/2 = 7.5." },
-    { "q": "Find the area of a circle of radius 7 cm (take π = 22/7).", "options": ["44 cm²", "154 cm²", "49 cm²", "308 cm²"], "answer": 1, "explain": "A = πr² = 22/7 × 7 × 7 = 154 cm²." },
-    { "q": "Given log 2 = 0.3010, find log 8.", "options": ["0.9030", "2.4080", "0.6020", "1.2040"], "answer": 0, "explain": "log 8 = log 2³ = 3 × 0.3010 = 0.9030." }
+    {
+      "q": "Simplify 2³ × 2⁴.",
+      "options": [
+        "2¹²",
+        "2⁷",
+        "4⁷",
+        "2¹"
+      ],
+      "answer": 1,
+      "explain": "Add the indices when multiplying the same base: 3 + 4 = 7, so 2⁷ = 128."
+    },
+    {
+      "q": "Find the value of log₁₀ 1000.",
+      "options": [
+        "30",
+        "100",
+        "3",
+        "0.3"
+      ],
+      "answer": 2,
+      "explain": "10³ = 1000, so log₁₀ 1000 = 3."
+    },
+    {
+      "q": "Solve 3x − 5 = 16.",
+      "options": [
+        "x = 7",
+        "x = 11/3",
+        "x = 3",
+        "x = 21"
+      ],
+      "answer": 0,
+      "explain": "3x = 16 + 5 = 21, so x = 21 ÷ 3 = 7."
+    },
+    {
+      "q": "Factorise x² − 9.",
+      "options": [
+        "(x − 9)(x + 1)",
+        "(x − 3)²",
+        "(x + 9)(x − 1)",
+        "(x − 3)(x + 3)"
+      ],
+      "answer": 3,
+      "explain": "x² − 9 is a difference of two squares: x² − 3² = (x − 3)(x + 3)."
+    },
+    {
+      "q": "Solve x² − 5x + 6 = 0.",
+      "options": [
+        "x = −2 or x = −3",
+        "x = 2 or x = 3",
+        "x = 1 or x = 6",
+        "x = −1 or x = 6"
+      ],
+      "answer": 1,
+      "explain": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3."
+    },
+    {
+      "q": "Find the gradient of the line through (1, 2) and (3, 8).",
+      "options": [
+        "3",
+        "1/3",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "m = (8 − 2)/(3 − 1) = 6/2 = 3."
+    },
+    {
+      "q": "A right-angled triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse.",
+      "options": [
+        "14 cm",
+        "12 cm",
+        "10 cm",
+        "48 cm"
+      ],
+      "answer": 2,
+      "explain": "c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10 cm."
+    },
+    {
+      "q": "What is the exact value of sin 30°?",
+      "options": [
+        "√3/2",
+        "1",
+        "1/2",
+        "√2/2"
+      ],
+      "answer": 2,
+      "explain": "sin 30° = 1/2 is a standard special-angle value."
+    },
+    {
+      "q": "Find the mean of 4, 7, 9, 10 and 15.",
+      "options": [
+        "10",
+        "7",
+        "45",
+        "9"
+      ],
+      "answer": 3,
+      "explain": "Sum = 4 + 7 + 9 + 10 + 15 = 45 and 45 ÷ 5 = 9."
+    },
+    {
+      "q": "A bag has 3 red balls and 5 blue balls. What is the probability of picking a red ball at random?",
+      "options": [
+        "3/5",
+        "5/8",
+        "3/8",
+        "1/3"
+      ],
+      "answer": 2,
+      "explain": "There are 3 red balls out of 3 + 5 = 8 balls, so P(red) = 3/8."
+    },
+    {
+      "q": "Evaluate 16^(1/2) × 27^(1/3).",
+      "options": [
+        "7",
+        "12",
+        "43",
+        "36"
+      ],
+      "answer": 1,
+      "explain": "16^(1/2) = 4 and 27^(1/3) = 3, so 4 × 3 = 12."
+    },
+    {
+      "q": "What is the sum of the interior angles of a hexagon?",
+      "options": [
+        "540°",
+        "1080°",
+        "360°",
+        "720°"
+      ],
+      "answer": 3,
+      "explain": "(n − 2) × 180° = (6 − 2) × 180° = 720°."
+    },
+    {
+      "q": "Find the simple interest on TZS 200,000 at 5% per annum for 3 years.",
+      "options": [
+        "TZS 30,000",
+        "TZS 10,000",
+        "TZS 3,000",
+        "TZS 230,000"
+      ],
+      "answer": 0,
+      "explain": "I = PRT/100 = 200,000 × 5 × 3 ÷ 100 = 30,000."
+    },
+    {
+      "q": "Find the midpoint of the line joining (2, 4) and (6, −2).",
+      "options": [
+        "(8, 2)",
+        "(4, 3)",
+        "(4, 1)",
+        "(2, −3)"
+      ],
+      "answer": 2,
+      "explain": "Midpoint = ((2 + 6)/2, (4 + (−2))/2) = (4, 1)."
+    },
+    {
+      "q": "Which is the equation of the line with gradient 2 passing through (0, −3)?",
+      "options": [
+        "y = −3x + 2",
+        "y = 2x + 3",
+        "y = 3x − 2",
+        "y = 2x − 3"
+      ],
+      "answer": 3,
+      "explain": "Using y = mx + c with m = 2 and y-intercept c = −3 gives y = 2x − 3."
+    },
+    {
+      "q": "Solve the simultaneous equations x + y = 7 and x − y = 1.",
+      "options": [
+        "x = 3, y = 4",
+        "x = 4, y = 3",
+        "x = 5, y = 2",
+        "x = 6, y = 1"
+      ],
+      "answer": 1,
+      "explain": "Adding gives 2x = 8, so x = 4, then y = 7 − 4 = 3."
+    },
+    {
+      "q": "Expand (x + 3)(x − 2).",
+      "options": [
+        "x² + x − 6",
+        "x² − x − 6",
+        "x² + 5x − 6",
+        "x² − 6"
+      ],
+      "answer": 0,
+      "explain": "x² − 2x + 3x − 6 = x² + x − 6."
+    },
+    {
+      "q": "Find the median of 3, 8, 5, 12, 7, 10.",
+      "options": [
+        "7",
+        "8",
+        "6.5",
+        "7.5"
+      ],
+      "answer": 3,
+      "explain": "In order: 3, 5, 7, 8, 10, 12; the middle values are 7 and 8, so the median is (7 + 8)/2 = 7.5."
+    },
+    {
+      "q": "Find the area of a circle of radius 7 cm (take π = 22/7).",
+      "options": [
+        "44 cm²",
+        "154 cm²",
+        "49 cm²",
+        "308 cm²"
+      ],
+      "answer": 1,
+      "explain": "A = πr² = 22/7 × 7 × 7 = 154 cm²."
+    },
+    {
+      "q": "Given log 2 = 0.3010, find log 8.",
+      "options": [
+        "0.9030",
+        "2.4080",
+        "0.6020",
+        "1.2040"
+      ],
+      "answer": 0,
+      "explain": "log 8 = log 2³ = 3 × 0.3010 = 0.9030."
+    }
+  ],
+  "short": [
+    {
+      "q": "(a) Simplify (27^(2/3) × 16^(3/4)) ÷ 2^3. (b) Solve log2 x + log2 (x − 2) = 3.",
+      "points": [
+        "27^(2/3) = 3^2 = 9 and 16^(3/4) = 2^3 = 8",
+        "(9 × 8) ÷ 8 = 9",
+        "log2 [x(x − 2)] = 3, so x^2 − 2x = 2^3 = 8",
+        "x^2 − 2x − 8 = 0 factorises to (x − 4)(x + 2) = 0",
+        "x = 4 (x = −2 rejected because the log of a negative number is undefined)"
+      ]
+    },
+    {
+      "q": "(a) Factorise completely 3x^2 − 12. (b) Simplify (x^2 − 9)/(x^2 + x − 6).",
+      "points": [
+        "3x^2 − 12 = 3(x^2 − 4)",
+        "= 3(x − 2)(x + 2) (difference of two squares)",
+        "x^2 − 9 = (x − 3)(x + 3)",
+        "x^2 + x − 6 = (x + 3)(x − 2)",
+        "Cancel (x + 3): answer (x − 3)/(x − 2)"
+      ]
+    },
+    {
+      "q": "(a) Solve the simultaneous equations 3x + 2y = 16 and x − y = 2. (b) Solve 2x^2 − 5x − 3 = 0 by factorisation.",
+      "points": [
+        "From x − y = 2, x = y + 2; substitute: 3(y + 2) + 2y = 16",
+        "5y + 6 = 16, so y = 2",
+        "x = 2 + 2 = 4 (check: 3(4) + 2(2) = 16)",
+        "2x^2 − 6x + x − 3 = 0 gives (2x + 1)(x − 3) = 0",
+        "x = 3 or x = −1/2"
+      ]
+    },
+    {
+      "q": "Solve x^2 + 6x + 2 = 0 by completing the square, giving your answers correct to 2 decimal places.",
+      "points": [
+        "x^2 + 6x = −2",
+        "Add (6/2)^2 = 9 to both sides: x^2 + 6x + 9 = 7",
+        "(x + 3)^2 = 7, so x + 3 = ±√7",
+        "x = −3 ± √7 (√7 ≈ 2.6458)",
+        "x ≈ −0.35 or x ≈ −5.65"
+      ]
+    },
+    {
+      "q": "The points A(2, 3) and B(6, 11) are given. Find (a) the gradient of AB, (b) the equation of line AB in the form y = mx + c, (c) the midpoint of AB, (d) the length of AB in simplest surd form.",
+      "points": [
+        "Gradient = (11 − 3)/(6 − 2) = 8/4 = 2",
+        "y − 3 = 2(x − 2)",
+        "Equation: y = 2x − 1",
+        "Midpoint = ((2 + 6)/2, (3 + 11)/2) = (4, 7)",
+        "AB = √(4^2 + 8^2) = √80 = 4√5 units (≈ 8.94)"
+      ]
+    },
+    {
+      "q": "A ladder 5 m long leans against a vertical wall of a classroom. Its foot is 3 m from the wall on level ground. (a) How high up the wall does the ladder reach? (b) Find the angle the ladder makes with the ground, correct to 2 decimal places.",
+      "points": [
+        "Pythagoras: 5^2 = 3^2 + h^2",
+        "h^2 = 25 − 9 = 16",
+        "h = 4 m",
+        "cos θ = adjacent/hypotenuse = 3/5 = 0.6",
+        "θ = 53.13°"
+      ]
+    },
+    {
+      "q": "The marks scored by 8 students in a quiz were: 4, 7, 5, 9, 7, 3, 7, 6. Find (a) the mean, (b) the mode, (c) the median, (d) the range.",
+      "points": [
+        "Sum of marks = 48, mean = 48 ÷ 8 = 6",
+        "Mode = 7 (appears three times)",
+        "Arranged: 3, 4, 5, 6, 7, 7, 7, 9",
+        "Median = (6 + 7)/2 = 6.5",
+        "Range = 9 − 3 = 6"
+      ]
+    },
+    {
+      "q": "A bag contains 5 red, 3 blue and 2 green balls of the same size. (a) One ball is picked at random; find the probability that it is blue. (b) Find the probability that it is not green. (c) Two balls are picked one after the other without replacement; find the probability that both are red.",
+      "points": [
+        "Total balls = 10, P(blue) = 3/10",
+        "P(not green) = 8/10 = 4/5",
+        "P(first red) = 5/10",
+        "P(second red | first red) = 4/9",
+        "P(both red) = 5/10 × 4/9 = 20/90 = 2/9"
+      ]
+    },
+    {
+      "q": "(a) A shopkeeper in Dodoma bought a radio for TSh 80,000 and sold it for TSh 92,000. Find the percentage profit. (b) Find the simple interest and the total amount on TSh 500,000 invested at 8% per annum for 3 years.",
+      "points": [
+        "Profit = 92,000 − 80,000 = TSh 12,000",
+        "Percentage profit = 12,000/80,000 × 100% = 15%",
+        "I = PRT/100 = 500,000 × 8 × 3/100",
+        "Simple interest = TSh 120,000",
+        "Amount = 500,000 + 120,000 = TSh 620,000"
+      ]
+    },
+    {
+      "q": "y varies inversely as the square of x, and y = 4 when x = 3. (a) Find the equation connecting y and x. (b) Find y when x = 2. (c) Find the positive value of x when y = 1.",
+      "points": [
+        "y = k/x^2",
+        "4 = k/9, so k = 36",
+        "Equation: y = 36/x^2",
+        "When x = 2: y = 36/4 = 9",
+        "When y = 1: x^2 = 36, so x = 6"
+      ]
+    },
+    {
+      "q": "Take π = 22/7. (a) Find the circumference and area of a circle of radius 7 cm. (b) A cylindrical water tank has radius 7 cm and height 10 cm. Find its volume.",
+      "points": [
+        "Circumference = 2πr = 2 × 22/7 × 7 = 44 cm",
+        "Area = πr^2 = 22/7 × 49 = 154 cm^2",
+        "Volume of cylinder = πr^2h",
+        "Volume = 154 × 10 = 1540 cm^3"
+      ]
+    },
+    {
+      "q": "Each interior angle of a regular polygon is 144°. (a) Find the size of each exterior angle. (b) Find the number of sides. (c) Find the sum of its interior angles.",
+      "points": [
+        "Exterior angle = 180° − 144° = 36°",
+        "Number of sides = 360° ÷ 36° = 10",
+        "Sum of interior angles = (n − 2) × 180°",
+        "= 8 × 180° = 1440° (check: 10 × 144° = 1440°)"
+      ]
+    },
+    {
+      "q": "(a) An arithmetic progression has first term 5 and common difference 3. Find the 20th term and the sum of the first 20 terms. (b) Find the 6th term of the geometric progression 2, 6, 18, …",
+      "points": [
+        "T20 = a + 19d = 5 + 19 × 3 = 62",
+        "S20 = 20/2 × (5 + 62)",
+        "S20 = 10 × 67 = 670",
+        "GP: a = 2, r = 3, T6 = 2 × 3^5",
+        "T6 = 2 × 243 = 486"
+      ]
+    },
+    {
+      "q": "Given the matrix A = [2 1; 5 3] (rows 2 1 and 5 3): (a) find the determinant of A, (b) find the inverse of A, (c) use your inverse to solve 2x + y = 7 and 5x + 3y = 18.",
+      "points": [
+        "det A = 2 × 3 − 1 × 5 = 1",
+        "A^(−1) = (1/1)[3 −1; −5 2] = [3 −1; −5 2]",
+        "x = 3 × 7 + (−1) × 18 = 21 − 18 = 3",
+        "y = −5 × 7 + 2 × 18 = −35 + 36 = 1",
+        "Solution x = 3, y = 1 (check: 2(3) + 1 = 7, 5(3) + 3(1) = 18)"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "At a market in Arusha, 3 kg of rice and 2 kg of beans cost TSh 11,000, while 2 kg of rice and 5 kg of beans cost TSh 16,500. (a) Form two simultaneous equations. (b) Solve them to find the price of 1 kg of rice and 1 kg of beans. (c) Find the cost of 4 kg of rice and 3 kg of beans. (d) Neema has TSh 30,000. After buying 4 kg of beans, how many kg of rice can she buy with the remaining money?",
+      "points": [
+        "Let r = price of 1 kg rice, b = price of 1 kg beans (TSh)",
+        "3r + 2b = 11,000 and 2r + 5b = 16,500",
+        "Multiply: 6r + 4b = 22,000 and 6r + 15b = 49,500",
+        "Subtract: 11b = 27,500, so b = TSh 2,500",
+        "3r = 11,000 − 5,000 = 6,000, so r = TSh 2,000",
+        "Check: 2(2,000) + 5(2,500) = 16,500",
+        "4 kg rice + 3 kg beans = 8,000 + 7,500 = TSh 15,500",
+        "Beans cost 4 × 2,500 = 10,000; remaining 30,000 − 10,000 = 20,000",
+        "Rice bought = 20,000 ÷ 2,000 = 10 kg"
+      ]
+    },
+    {
+      "q": "(a) A boat leaves port P on Lake Victoria and sails 40 km due east (bearing 090°) to Q, then 30 km due south (bearing 180°) to R. Find (i) the distance PR, (ii) the bearing of R from P, (iii) the bearing of P from R, (iv) the area of triangle PQR. (b) In triangle ABC, angle A = 40°, angle B = 75° and side a = BC = 12 cm. Use the sine rule to find side b = AC correct to 2 decimal places.",
+      "points": [
+        "Angle PQR = 90°, PR^2 = 40^2 + 30^2 = 2500",
+        "PR = 50 km",
+        "tan θ = 30/40 = 0.75, θ = 36.87° (angle below due east)",
+        "Bearing of R from P = 090° + 36.87° = 126.87° (≈ 127°)",
+        "Bearing of P from R = 126.87° + 180° = 306.87° (≈ 307°)",
+        "Area of PQR = ½ × 40 × 30 = 600 km^2",
+        "b/sin B = a/sin A, so b = 12 sin 75°/sin 40°",
+        "b = (12 × 0.9659)/0.6428",
+        "b ≈ 18.03 cm"
+      ]
+    },
+    {
+      "q": "The marks of 40 Form Three students in a test were: 10–19: 4 students; 20–29: 6; 30–39: 10; 40–49: 12; 50–59: 5; 60–69: 3. (a) Calculate the mean mark. (b) State the modal class and calculate the mode. (c) Calculate the median.",
+      "points": [
+        "Class marks (midpoints): 14.5, 24.5, 34.5, 44.5, 54.5, 64.5",
+        "fx values: 58, 147, 345, 534, 272.5, 193.5",
+        "Σfx = 1550 and Σf = 40",
+        "Mean = 1550 ÷ 40 = 38.75",
+        "Modal class = 40–49",
+        "Mode = 39.5 + [2/(2 + 7)] × 10 (d1 = 12 − 10 = 2, d2 = 12 − 5 = 7)",
+        "Mode ≈ 41.72",
+        "Cumulative frequencies: 4, 10, 20, 32, 37, 40; median position n/2 = 20",
+        "Median = 29.5 + [(20 − 10)/10] × 10",
+        "Median = 39.5"
+      ]
+    },
+    {
+      "q": "The vertices of triangle ABC are A(1, 2), B(5, 4) and C(3, 8). (a) Find the gradient of AB and of BC. (b) Show that triangle ABC is right-angled at B. (c) Find the equation of line BC. (d) Find the length of AB and of BC. (e) Find the area of triangle ABC. (f) Find the midpoint of AC.",
+      "points": [
+        "Gradient AB = (4 − 2)/(5 − 1) = 1/2",
+        "Gradient BC = (8 − 4)/(3 − 5) = −2",
+        "Product of gradients = 1/2 × (−2) = −1, so AB ⊥ BC (right angle at B)",
+        "BC: y − 4 = −2(x − 5)",
+        "BC: y = −2x + 14",
+        "AB = √(4^2 + 2^2) = √20 = 2√5 units",
+        "BC = √(2^2 + 4^2) = √20 = 2√5 units",
+        "Area = ½ × √20 × √20 = 10 square units",
+        "Midpoint of AC = ((1 + 3)/2, (2 + 8)/2) = (2, 5)"
+      ]
+    },
+    {
+      "q": "A farmer in Morogoro has at most 10 acres to plant maize (x acres) and beans (y acres). Preparing one acre costs TSh 50,000 for maize and TSh 75,000 for beans, and she has at most TSh 600,000. Profit is TSh 150,000 per acre of maize and TSh 200,000 per acre of beans. (a) Write down the inequalities. (b) Draw the graph and shade the feasible region. (c) Find how many acres of each crop give maximum profit, and the maximum profit.",
+      "points": [
+        "x + y ≤ 10",
+        "50,000x + 75,000y ≤ 600,000, i.e. 2x + 3y ≤ 24",
+        "x ≥ 0 and y ≥ 0",
+        "Objective function: P = 150,000x + 200,000y",
+        "Correct lines drawn and feasible region identified with vertices (0, 0), (10, 0), (6, 4), (0, 8)",
+        "Intersection: 2x + 3(10 − x) = 24 gives x = 6, y = 4",
+        "P(10, 0) = 1,500,000; P(0, 8) = 1,600,000",
+        "P(6, 4) = 900,000 + 800,000 = 1,700,000",
+        "Maximum profit TSh 1,700,000 by planting 6 acres of maize and 4 acres of beans"
+      ]
+    },
+    {
+      "q": "In a class of 60 students, 24 study Physics (P), 20 study Chemistry (C) and 25 study Biology (B). 8 study both Physics and Chemistry, 9 study both Physics and Biology, 7 study both Chemistry and Biology, and 3 study all three subjects. (a) Draw a Venn diagram to show this information. (b) How many students study none of the three subjects? (c) How many study exactly one subject? (d) How many study exactly two subjects? (e) If a student is chosen at random, what is the probability that he or she studies Biology only?",
+      "points": [
+        "Centre region (all three) = 3",
+        "P∩C only = 5, P∩B only = 6, C∩B only = 4",
+        "P only = 24 − 5 − 6 − 3 = 10",
+        "C only = 20 − 5 − 4 − 3 = 8; B only = 25 − 6 − 4 − 3 = 12",
+        "Venn diagram correctly drawn with all regions labelled",
+        "n(P ∪ C ∪ B) = 24 + 20 + 25 − 8 − 9 − 7 + 3 = 48",
+        "None = 60 − 48 = 12",
+        "Exactly one = 10 + 8 + 12 = 30",
+        "Exactly two = 5 + 6 + 4 = 15",
+        "P(Biology only) = 12/60 = 1/5"
+      ]
+    }
   ]
 }

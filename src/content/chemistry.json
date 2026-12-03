@@ -1,6 +1,9 @@
 {
   "id": "chemistry",
-  "name": { "en": "Chemistry", "sw": "Kemia" },
+  "name": {
+    "en": "Chemistry",
+    "sw": "Kemia"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -86,42 +89,485 @@
     }
   ],
   "flashcards": [
-    { "q": "Element", "a": "Substance made of only one kind of atom" },
-    { "q": "Compound", "a": "Two or more elements chemically combined" },
-    { "q": "Mixture", "a": "Substances physically combined, separable by physical methods" },
-    { "q": "Sublimation", "a": "Solid changing directly into gas" },
-    { "q": "Atomic number", "a": "Number of protons in an atom" },
-    { "q": "Mass number", "a": "Total number of protons and neutrons" },
-    { "q": "Isotopes", "a": "Same element, different numbers of neutrons" },
-    { "q": "Catalyst", "a": "Speeds up a reaction without being used up" },
-    { "q": "Neutralisation", "a": "Acid and base react to form salt and water" },
-    { "q": "Alkali", "a": "A base that dissolves in water" },
-    { "q": "Noble gases", "a": "Unreactive Group 8 elements with full outer shells" },
-    { "q": "Rusting", "a": "Corrosion of iron needing water and oxygen" },
-    { "q": "Anhydrous copper(II) sulphate with water", "a": "Turns from white to blue" },
-    { "q": "Galvanising", "a": "Coating iron with zinc to prevent rusting" },
-    { "q": "Chromatography", "a": "Separates coloured components of a mixture, e.g. ink" }
+    {
+      "q": "Element",
+      "a": "Substance made of only one kind of atom"
+    },
+    {
+      "q": "Compound",
+      "a": "Two or more elements chemically combined"
+    },
+    {
+      "q": "Mixture",
+      "a": "Substances physically combined, separable by physical methods"
+    },
+    {
+      "q": "Sublimation",
+      "a": "Solid changing directly into gas"
+    },
+    {
+      "q": "Atomic number",
+      "a": "Number of protons in an atom"
+    },
+    {
+      "q": "Mass number",
+      "a": "Total number of protons and neutrons"
+    },
+    {
+      "q": "Isotopes",
+      "a": "Same element, different numbers of neutrons"
+    },
+    {
+      "q": "Catalyst",
+      "a": "Speeds up a reaction without being used up"
+    },
+    {
+      "q": "Neutralisation",
+      "a": "Acid and base react to form salt and water"
+    },
+    {
+      "q": "Alkali",
+      "a": "A base that dissolves in water"
+    },
+    {
+      "q": "Noble gases",
+      "a": "Unreactive Group 8 elements with full outer shells"
+    },
+    {
+      "q": "Rusting",
+      "a": "Corrosion of iron needing water and oxygen"
+    },
+    {
+      "q": "Anhydrous copper(II) sulphate with water",
+      "a": "Turns from white to blue"
+    },
+    {
+      "q": "Galvanising",
+      "a": "Coating iron with zinc to prevent rusting"
+    },
+    {
+      "q": "Chromatography",
+      "a": "Separates coloured components of a mixture, e.g. ink"
+    }
   ],
   "questions": [
-    { "q": "Which Bunsen burner flame is best for heating in the laboratory?", "options": ["Luminous flame", "Non-luminous flame", "Yellow sooty flame", "Flame with the air hole closed"], "answer": 1, "explain": "The non-luminous flame is hotter and does not produce soot." },
-    { "q": "Which of the following substances sublimes when heated?", "options": ["Sodium chloride", "Sand", "Copper metal", "Iodine"], "answer": 3, "explain": "Iodine changes directly from solid to vapour on heating." },
-    { "q": "Which method is used to separate a mixture of ethanol and water?", "options": ["Fractional distillation", "Filtration", "Decantation", "Using a magnet"], "answer": 0, "explain": "Ethanol and water are miscible liquids with different boiling points." },
-    { "q": "Which gas is the most abundant in air?", "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"], "answer": 2, "explain": "Nitrogen makes up about 78% of air by volume." },
-    { "q": "What is the test for oxygen gas?", "options": ["It turns lime water milky", "It burns with a pop sound", "It relights a glowing splint", "It turns blue litmus red"], "answer": 2, "explain": "Oxygen supports combustion and relights a glowing splint." },
-    { "q": "Rusting of iron requires:", "options": ["Water and oxygen", "Oxygen only", "Water only", "Nitrogen and water"], "answer": 0, "explain": "Iron rusts only when both water and oxygen are present." },
-    { "q": "What colour change occurs when anhydrous cobalt(II) chloride is exposed to water?", "options": ["Pink to blue", "White to blue", "Blue to white", "Blue to pink"], "answer": 3, "explain": "Anhydrous cobalt(II) chloride is blue and turns pink with water." },
-    { "q": "Temporary hardness of water can be removed by:", "options": ["Filtration", "Boiling", "Chlorination", "Sedimentation"], "answer": 1, "explain": "Boiling decomposes hydrogencarbonates and precipitates calcium carbonate." },
-    { "q": "An atom has mass number 23 and atomic number 11. How many neutrons does it have?", "options": ["12", "11", "23", "34"], "answer": 0, "explain": "Neutrons = mass number − atomic number = 23 − 11 = 12." },
-    { "q": "What is the electron arrangement of chlorine (atomic number 17)?", "options": ["2, 8, 8", "2, 7, 8", "2, 8, 7", "8, 8, 1"], "answer": 2, "explain": "17 electrons fill shells as 2, 8 and then 7." },
-    { "q": "An element with electron arrangement 2, 8, 1 is found in:", "options": ["Group 2, Period 1", "Group 1, Period 3", "Group 3, Period 1", "Group 8, Period 3"], "answer": 1, "explain": "One outer electron means Group 1; three shells means Period 3." },
-    { "q": "Isotopes of an element differ in their number of:", "options": ["Protons", "Electrons", "Electron shells", "Neutrons"], "answer": 3, "explain": "Isotopes have the same protons but different numbers of neutrons." },
-    { "q": "What is the pH of a neutral solution?", "options": ["1", "14", "5", "7"], "answer": 3, "explain": "A neutral solution such as pure water has a pH of 7." },
-    { "q": "An acid reacts with a carbonate to form a salt, water and:", "options": ["Hydrogen", "Carbon dioxide", "Oxygen", "Chlorine"], "answer": 1, "explain": "Carbonates release carbon dioxide when reacting with acids." },
-    { "q": "What is the colour of phenolphthalein in an alkaline solution?", "options": ["Pink", "Colourless", "Yellow", "Red"], "answer": 0, "explain": "Phenolphthalein is colourless in acid and pink in alkali." },
-    { "q": "The products of a neutralisation reaction are:", "options": ["Salt and hydrogen", "Base and water", "Salt and water", "Acid and salt"], "answer": 2, "explain": "Acid + base → salt + water." },
-    { "q": "Which of the following is a compound?", "options": ["Water", "Air", "Oxygen", "Brass"], "answer": 0, "explain": "Water is hydrogen and oxygen chemically combined; air and brass are mixtures." },
-    { "q": "Which of the following is a chemical change?", "options": ["Melting of ice", "Dissolving sugar in water", "Boiling water", "Burning charcoal"], "answer": 3, "explain": "Burning forms new substances such as carbon dioxide." },
-    { "q": "Noble gases are unreactive because they:", "options": ["Are metals", "Have full outer electron shells", "Have no protons", "Are liquids at room temperature"], "answer": 1, "explain": "A full outer shell is stable, so they do not easily gain, lose or share electrons." },
-    { "q": "Which is the most suitable extinguisher for an electrical fire?", "options": ["Water", "Soapy water", "Carbon dioxide extinguisher", "Wet sack"], "answer": 2, "explain": "Carbon dioxide does not conduct electricity and cuts off oxygen." }
+    {
+      "q": "Which Bunsen burner flame is best for heating in the laboratory?",
+      "options": [
+        "Luminous flame",
+        "Non-luminous flame",
+        "Yellow sooty flame",
+        "Flame with the air hole closed"
+      ],
+      "answer": 1,
+      "explain": "The non-luminous flame is hotter and does not produce soot."
+    },
+    {
+      "q": "Which of the following substances sublimes when heated?",
+      "options": [
+        "Sodium chloride",
+        "Sand",
+        "Copper metal",
+        "Iodine"
+      ],
+      "answer": 3,
+      "explain": "Iodine changes directly from solid to vapour on heating."
+    },
+    {
+      "q": "Which method is used to separate a mixture of ethanol and water?",
+      "options": [
+        "Fractional distillation",
+        "Filtration",
+        "Decantation",
+        "Using a magnet"
+      ],
+      "answer": 0,
+      "explain": "Ethanol and water are miscible liquids with different boiling points."
+    },
+    {
+      "q": "Which gas is the most abundant in air?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Argon"
+      ],
+      "answer": 2,
+      "explain": "Nitrogen makes up about 78% of air by volume."
+    },
+    {
+      "q": "What is the test for oxygen gas?",
+      "options": [
+        "It turns lime water milky",
+        "It burns with a pop sound",
+        "It relights a glowing splint",
+        "It turns blue litmus red"
+      ],
+      "answer": 2,
+      "explain": "Oxygen supports combustion and relights a glowing splint."
+    },
+    {
+      "q": "Rusting of iron requires:",
+      "options": [
+        "Water and oxygen",
+        "Oxygen only",
+        "Water only",
+        "Nitrogen and water"
+      ],
+      "answer": 0,
+      "explain": "Iron rusts only when both water and oxygen are present."
+    },
+    {
+      "q": "What colour change occurs when anhydrous cobalt(II) chloride is exposed to water?",
+      "options": [
+        "Pink to blue",
+        "White to blue",
+        "Blue to white",
+        "Blue to pink"
+      ],
+      "answer": 3,
+      "explain": "Anhydrous cobalt(II) chloride is blue and turns pink with water."
+    },
+    {
+      "q": "Temporary hardness of water can be removed by:",
+      "options": [
+        "Filtration",
+        "Boiling",
+        "Chlorination",
+        "Sedimentation"
+      ],
+      "answer": 1,
+      "explain": "Boiling decomposes hydrogencarbonates and precipitates calcium carbonate."
+    },
+    {
+      "q": "An atom has mass number 23 and atomic number 11. How many neutrons does it have?",
+      "options": [
+        "12",
+        "11",
+        "23",
+        "34"
+      ],
+      "answer": 0,
+      "explain": "Neutrons = mass number − atomic number = 23 − 11 = 12."
+    },
+    {
+      "q": "What is the electron arrangement of chlorine (atomic number 17)?",
+      "options": [
+        "2, 8, 8",
+        "2, 7, 8",
+        "2, 8, 7",
+        "8, 8, 1"
+      ],
+      "answer": 2,
+      "explain": "17 electrons fill shells as 2, 8 and then 7."
+    },
+    {
+      "q": "An element with electron arrangement 2, 8, 1 is found in:",
+      "options": [
+        "Group 2, Period 1",
+        "Group 1, Period 3",
+        "Group 3, Period 1",
+        "Group 8, Period 3"
+      ],
+      "answer": 1,
+      "explain": "One outer electron means Group 1; three shells means Period 3."
+    },
+    {
+      "q": "Isotopes of an element differ in their number of:",
+      "options": [
+        "Protons",
+        "Electrons",
+        "Electron shells",
+        "Neutrons"
+      ],
+      "answer": 3,
+      "explain": "Isotopes have the same protons but different numbers of neutrons."
+    },
+    {
+      "q": "What is the pH of a neutral solution?",
+      "options": [
+        "1",
+        "14",
+        "5",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "A neutral solution such as pure water has a pH of 7."
+    },
+    {
+      "q": "An acid reacts with a carbonate to form a salt, water and:",
+      "options": [
+        "Hydrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Chlorine"
+      ],
+      "answer": 1,
+      "explain": "Carbonates release carbon dioxide when reacting with acids."
+    },
+    {
+      "q": "What is the colour of phenolphthalein in an alkaline solution?",
+      "options": [
+        "Pink",
+        "Colourless",
+        "Yellow",
+        "Red"
+      ],
+      "answer": 0,
+      "explain": "Phenolphthalein is colourless in acid and pink in alkali."
+    },
+    {
+      "q": "The products of a neutralisation reaction are:",
+      "options": [
+        "Salt and hydrogen",
+        "Base and water",
+        "Salt and water",
+        "Acid and salt"
+      ],
+      "answer": 2,
+      "explain": "Acid + base → salt + water."
+    },
+    {
+      "q": "Which of the following is a compound?",
+      "options": [
+        "Water",
+        "Air",
+        "Oxygen",
+        "Brass"
+      ],
+      "answer": 0,
+      "explain": "Water is hydrogen and oxygen chemically combined; air and brass are mixtures."
+    },
+    {
+      "q": "Which of the following is a chemical change?",
+      "options": [
+        "Melting of ice",
+        "Dissolving sugar in water",
+        "Boiling water",
+        "Burning charcoal"
+      ],
+      "answer": 3,
+      "explain": "Burning forms new substances such as carbon dioxide."
+    },
+    {
+      "q": "Noble gases are unreactive because they:",
+      "options": [
+        "Are metals",
+        "Have full outer electron shells",
+        "Have no protons",
+        "Are liquids at room temperature"
+      ],
+      "answer": 1,
+      "explain": "A full outer shell is stable, so they do not easily gain, lose or share electrons."
+    },
+    {
+      "q": "Which is the most suitable extinguisher for an electrical fire?",
+      "options": [
+        "Water",
+        "Soapy water",
+        "Carbon dioxide extinguisher",
+        "Wet sack"
+      ],
+      "answer": 2,
+      "explain": "Carbon dioxide does not conduct electricity and cuts off oxygen."
+    }
+  ],
+  "short": [
+    {
+      "q": "(a) Define first aid. (b) State four laboratory safety rules a student should follow. (c) Describe the first aid given to a student whose skin has been splashed with a concentrated acid.",
+      "points": [
+        "First aid is the immediate help given to a casualty before getting professional medical help.",
+        "Do not eat or drink in the laboratory.",
+        "Wear protective gear such as a laboratory coat and safety goggles.",
+        "Never taste chemicals; smell gases by wafting them gently towards the nose.",
+        "Report every accident or breakage to the teacher immediately.",
+        "Wash the affected skin with plenty of running cold water for several minutes.",
+        "Remove contaminated clothing and take the casualty for medical attention."
+      ]
+    },
+    {
+      "q": "(a) Give three differences between a physical change and a chemical change. (b) Name the most suitable method of separating each of the following mixtures: (i) salt from sea water (ii) colours in black ink (iii) kerosene and water (iv) ethanol and water.",
+      "points": [
+        "In a physical change no new substance is formed; in a chemical change a new substance is formed.",
+        "A physical change is easily reversed; a chemical change is not easily reversed.",
+        "A physical change involves little energy change; a chemical change usually involves a large energy change.",
+        "Salt from sea water: evaporation (or crystallisation).",
+        "Colours in black ink: paper chromatography.",
+        "Kerosene and water: using a separating funnel.",
+        "Ethanol and water: fractional distillation."
+      ]
+    },
+    {
+      "q": "(a) What is rusting? (b) State the two conditions necessary for iron to rust. (c) Explain four methods used to prevent rusting of iron sheets and tools.",
+      "points": [
+        "Rusting is the slow oxidation of iron in the presence of water and oxygen to form hydrated iron(III) oxide.",
+        "Presence of oxygen (air).",
+        "Presence of water (moisture).",
+        "Painting forms a coat that keeps air and water away from the iron.",
+        "Oiling or greasing tools and machine parts keeps out air and water.",
+        "Galvanising: coating iron with zinc, which protects iron even when scratched.",
+        "Tin plating or electroplating with a less reactive metal such as chromium.",
+        "Alloying iron to make stainless steel."
+      ]
+    },
+    {
+      "q": "(a) What is hard water? (b) Differentiate temporary hardness from permanent hardness of water, giving the cause of each. (c) Explain how each type of hardness can be removed, giving a balanced chemical equation in each case.",
+      "points": [
+        "Hard water is water that does not form lather easily with soap.",
+        "Temporary hardness is caused by dissolved calcium or magnesium hydrogen carbonate.",
+        "Permanent hardness is caused by dissolved calcium or magnesium sulphate or chloride.",
+        "Temporary hardness is removed by boiling.",
+        "Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+        "Permanent hardness is removed by adding washing soda (sodium carbonate).",
+        "CaSO₄ + Na₂CO₃ → CaCO₃ + Na₂SO₄"
+      ]
+    },
+    {
+      "q": "An atom of element X has atomic number 17 and mass number 35. (a) State the number of protons, neutrons and electrons in the atom. (b) Write its electronic configuration. (c) State the group and period of X in the Periodic Table. (d) Explain how X forms an ion and write the symbol of the ion.",
+      "points": [
+        "Protons = 17.",
+        "Neutrons = 35 − 17 = 18.",
+        "Electrons = 17.",
+        "Electronic configuration: 2.8.7",
+        "Group VII (seven), because it has 7 electrons in the outermost shell.",
+        "Period 3, because it has three occupied energy shells.",
+        "X gains one electron to complete its outer shell (octet) and forms X⁻."
+      ]
+    },
+    {
+      "q": "(a) What is a salt? (b) Describe how you would prepare dry crystals of copper(II) sulphate starting from copper(II) oxide and dilute sulphuric acid. Include a balanced equation.",
+      "points": [
+        "A salt is a compound formed when the hydrogen ion of an acid is replaced by a metal ion or ammonium ion.",
+        "Warm dilute sulphuric acid in a beaker.",
+        "Add copper(II) oxide a little at a time with stirring until some remains undissolved (excess).",
+        "CuO + H₂SO₄ → CuSO₄ + H₂O",
+        "Filter to remove the excess copper(II) oxide.",
+        "Heat the filtrate to evaporate some water until it is saturated.",
+        "Allow the solution to cool so that blue crystals form.",
+        "Filter off the crystals and dry them between filter papers."
+      ]
+    },
+    {
+      "q": "Carbon dioxide is produced when charcoal burns. Given a sample of 4.4 g of carbon dioxide (C = 12, O = 16, Avogadro constant = 6.02 × 10²³, molar gas volume at s.t.p. = 22.4 dm³), calculate: (a) the molar mass of CO₂ (b) the number of moles in the sample (c) the number of molecules present (d) the volume it occupies at s.t.p.",
+      "points": [
+        "Molar mass of CO₂ = 12 + (2 × 16) = 44 g/mol.",
+        "Moles = mass ÷ molar mass = 4.4 ÷ 44.",
+        "Number of moles = 0.1 mol.",
+        "Number of molecules = 0.1 × 6.02 × 10²³.",
+        "= 6.02 × 10²² molecules.",
+        "Volume = 0.1 × 22.4 dm³ = 2.24 dm³ at s.t.p."
+      ]
+    },
+    {
+      "q": "(a) Describe the laboratory preparation of oxygen gas from hydrogen peroxide. Include a balanced equation. (b) Why is oxygen collected over water? (c) Give a test for oxygen. (d) State two uses of oxygen.",
+      "points": [
+        "Hydrogen peroxide solution is added to manganese(IV) oxide in a flask.",
+        "Manganese(IV) oxide acts as a catalyst.",
+        "2H₂O₂ → 2H₂O + O₂",
+        "Oxygen is collected over water because it is only slightly soluble in water.",
+        "Test: oxygen relights a glowing splint.",
+        "Use: in hospitals for patients with breathing difficulties.",
+        "Use: with acetylene (ethyne) in oxy-acetylene welding and cutting of metals."
+      ]
+    },
+    {
+      "q": "(a) Define rate of a chemical reaction. (b) Explain how each of the following affects the rate of reaction between marble chips and dilute hydrochloric acid: (i) concentration of acid (ii) temperature (iii) size of marble chips. (c) How does a catalyst increase the rate of a reaction?",
+      "points": [
+        "Rate of reaction is the change in amount (concentration) of reactants or products per unit time.",
+        "Increasing concentration increases the rate because there are more particles per unit volume, so more frequent collisions.",
+        "Increasing temperature increases the rate because particles move faster and collide more often.",
+        "At higher temperature more particles have energy equal to or greater than the activation energy.",
+        "Powdered marble reacts faster than large chips because it has a larger surface area exposed to the acid.",
+        "A catalyst provides an alternative pathway with lower activation energy.",
+        "The catalyst itself remains chemically unchanged at the end of the reaction."
+      ]
+    },
+    {
+      "q": "(a) Define the term electrolyte. (b) Dilute sulphuric acid was electrolysed using platinum electrodes. (i) Name the products at the cathode and at the anode. (ii) Write an ionic equation for the reaction at each electrode. (iii) State the ratio of the volumes of gases produced.",
+      "points": [
+        "An electrolyte is a compound which, in molten state or aqueous solution, conducts electricity and is decomposed by it.",
+        "Hydrogen gas is produced at the cathode.",
+        "Oxygen gas is produced at the anode.",
+        "Cathode: 2H⁺ + 2e⁻ → H₂",
+        "Anode: 4OH⁻ → 2H₂O + O₂ + 4e⁻",
+        "Volume ratio hydrogen : oxygen = 2 : 1.",
+        "Overall, water is electrolysed so the acid becomes more concentrated."
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "In a titration, 25.0 cm³ of sodium hydroxide solution was neutralised by 20.0 cm³ of 0.125 M sulphuric acid. (Na = 23, O = 16, H = 1) (a) Write a balanced equation for the reaction. (b) Calculate the number of moles of sulphuric acid used. (c) Calculate the molarity of the sodium hydroxide solution. (d) Calculate the concentration of sodium hydroxide in g/dm³. (e) Name a suitable indicator and state its colour change.",
+      "points": [
+        "2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
+        "Moles of H₂SO₄ = 0.125 × 20.0 ÷ 1000.",
+        "= 0.0025 mol of H₂SO₄.",
+        "Mole ratio NaOH : H₂SO₄ = 2 : 1, so moles of NaOH = 0.005 mol.",
+        "Molarity of NaOH = 0.005 × 1000 ÷ 25.0.",
+        "= 0.2 M (mol/dm³).",
+        "Molar mass of NaOH = 23 + 16 + 1 = 40 g/mol.",
+        "Concentration = 0.2 × 40 = 8 g/dm³.",
+        "Indicator: phenolphthalein, pink to colourless (or methyl orange, yellow to orange/red) as acid is added from the burette."
+      ]
+    },
+    {
+      "q": "Describe the extraction of iron from haematite in the blast furnace. Include balanced chemical equations.",
+      "points": [
+        "Introduction: iron is extracted from haematite (Fe₂O₃) by reduction with carbon monoxide in a blast furnace.",
+        "Raw materials are haematite, coke, limestone and hot air.",
+        "Coke burns in hot air at the bottom producing heat: C + O₂ → CO₂",
+        "Carbon dioxide is reduced by more coke to carbon monoxide: CO₂ + C → 2CO",
+        "Carbon monoxide reduces iron(III) oxide to iron: Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+        "Limestone decomposes by heat: CaCO₃ → CaO + CO₂",
+        "Calcium oxide removes silica impurities as slag: CaO + SiO₂ → CaSiO₃",
+        "Molten iron sinks to the bottom; slag floats on it, protecting it from oxidation; both are tapped off separately.",
+        "Waste gases escape from the top of the furnace.",
+        "Conclusion: the iron obtained (pig/cast iron) contains about 4% carbon and is often converted to steel."
+      ]
+    },
+    {
+      "q": "Describe the industrial manufacture of ammonia by the Haber process. In your answer include the sources of raw materials, the equation, the conditions used and two uses of ammonia.",
+      "points": [
+        "Introduction: ammonia is manufactured by the direct combination of nitrogen and hydrogen in the Haber process.",
+        "Nitrogen is obtained from fractional distillation of liquid air.",
+        "Hydrogen is obtained from natural gas (methane) reacting with steam.",
+        "N₂ + 3H₂ ⇌ 2NH₃; the forward reaction is exothermic.",
+        "A high pressure of about 200 atmospheres is used to increase the yield.",
+        "A moderate temperature of about 450 °C is a compromise between good yield and fast rate.",
+        "Finely divided iron is used as a catalyst to speed up the reaction.",
+        "Ammonia is removed by cooling it to a liquid, and unreacted gases are recycled.",
+        "Ammonia is used to make nitrogenous fertilisers such as urea, ammonium nitrate and ammonium sulphate.",
+        "Ammonia is used to manufacture nitric acid (or as a refrigerant)."
+      ]
+    },
+    {
+      "q": "Many farmers in Tanzania complain that their soils are losing fertility. Explain six methods that can be used to maintain or improve soil fertility.",
+      "points": [
+        "Introduction: soil fertility is the ability of a soil to supply plant nutrients in adequate amounts for good crop growth.",
+        "Adding organic manure (farmyard manure, compost) supplies nutrients and humus that improves soil structure.",
+        "Applying inorganic fertilisers (e.g. NPK, urea, CAN) supplies nitrogen, phosphorus and potassium.",
+        "Liming acidic soils with calcium carbonate or calcium oxide raises the pH so nutrients become available.",
+        "Crop rotation prevents exhaustion of particular nutrients and breaks pest and disease cycles.",
+        "Growing legumes such as beans whose root nodules fix atmospheric nitrogen into the soil.",
+        "Mulching conserves soil moisture, reduces erosion and adds organic matter when it decays.",
+        "Controlling soil erosion by terracing, contour ploughing and planting cover crops prevents loss of fertile topsoil.",
+        "Avoiding bush burning, which destroys organic matter and soil organisms.",
+        "Conclusion: a combination of these methods keeps soils productive and increases crop yields."
+      ]
+    },
+    {
+      "q": "(a) What is a homologous series? Give three characteristics of a homologous series. (b) Describe how ethanol is produced by fermentation, including the equation and conditions. (c) Describe a chemical test to distinguish ethene from ethane.",
+      "points": [
+        "A homologous series is a family of organic compounds with the same functional group and general formula.",
+        "Members have the same general formula, e.g. CₙH₂ₙ₊₂ for alkanes.",
+        "Successive members differ by a CH₂ group.",
+        "Members have similar chemical properties and show a gradual change in physical properties.",
+        "Sugar (glucose) solution is mixed with yeast, which supplies the enzyme zymase.",
+        "Kept warm (about 25–35 °C) in the absence of air.",
+        "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+        "Ethanol is separated from the mixture by fractional distillation.",
+        "Ethene decolourises bromine water (orange/brown to colourless); ethane does not decolourise it."
+      ]
+    }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "_source": "NECTA, Certificate of Secondary Education Examination (CSEE) Formats, 2022 - section 4.0 Examination Rubric of each subject. Theory paper (Paper 1) only.",
+  "default": {
+    "title": "Paper 1",
+    "minutes": 180,
+    "totalMarks": 100,
+    "sections": [
+      { "id": "A", "kind": "mcq", "items": 10, "marksEach": 1 },
+      { "id": "A", "kind": "match", "items": 6, "marksEach": 1 },
+      { "id": "B", "kind": "short", "questions": 6, "marksEach": 9 },
+      { "id": "C", "kind": "long", "questions": 3, "marksEach": 15, "attempt": 2 }
+    ]
+  },
+  "civics": { "code": "011/1" },
+  "history": { "code": "012/1" },
+  "geography": { "code": "013/1" },
+  "kiswahili": { "code": "021/1", "compulsoryFirstLong": true },
+  "english": { "code": "022/1", "compulsoryFirstLong": true },
+  "physics": { "code": "031/1" },
+  "chemistry": { "code": "032/1" },
+  "biology": { "code": "033/1" },
+  "mathematics": {
+    "code": "041/1",
+    "title": "Basic Mathematics",
+    "minutes": 180,
+    "totalMarks": 100,
+    "sections": [
+      { "id": "A", "kind": "short", "questions": 10, "marksEach": 6 },
+      { "id": "B", "kind": "long", "questions": 4, "marksEach": 10 }
+    ]
+  }
+}

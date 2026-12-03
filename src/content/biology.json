@@ -1,6 +1,9 @@
 {
   "id": "biology",
-  "name": { "en": "Biology", "sw": "Biolojia" },
+  "name": {
+    "en": "Biology",
+    "sw": "Biolojia"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -85,42 +88,486 @@
     }
   ],
   "flashcards": [
-    { "q": "Cell", "a": "Basic structural and functional unit of life" },
-    { "q": "Mitochondrion", "a": "Site of aerobic respiration in the cell" },
-    { "q": "Chloroplast", "a": "Organelle containing chlorophyll for photosynthesis" },
-    { "q": "Osmosis", "a": "Movement of water across a selectively permeable membrane" },
-    { "q": "Diffusion", "a": "Movement of particles from high to low concentration" },
-    { "q": "Photosynthesis", "a": "Plants making glucose from carbon dioxide, water and light" },
-    { "q": "Enzyme", "a": "Biological catalyst made of protein" },
-    { "q": "Haemoglobin", "a": "Red pigment that carries oxygen in blood" },
-    { "q": "Xylem", "a": "Transports water and mineral salts in plants" },
-    { "q": "Phloem", "a": "Transports manufactured food in plants" },
-    { "q": "Alveoli", "a": "Air sacs where gaseous exchange occurs in lungs" },
-    { "q": "Binomial nomenclature", "a": "Naming organisms by genus and species" },
-    { "q": "Pollination", "a": "Transfer of pollen from anther to stigma" },
-    { "q": "Fertilisation", "a": "Fusion of male and female gametes" },
-    { "q": "Disease caused by lack of vitamin C", "a": "Scurvy" }
+    {
+      "q": "Cell",
+      "a": "Basic structural and functional unit of life"
+    },
+    {
+      "q": "Mitochondrion",
+      "a": "Site of aerobic respiration in the cell"
+    },
+    {
+      "q": "Chloroplast",
+      "a": "Organelle containing chlorophyll for photosynthesis"
+    },
+    {
+      "q": "Osmosis",
+      "a": "Movement of water across a selectively permeable membrane"
+    },
+    {
+      "q": "Diffusion",
+      "a": "Movement of particles from high to low concentration"
+    },
+    {
+      "q": "Photosynthesis",
+      "a": "Plants making glucose from carbon dioxide, water and light"
+    },
+    {
+      "q": "Enzyme",
+      "a": "Biological catalyst made of protein"
+    },
+    {
+      "q": "Haemoglobin",
+      "a": "Red pigment that carries oxygen in blood"
+    },
+    {
+      "q": "Xylem",
+      "a": "Transports water and mineral salts in plants"
+    },
+    {
+      "q": "Phloem",
+      "a": "Transports manufactured food in plants"
+    },
+    {
+      "q": "Alveoli",
+      "a": "Air sacs where gaseous exchange occurs in lungs"
+    },
+    {
+      "q": "Binomial nomenclature",
+      "a": "Naming organisms by genus and species"
+    },
+    {
+      "q": "Pollination",
+      "a": "Transfer of pollen from anther to stigma"
+    },
+    {
+      "q": "Fertilisation",
+      "a": "Fusion of male and female gametes"
+    },
+    {
+      "q": "Disease caused by lack of vitamin C",
+      "a": "Scurvy"
+    }
   ],
   "questions": [
-    { "q": "Which organelle is the site of aerobic respiration in a cell?", "options": ["Ribosome", "Nucleus", "Mitochondrion", "Vacuole"], "answer": 2, "explain": "Mitochondria release energy from food by aerobic respiration." },
-    { "q": "Which structure is found in plant cells but NOT in animal cells?", "options": ["Cell wall", "Cell membrane", "Cytoplasm", "Nucleus"], "answer": 0, "explain": "Plant cells have a cellulose cell wall; animal cells do not." },
-    { "q": "Who introduced the binomial system of naming organisms?", "options": ["Charles Darwin", "Robert Hooke", "Gregor Mendel", "Carolus Linnaeus"], "answer": 3, "explain": "Carolus Linnaeus introduced binomial nomenclature." },
-    { "q": "Which kingdom contains organisms that have no true nucleus?", "options": ["Fungi", "Monera", "Protoctista", "Plantae"], "answer": 1, "explain": "Monera (e.g. bacteria) are prokaryotes without a true nucleus." },
-    { "q": "Which enzyme starts the digestion of starch in the mouth?", "options": ["Pepsin", "Salivary amylase", "Lipase", "Trypsin"], "answer": 1, "explain": "Salivary amylase in saliva changes starch to maltose." },
-    { "q": "Lack of vitamin D in children causes:", "options": ["Scurvy", "Goitre", "Night blindness", "Rickets"], "answer": 3, "explain": "Vitamin D is needed for strong bones; its deficiency causes rickets." },
-    { "q": "Bile is produced by the:", "options": ["Liver", "Gall bladder", "Pancreas", "Stomach"], "answer": 0, "explain": "Bile is made in the liver and only stored in the gall bladder." },
-    { "q": "Which gas is released as a by-product of photosynthesis?", "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"], "answer": 2, "explain": "Photosynthesis produces glucose and releases oxygen." },
-    { "q": "Which blood vessel carries deoxygenated blood from the heart to the lungs?", "options": ["Pulmonary vein", "Aorta", "Vena cava", "Pulmonary artery"], "answer": 3, "explain": "The pulmonary artery takes deoxygenated blood to the lungs." },
-    { "q": "Which plant tissue transports water from the roots to the leaves?", "options": ["Phloem", "Xylem", "Cambium", "Epidermis"], "answer": 1, "explain": "Xylem transports water and mineral salts upwards." },
-    { "q": "Which blood components are cell fragments that help blood to clot?", "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma proteins"], "answer": 2, "explain": "Platelets are cell fragments involved in blood clotting." },
-    { "q": "What are the products of anaerobic respiration in yeast?", "options": ["Ethanol and carbon dioxide", "Lactic acid only", "Water and carbon dioxide", "Oxygen and glucose"], "answer": 0, "explain": "Yeast ferments sugar to ethanol and carbon dioxide." },
-    { "q": "In humans, gaseous exchange takes place in the:", "options": ["Alveoli", "Trachea", "Bronchi", "Larynx"], "answer": 0, "explain": "Alveoli are thin, moist and well supplied with blood for gas exchange." },
-    { "q": "The loss of water vapour from the leaves of a plant is called:", "options": ["Osmosis", "Guttation", "Transpiration", "Translocation"], "answer": 2, "explain": "Transpiration is evaporation of water vapour, mainly through stomata." },
-    { "q": "In humans, fertilisation normally takes place in the:", "options": ["Uterus", "Oviduct (fallopian tube)", "Ovary", "Vagina"], "answer": 1, "explain": "Sperm meet the ovum in the oviduct." },
-    { "q": "The transfer of pollen grains from the anther to the stigma is called:", "options": ["Fertilisation", "Germination", "Seed dispersal", "Pollination"], "answer": 3, "explain": "Pollination is the transfer of pollen from anther to stigma." },
-    { "q": "Which is the correct way of writing the scientific name of a human being?", "options": ["homo sapiens", "Homo Sapiens", "HOMO SAPIENS", "Homo sapiens"], "answer": 3, "explain": "The genus starts with a capital letter and the species with a small letter." },
-    { "q": "Viruses are not placed in any kingdom mainly because they:", "options": ["Reproduce only inside living host cells", "Have cell walls made of cellulose", "Carry out photosynthesis", "Have many nuclei"], "answer": 0, "explain": "Viruses show life characteristics only inside living host cells." },
-    { "q": "Which disease is caused by a lack of iodine in the diet?", "options": ["Anaemia", "Kwashiorkor", "Goitre", "Marasmus"], "answer": 2, "explain": "Iodine is needed to make thyroid hormone; its lack causes goitre." },
-    { "q": "Mature mammalian red blood cells lack which structure, leaving more room for haemoglobin?", "options": ["Cell membrane", "Nucleus", "Cytoplasm", "Haemoglobin"], "answer": 1, "explain": "Having no nucleus gives more space to carry haemoglobin." }
+    {
+      "q": "Which organelle is the site of aerobic respiration in a cell?",
+      "options": [
+        "Ribosome",
+        "Nucleus",
+        "Mitochondrion",
+        "Vacuole"
+      ],
+      "answer": 2,
+      "explain": "Mitochondria release energy from food by aerobic respiration."
+    },
+    {
+      "q": "Which structure is found in plant cells but NOT in animal cells?",
+      "options": [
+        "Cell wall",
+        "Cell membrane",
+        "Cytoplasm",
+        "Nucleus"
+      ],
+      "answer": 0,
+      "explain": "Plant cells have a cellulose cell wall; animal cells do not."
+    },
+    {
+      "q": "Who introduced the binomial system of naming organisms?",
+      "options": [
+        "Charles Darwin",
+        "Robert Hooke",
+        "Gregor Mendel",
+        "Carolus Linnaeus"
+      ],
+      "answer": 3,
+      "explain": "Carolus Linnaeus introduced binomial nomenclature."
+    },
+    {
+      "q": "Which kingdom contains organisms that have no true nucleus?",
+      "options": [
+        "Fungi",
+        "Monera",
+        "Protoctista",
+        "Plantae"
+      ],
+      "answer": 1,
+      "explain": "Monera (e.g. bacteria) are prokaryotes without a true nucleus."
+    },
+    {
+      "q": "Which enzyme starts the digestion of starch in the mouth?",
+      "options": [
+        "Pepsin",
+        "Salivary amylase",
+        "Lipase",
+        "Trypsin"
+      ],
+      "answer": 1,
+      "explain": "Salivary amylase in saliva changes starch to maltose."
+    },
+    {
+      "q": "Lack of vitamin D in children causes:",
+      "options": [
+        "Scurvy",
+        "Goitre",
+        "Night blindness",
+        "Rickets"
+      ],
+      "answer": 3,
+      "explain": "Vitamin D is needed for strong bones; its deficiency causes rickets."
+    },
+    {
+      "q": "Bile is produced by the:",
+      "options": [
+        "Liver",
+        "Gall bladder",
+        "Pancreas",
+        "Stomach"
+      ],
+      "answer": 0,
+      "explain": "Bile is made in the liver and only stored in the gall bladder."
+    },
+    {
+      "q": "Which gas is released as a by-product of photosynthesis?",
+      "options": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explain": "Photosynthesis produces glucose and releases oxygen."
+    },
+    {
+      "q": "Which blood vessel carries deoxygenated blood from the heart to the lungs?",
+      "options": [
+        "Pulmonary vein",
+        "Aorta",
+        "Vena cava",
+        "Pulmonary artery"
+      ],
+      "answer": 3,
+      "explain": "The pulmonary artery takes deoxygenated blood to the lungs."
+    },
+    {
+      "q": "Which plant tissue transports water from the roots to the leaves?",
+      "options": [
+        "Phloem",
+        "Xylem",
+        "Cambium",
+        "Epidermis"
+      ],
+      "answer": 1,
+      "explain": "Xylem transports water and mineral salts upwards."
+    },
+    {
+      "q": "Which blood components are cell fragments that help blood to clot?",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma proteins"
+      ],
+      "answer": 2,
+      "explain": "Platelets are cell fragments involved in blood clotting."
+    },
+    {
+      "q": "What are the products of anaerobic respiration in yeast?",
+      "options": [
+        "Ethanol and carbon dioxide",
+        "Lactic acid only",
+        "Water and carbon dioxide",
+        "Oxygen and glucose"
+      ],
+      "answer": 0,
+      "explain": "Yeast ferments sugar to ethanol and carbon dioxide."
+    },
+    {
+      "q": "In humans, gaseous exchange takes place in the:",
+      "options": [
+        "Alveoli",
+        "Trachea",
+        "Bronchi",
+        "Larynx"
+      ],
+      "answer": 0,
+      "explain": "Alveoli are thin, moist and well supplied with blood for gas exchange."
+    },
+    {
+      "q": "The loss of water vapour from the leaves of a plant is called:",
+      "options": [
+        "Osmosis",
+        "Guttation",
+        "Transpiration",
+        "Translocation"
+      ],
+      "answer": 2,
+      "explain": "Transpiration is evaporation of water vapour, mainly through stomata."
+    },
+    {
+      "q": "In humans, fertilisation normally takes place in the:",
+      "options": [
+        "Uterus",
+        "Oviduct (fallopian tube)",
+        "Ovary",
+        "Vagina"
+      ],
+      "answer": 1,
+      "explain": "Sperm meet the ovum in the oviduct."
+    },
+    {
+      "q": "The transfer of pollen grains from the anther to the stigma is called:",
+      "options": [
+        "Fertilisation",
+        "Germination",
+        "Seed dispersal",
+        "Pollination"
+      ],
+      "answer": 3,
+      "explain": "Pollination is the transfer of pollen from anther to stigma."
+    },
+    {
+      "q": "Which is the correct way of writing the scientific name of a human being?",
+      "options": [
+        "homo sapiens",
+        "Homo Sapiens",
+        "HOMO SAPIENS",
+        "Homo sapiens"
+      ],
+      "answer": 3,
+      "explain": "The genus starts with a capital letter and the species with a small letter."
+    },
+    {
+      "q": "Viruses are not placed in any kingdom mainly because they:",
+      "options": [
+        "Reproduce only inside living host cells",
+        "Have cell walls made of cellulose",
+        "Carry out photosynthesis",
+        "Have many nuclei"
+      ],
+      "answer": 0,
+      "explain": "Viruses show life characteristics only inside living host cells."
+    },
+    {
+      "q": "Which disease is caused by a lack of iodine in the diet?",
+      "options": [
+        "Anaemia",
+        "Kwashiorkor",
+        "Goitre",
+        "Marasmus"
+      ],
+      "answer": 2,
+      "explain": "Iodine is needed to make thyroid hormone; its lack causes goitre."
+    },
+    {
+      "q": "Mature mammalian red blood cells lack which structure, leaving more room for haemoglobin?",
+      "options": [
+        "Cell membrane",
+        "Nucleus",
+        "Cytoplasm",
+        "Haemoglobin"
+      ],
+      "answer": 1,
+      "explain": "Having no nucleus gives more space to carry haemoglobin."
+    }
+  ],
+  "short": [
+    {
+      "q": "(a) Give four differences between a plant cell and an animal cell. (b) State the function of each of the following cell organelles: (i) mitochondrion (ii) ribosome (iii) cell membrane.",
+      "points": [
+        "Plant cell has a cellulose cell wall; animal cell has no cell wall.",
+        "Plant cell has chloroplasts; animal cell has no chloroplasts.",
+        "Plant cell has a large permanent central vacuole; animal cell has small temporary vacuoles.",
+        "Plant cell has a regular (fixed) shape; animal cell has an irregular shape.",
+        "Plant cell stores food as starch; animal cell stores food as glycogen.",
+        "Mitochondrion: site of aerobic respiration where energy (ATP) is released.",
+        "Ribosome: site of protein synthesis.",
+        "Cell membrane: controls the movement of substances into and out of the cell (selectively permeable)."
+      ]
+    },
+    {
+      "q": "(a) What is meant by binomial nomenclature? (b) State three rules used when writing scientific names of organisms. (c) Give three characteristics of members of Kingdom Fungi.",
+      "points": [
+        "Binomial nomenclature is the system of naming an organism using two names: the genus name and the species name.",
+        "The genus name is written first and begins with a capital letter.",
+        "The species name is written second and begins with a small letter.",
+        "When printed the name is in italics; when handwritten each name is underlined separately.",
+        "Example given correctly, e.g. maize is Zea mays or man is Homo sapiens.",
+        "Fungi have cell walls made of chitin.",
+        "Fungi lack chlorophyll and feed heterotrophically (saprophytic or parasitic).",
+        "The body of most fungi is made of thread-like hyphae forming a mycelium; they reproduce by spores."
+      ]
+    },
+    {
+      "q": "(a) Define the term enzyme. (b) State four properties of enzymes. (c) Briefly explain two roles of bile in digestion.",
+      "points": [
+        "An enzyme is a protein that acts as a biological catalyst, speeding up chemical reactions in living organisms.",
+        "Enzymes are protein in nature.",
+        "Enzymes are specific: each enzyme acts on one substrate only.",
+        "Enzymes are denatured by high temperatures and work best at an optimum temperature (about 37 °C in humans).",
+        "Enzymes work best at an optimum pH.",
+        "Enzymes remain unchanged at the end of the reaction and are needed in small amounts.",
+        "Bile salts emulsify fats into tiny droplets, increasing surface area for the action of lipase.",
+        "Bile is alkaline; it neutralises acidic chyme from the stomach, giving a suitable pH for pancreatic enzymes."
+      ]
+    },
+    {
+      "q": "(a) Define transpiration. (b) Explain four environmental factors that affect the rate of transpiration. (c) State two importance of transpiration to plants.",
+      "points": [
+        "Transpiration is the loss of water in the form of water vapour from the aerial parts of a plant, mainly through the stomata.",
+        "High temperature increases the rate of transpiration by increasing evaporation and diffusion of water vapour.",
+        "High humidity decreases the rate because it reduces the concentration gradient of water vapour.",
+        "Wind increases the rate by removing water vapour from around the leaf surface.",
+        "High light intensity increases the rate because stomata open wider in light.",
+        "Transpiration creates a transpiration pull which helps move water and mineral salts up the xylem.",
+        "Evaporation of water cools the plant."
+      ]
+    },
+    {
+      "q": "(a) Give three differences between aerobic and anaerobic respiration. (b) Write a word equation for anaerobic respiration in yeast. (c) State two ways in which anaerobic respiration in yeast is used in daily life in Tanzania.",
+      "points": [
+        "Aerobic respiration uses oxygen; anaerobic respiration takes place without oxygen.",
+        "Aerobic respiration releases much more energy per glucose molecule than anaerobic respiration.",
+        "Aerobic respiration produces carbon dioxide and water; anaerobic produces ethanol and carbon dioxide (or lactic acid in muscles).",
+        "Aerobic respiration occurs in mitochondria; anaerobic respiration occurs in the cytoplasm.",
+        "Glucose → ethanol + carbon dioxide + (little) energy.",
+        "Brewing of beer and local brews, where yeast ferments sugars to ethanol.",
+        "Baking bread, where carbon dioxide from yeast makes the dough rise."
+      ]
+    },
+    {
+      "q": "(a) Define pollination. (b) Give four differences between wind-pollinated and insect-pollinated flowers. (c) Name one example of a wind-pollinated crop grown in Tanzania.",
+      "points": [
+        "Pollination is the transfer of pollen grains from the anther to the stigma of a flower.",
+        "Insect-pollinated flowers have large, brightly coloured petals; wind-pollinated flowers have small, dull or no petals.",
+        "Insect-pollinated flowers are scented and have nectar; wind-pollinated flowers have no scent or nectar.",
+        "Wind-pollinated flowers produce large amounts of small, light, smooth pollen; insect-pollinated produce less, larger, sticky or rough pollen.",
+        "Wind-pollinated flowers have feathery stigmas hanging outside the flower; insect-pollinated have sticky stigmas inside the flower.",
+        "Wind-pollinated flowers have anthers on long filaments hanging outside; insect-pollinated have anthers inside the flower.",
+        "Example: maize, rice, sorghum or millet."
+      ]
+    },
+    {
+      "q": "(a) Name the causative agent and the vector of malaria. (b) State three signs and symptoms of malaria. (c) Explain three ways of preventing malaria in a community.",
+      "points": [
+        "Causative agent: Plasmodium (a protozoan).",
+        "Vector: female Anopheles mosquito.",
+        "Any three symptoms: high fever, shivering/chills, headache, joint and muscle pains, vomiting, sweating.",
+        "Sleeping under insecticide-treated mosquito nets prevents mosquito bites.",
+        "Draining stagnant water and clearing bushes destroys mosquito breeding places.",
+        "Spraying insecticides (indoor residual spraying) kills adult mosquitoes.",
+        "Using mosquito repellents or taking anti-malarial drugs (e.g. for pregnant women) as advised by health workers."
+      ]
+    },
+    {
+      "q": "(a) What is a reflex action? (b) Outline the pathway of a nerve impulse in a reflex arc when a person touches a hot charcoal stove. (c) Give two other examples of reflex actions.",
+      "points": [
+        "A reflex action is a rapid, automatic response to a stimulus that does not involve conscious thought.",
+        "The stimulus (heat) is detected by receptors in the skin of the hand.",
+        "The impulse travels along a sensory neurone to the spinal cord.",
+        "In the spinal cord the impulse passes through a relay neurone.",
+        "The impulse is carried by a motor neurone to the effector.",
+        "The effector (biceps muscle) contracts and the hand is withdrawn.",
+        "Any two: blinking, knee jerk, sneezing, coughing, narrowing of the pupil in bright light, salivation."
+      ]
+    },
+    {
+      "q": "(a) Define excretion. (b) Name four excretory organs in humans and the main waste product removed by each. (c) Why is excretion necessary?",
+      "points": [
+        "Excretion is the removal of metabolic waste products from the body of an organism.",
+        "Kidneys remove urea, excess water and excess salts as urine.",
+        "Lungs remove carbon dioxide and water vapour.",
+        "Skin removes sweat containing water, salts and a little urea.",
+        "Liver removes bile pigments (from breakdown of old red blood cells) through bile.",
+        "Accumulated wastes such as urea and carbon dioxide are toxic and would poison body cells.",
+        "Excretion helps keep a constant internal environment (homeostasis), e.g. water and salt balance."
+      ]
+    },
+    {
+      "q": "In garden peas, the allele for tall plants (T) is dominant over the allele for short plants (t). (a) Define the terms allele and genotype. (b) A heterozygous tall plant is crossed with another heterozygous tall plant. Using a genetic diagram, find the genotypic and phenotypic ratios of the offspring.",
+      "points": [
+        "Allele: an alternative form of a gene found at the same position on a chromosome.",
+        "Genotype: the genetic make-up of an organism, e.g. TT, Tt or tt.",
+        "Parental genotypes shown as Tt × Tt.",
+        "Gametes shown as T and t from each parent.",
+        "Offspring: TT, Tt, Tt, tt (shown in a cross or Punnett square).",
+        "Genotypic ratio 1 TT : 2 Tt : 1 tt.",
+        "Phenotypic ratio 3 tall : 1 short."
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "Describe how a dicotyledonous leaf is adapted to carry out photosynthesis.",
+      "points": [
+        "Introduction: photosynthesis is the making of glucose from carbon dioxide and water using light energy absorbed by chlorophyll; the leaf is the main site.",
+        "Broad, flat lamina provides a large surface area for absorbing light and carbon dioxide.",
+        "The leaf is thin, giving a short diffusion distance for gases.",
+        "Palisade mesophyll cells, packed with chloroplasts, lie near the upper surface to trap maximum light.",
+        "Stomata (mainly on lower epidermis) allow carbon dioxide in and oxygen out; guard cells control their opening.",
+        "Air spaces in the spongy mesophyll allow rapid diffusion of gases to the cells.",
+        "Veins contain xylem that brings water and mineral salts to the leaf.",
+        "Phloem in the veins carries manufactured food away from the leaf.",
+        "Transparent cuticle and epidermis allow light to pass through to the mesophyll.",
+        "Conclusion: these features together make the leaf efficient in producing food for the whole plant."
+      ]
+    },
+    {
+      "q": "HIV/AIDS remains a serious health problem in Tanzania. Explain six ways in which the spread of HIV can be prevented.",
+      "points": [
+        "Introduction: AIDS is caused by the Human Immunodeficiency Virus (HIV), which destroys white blood cells (T-helper lymphocytes) and weakens immunity.",
+        "Abstaining from sex, especially among young people, prevents sexual transmission.",
+        "Being faithful to one tested, uninfected partner reduces the risk of infection.",
+        "Correct and consistent use of condoms during sexual intercourse.",
+        "Screening all donated blood for HIV before transfusion.",
+        "Avoiding sharing of needles, razor blades and other sharp instruments, and sterilising instruments.",
+        "Infected pregnant mothers attending clinic and taking ARVs to prevent mother-to-child transmission.",
+        "Voluntary counselling and testing so people know their status and protect others.",
+        "Conclusion: since there is no cure or vaccine, prevention through behaviour change is the best way to control HIV."
+      ]
+    },
+    {
+      "q": "A Form Three student ate a meal of ugali and beans. Describe how the starch and protein in this meal are digested and absorbed along the human alimentary canal.",
+      "points": [
+        "Introduction: digestion is the breakdown of large insoluble food molecules into small soluble ones that can be absorbed; ugali is rich in starch, beans in protein.",
+        "In the mouth, food is chewed and salivary amylase begins breaking starch into maltose.",
+        "In the stomach, hydrochloric acid provides an acidic medium and kills bacteria.",
+        "In the stomach, pepsin breaks down proteins into polypeptides.",
+        "In the duodenum, pancreatic amylase breaks down remaining starch into maltose.",
+        "In the duodenum, trypsin breaks down proteins into smaller polypeptides/peptides.",
+        "In the ileum, maltase breaks maltose into glucose.",
+        "In the ileum, peptidases (erepsin) break peptides into amino acids.",
+        "Glucose and amino acids are absorbed through the villi into blood capillaries and carried to the liver by the hepatic portal vein.",
+        "Conclusion: undigested material passes to the large intestine where water is absorbed, and faeces are egested."
+      ]
+    },
+    {
+      "q": "Describe the structure and functions of the four main components of human blood.",
+      "points": [
+        "Introduction: blood is a fluid connective tissue made of plasma and blood cells that transports materials around the body.",
+        "Plasma is a pale yellow fluid, mostly water, which carries the cells.",
+        "Plasma transports dissolved food, carbon dioxide, urea, hormones and heat.",
+        "Red blood cells are biconcave and have no nucleus, giving more space and surface area for oxygen.",
+        "Red blood cells contain haemoglobin which carries oxygen as oxyhaemoglobin from the lungs to tissues.",
+        "White blood cells have a nucleus; phagocytes engulf and destroy pathogens.",
+        "Lymphocytes (white blood cells) produce antibodies that fight disease.",
+        "Platelets are small cell fragments that help blood to clot at wounds, preventing blood loss and entry of germs.",
+        "Conclusion: the blood components work together in transport, defence and clotting to keep the body healthy."
+      ]
+    },
+    {
+      "q": "Explain six human activities that destroy the environment in Tanzania and suggest how each can be controlled.",
+      "points": [
+        "Introduction: the environment is all the living and non-living surroundings of an organism; many human activities upset its balance.",
+        "Deforestation for charcoal, timber and farming causes soil erosion and loss of habitats; control by tree planting and using alternative fuels.",
+        "Overgrazing removes vegetation cover leading to soil erosion; control by keeping fewer animals and rotational grazing.",
+        "Bush burning kills soil organisms and destroys vegetation; control by educating people and enforcing laws.",
+        "Small-scale gold mining uses mercury that pollutes rivers and kills aquatic life; control by safe mining methods.",
+        "Poor disposal of industrial and domestic waste pollutes water and land; control by treating waste and recycling.",
+        "Dynamite fishing and overfishing destroy fish stocks and coral reefs; control by legal fishing methods and patrols.",
+        "Cultivating on steep slopes and river banks causes erosion and silting; control by terracing and contour farming.",
+        "Conclusion: conserving the environment protects biodiversity and resources for present and future generations."
+      ]
+    }
   ]
 }

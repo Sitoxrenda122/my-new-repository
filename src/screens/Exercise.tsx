@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'preact/hooks';
 import { t } from '../i18n';
 import { addResult, getState, type ReviewItem } from '../store';
-import { PACKS, necta, orderedSubjects, shuffle, subjectName, type Question } from '../content';
+import { PACKS, orderedSubjects, shuffle, subjectName, type Question } from '../content';
+import { grade } from '../exams/paper';
+import { Mock } from './Mock';
 import { Header, Row, Timer, go } from '../components/ui';
 
 const LETTERS = 'ABCDEFGHIJ';
@@ -9,7 +11,7 @@ const LETTERS = 'ABCDEFGHIJ';
 export function Exercise({ route }: { route: string[] }) {
   const [, kind, id] = route;
   if ((kind === 'quiz' || kind === 'mock') && id && PACKS[id])
-    return kind === 'quiz' ? <Quiz id={id} key={location.hash} /> : <Mock id={id} key={location.hash} />;
+    return kind === 'quiz' ? <Quiz id={id} key={route.join('/')} /> : <Mock id={id} key={route.join('/')} />;
   if (kind === 'quiz' || kind === 'mock') return <PickSubject kind={kind} />;
   if (kind === 'result' && id) return <ResultPage rid={id} />;
   return <Hub />;
@@ -37,7 +39,7 @@ function Hub() {
                   <span style={{ textAlign: 'right', fontWeight: 700 }}>
                     {r.score}/{r.total}
                     <br />
-                    <span class="pill">{necta(pct)}</span>
+                    <span class="pill">{grade(r.exam, pct)}</span>
                   </span>
                 }
                 onClick={() => go(`exercise/result/${r.id}`)}
@@ -133,104 +135,6 @@ function Quiz({ id }: { id: string }) {
   );
 }
 
-function Mock({ id }: { id: string }) {
-  const p = PACKS[id];
-  const qs = useMemo(() => shuffle(p.questions).slice(0, 20), [id]);
-  // Section B: 5 matching items from flashcards, List B has 2 extra distractors.
-  const { listA, listB } = useMemo(() => {
-    const cards = shuffle(p.flashcards);
-    const a = cards.slice(0, 5);
-    return { listA: a, listB: shuffle(cards.slice(0, 7).map((c) => c.a)) };
-  }, [id]);
-  const [mc, setMc] = useState<(number | null)[]>(() => qs.map(() => null));
-  const [mt, setMt] = useState<(number | null)[]>(() => listA.map(() => null));
-
-  const finish = () => {
-    const review = [
-      ...mcReview(qs, mc),
-      ...listA.map((c, i) => ({ q: c.q, correct: c.a, given: mt[i] == null ? null : listB[mt[i]!] })),
-    ];
-    save('mock', id, review);
-  };
-  const left = mc.filter((x) => x == null).length + mt.filter((x) => x == null).length;
-
-  return (
-    <main class="page no-nav">
-      <Header title={`${t('mock')} · ${subjectName(id)}`} back />
-      <div class="quiz-top">
-        <span>NECTA · {qs.length + listA.length} {t('questions')}</span>
-        <Timer seconds={45 * 60} onEnd={() => { alert(t('timeUp')); finish(); }} />
-      </div>
-
-      <p class="section-title">{t('sectionA')}</p>
-      <p class="note">{t('sectionAInfo')}</p>
-      {qs.map((q, i) => (
-        <div class="review">
-          <p class="qtext" style={{ fontSize: 18 }}>
-            ({romanize(i + 1)}) {q.q}
-          </p>
-          {q.options.map((o, k) => (
-            <button
-              class={`opt ${mc[i] === k ? 'on' : ''}`}
-              aria-pressed={mc[i] === k}
-              onClick={() => setMc(mc.map((a, j) => (j === i ? k : a)))}
-            >
-              <b>{LETTERS[k]}.</b> <span>{o}</span>
-            </button>
-          ))}
-        </div>
-      ))}
-
-      <p class="section-title">{t('sectionB')}</p>
-      <p class="note">{t('sectionBInfo')}</p>
-      <div class="box">
-        <b>{t('listB')}</b>
-        <ul class="listb">
-          {listB.map((b, k) => (
-            <li>
-              <b>{LETTERS[k]}.</b> {b}
-            </li>
-          ))}
-        </ul>
-      </div>
-      {listA.map((c, i) => (
-        <label class="match">
-          <span>
-            <b>({romanize(i + 1)})</b> {c.q}
-          </span>
-          <select
-            class="input"
-            value={mt[i] ?? ''}
-            onChange={(e) => {
-              const v = (e.target as HTMLSelectElement).value;
-              setMt(mt.map((a, j) => (j === i ? (v === '' ? null : Number(v)) : a)));
-            }}
-          >
-            <option value="">{t('choose')}</option>
-            {listB.map((_, k) => (
-              <option value={k}>{LETTERS[k]}</option>
-            ))}
-          </select>
-        </label>
-      ))}
-
-      <p class="note">
-        {left} {t('unanswered')}
-      </p>
-      <button class="btn" onClick={() => confirm(t('submitConfirm')) && finish()}>
-        {t('submit')}
-      </button>
-    </main>
-  );
-}
-
-function romanize(n: number): string {
-  const map: [number, string][] = [[10, 'x'], [9, 'ix'], [5, 'v'], [4, 'iv'], [1, 'i']];
-  let out = '';
-  for (const [v, s] of map) while (n >= v) { out += s; n -= v; }
-  return out;
-}
-
 function ResultPage({ rid }: { rid: string }) {
   const r = getState().results.find((x) => x.id === rid);
   if (!r) return <Hub />;
@@ -244,7 +148,7 @@ function ResultPage({ rid }: { rid: string }) {
           {r.score}/{r.total}
         </p>
         <p style={{ margin: 0, fontWeight: 700 }}>
-          {pct}% · {t('grade')} <span class="pill">{necta(pct)}</span>
+          {pct}% · {t('grade')} <span class="pill">{grade(r.exam, pct)}</span>
         </p>
       </div>
       <button class="btn" onClick={() => location.replace(`#/exercise/${r.type}/${r.subject}`)}>
@@ -255,16 +159,29 @@ function ResultPage({ rid }: { rid: string }) {
       </button>
       <h2>{t('correct')}</h2>
       {r.review.map((it, i) => {
-        const ok = it.given === it.correct;
+        const written = it.max != null && it.correct.startsWith('• ');
+        const ok = it.max != null ? it.got === it.max : it.given === it.correct;
         return (
           <div class="review">
             <p>
               <b>{i + 1}.</b> {it.q}
+              {it.max != null && (
+                <span class="note">
+                  {' '}
+                  ({it.got}/{it.max})
+                </span>
+              )}
             </p>
-            <p class={ok ? 'ok' : 'bad'}>
-              {t('yourAnswer')}: {it.given ?? t('noAnswer')}
+            <p class={ok ? 'ok' : 'bad'} style={{ whiteSpace: 'pre-wrap' }}>
+              {t('yourAnswer')}: {it.given ?? (written ? t('answeredOnPaper') : t('noAnswer'))}
             </p>
-            {!ok && <p class="ok">{t('correct')}: {it.correct}</p>}
+            {!ok && !written && <p class="ok">{t('correct')}: {it.correct}</p>}
+            {written && (
+              <p class="note" style={{ whiteSpace: 'pre-wrap' }}>
+                {t('markingPoints')}:{'\n'}
+                {it.correct}
+              </p>
+            )}
             {it.explain && <p class="note">{it.explain}</p>}
           </div>
         );

@@ -1,6 +1,9 @@
 {
   "id": "english",
-  "name": { "en": "English", "sw": "Kiingereza" },
+  "name": {
+    "en": "English",
+    "sw": "Kiingereza"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -84,42 +87,487 @@
     }
   ],
   "flashcards": [
-    { "q": "Noun", "a": "Word naming a person, place, thing or idea" },
-    { "q": "Verb", "a": "Word showing an action or state" },
-    { "q": "Adjective", "a": "Word that describes a noun" },
-    { "q": "Adverb", "a": "Word modifying a verb, adjective or another adverb" },
-    { "q": "Pronoun", "a": "Word used in place of a noun" },
-    { "q": "Simile", "a": "Comparison using 'like' or 'as'" },
-    { "q": "Metaphor", "a": "Direct comparison without 'like' or 'as'" },
-    { "q": "Personification", "a": "Giving human qualities to non-human things" },
-    { "q": "Hyperbole", "a": "Deliberate exaggeration for effect" },
-    { "q": "Theme", "a": "Main idea of a literary work" },
-    { "q": "Plot", "a": "Sequence of events in a story" },
-    { "q": "Setting", "a": "Time and place where a story happens" },
-    { "q": "Passive voice", "a": "Subject receives the action of the verb" },
-    { "q": "Past participle of 'write'", "a": "written" },
-    { "q": "Closing for a letter beginning 'Dear Sir'", "a": "Yours faithfully" }
+    {
+      "q": "Noun",
+      "a": "Word naming a person, place, thing or idea"
+    },
+    {
+      "q": "Verb",
+      "a": "Word showing an action or state"
+    },
+    {
+      "q": "Adjective",
+      "a": "Word that describes a noun"
+    },
+    {
+      "q": "Adverb",
+      "a": "Word modifying a verb, adjective or another adverb"
+    },
+    {
+      "q": "Pronoun",
+      "a": "Word used in place of a noun"
+    },
+    {
+      "q": "Simile",
+      "a": "Comparison using 'like' or 'as'"
+    },
+    {
+      "q": "Metaphor",
+      "a": "Direct comparison without 'like' or 'as'"
+    },
+    {
+      "q": "Personification",
+      "a": "Giving human qualities to non-human things"
+    },
+    {
+      "q": "Hyperbole",
+      "a": "Deliberate exaggeration for effect"
+    },
+    {
+      "q": "Theme",
+      "a": "Main idea of a literary work"
+    },
+    {
+      "q": "Plot",
+      "a": "Sequence of events in a story"
+    },
+    {
+      "q": "Setting",
+      "a": "Time and place where a story happens"
+    },
+    {
+      "q": "Passive voice",
+      "a": "Subject receives the action of the verb"
+    },
+    {
+      "q": "Past participle of 'write'",
+      "a": "written"
+    },
+    {
+      "q": "Closing for a letter beginning 'Dear Sir'",
+      "a": "Yours faithfully"
+    }
   ],
   "questions": [
-    { "q": "She ___ to school every day.", "options": ["go", "goes", "going", "gone"], "answer": 1, "explain": "With 'she' in the simple present, the verb takes -es: 'goes'." },
-    { "q": "Change into the passive voice: 'The teacher marked the books.'", "options": ["The books are marked by the teacher.", "The teacher was marked by the books.", "The books were marked by the teacher.", "The books had marked the teacher."], "answer": 2, "explain": "The simple past passive is 'were' + past participle, and the object 'the books' becomes the subject." },
-    { "q": "Change into reported speech: He said, 'I am tired.'", "options": ["He said that he is tired.", "He said that I was tired.", "He said that he had been tiring.", "He said that he was tired."], "answer": 3, "explain": "'I' becomes 'he' and 'am' moves back to 'was' after a past reporting verb." },
-    { "q": "You are a student, ___?", "options": ["aren't you", "are you", "isn't it", "don't you"], "answer": 0, "explain": "A positive statement with 'are' takes the negative tag 'aren't you'." },
-    { "q": "What is the plural of 'child'?", "options": ["childs", "childes", "children", "childrens"], "answer": 2, "explain": "'Child' has an irregular plural: 'children'." },
-    { "q": "Identify the adverb: 'She sang beautifully at the party.'", "options": ["She", "sang", "party", "beautifully"], "answer": 3, "explain": "'Beautifully' tells us how she sang, so it modifies the verb." },
-    { "q": "Choose the word closest in meaning to 'begin'.", "options": ["commence", "finish", "delay", "stop"], "answer": 0, "explain": "'Commence' means to start or begin." },
-    { "q": "Choose the opposite of 'generous'.", "options": ["kind", "mean", "rich", "helpful"], "answer": 1, "explain": "A generous person gives freely; a mean person is unwilling to give." },
-    { "q": "If I were rich, I ___ a big house.", "options": ["would buy", "will buy", "buy", "bought"], "answer": 0, "explain": "The second conditional uses 'if + past' with 'would + base verb'." },
-    { "q": "By the time we arrived at the station, the train ___.", "options": ["has left", "leaves", "had left", "is leaving"], "answer": 2, "explain": "The past perfect shows the train left before another past action (our arrival)." },
-    { "q": "Halima is good ___ Mathematics.", "options": ["in", "on", "with", "at"], "answer": 3, "explain": "The correct expression is 'good at' a subject or skill." },
-    { "q": "'Her teeth are as white as snow' is an example of a:", "options": ["metaphor", "simile", "personification", "hyperbole"], "answer": 1, "explain": "It compares two things using 'as ... as', which makes it a simile." },
-    { "q": "The sequence of events in a story is called the:", "options": ["setting", "theme", "plot", "style"], "answer": 2, "explain": "Plot is the arrangement of events in a story." },
-    { "q": "Which closing is correct for a formal letter that begins 'Dear Sir'?", "options": ["Yours faithfully", "Yours lovingly", "Your friend", "Best wishes"], "answer": 0, "explain": "Letters beginning 'Dear Sir/Madam' end with 'Yours faithfully'." },
-    { "q": "'The wind whispered through the trees' is an example of:", "options": ["simile", "irony", "hyperbole", "personification"], "answer": 3, "explain": "Whispering is a human action given to the wind, which is personification." },
-    { "q": "Identify the conjunction: 'I was tired but I continued working.'", "options": ["tired", "but", "continued", "working"], "answer": 1, "explain": "'But' joins the two clauses, so it is a conjunction." },
-    { "q": "What is the comparative form of 'good'?", "options": ["gooder", "more good", "better", "best"], "answer": 2, "explain": "'Good' is irregular: good, better, best; 'better' is the comparative." },
-    { "q": "I ___ my homework already.", "options": ["have finished", "has finished", "finishing", "am finish"], "answer": 0, "explain": "'Already' goes with the present perfect, and 'I' takes 'have' + past participle." },
-    { "q": "Neither the teacher nor the students ___ in the classroom.", "options": ["was", "were", "is", "has been"], "answer": 1, "explain": "With 'neither ... nor', the verb agrees with the nearer subject, 'students', which is plural." },
-    { "q": "___ honest man returned the lost wallet.", "options": ["A", "Much", "Few", "An"], "answer": 3, "explain": "'Honest' begins with a vowel sound (the h is silent), so we use 'an'." }
+    {
+      "q": "She ___ to school every day.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "answer": 1,
+      "explain": "With 'she' in the simple present, the verb takes -es: 'goes'."
+    },
+    {
+      "q": "Change into the passive voice: 'The teacher marked the books.'",
+      "options": [
+        "The books are marked by the teacher.",
+        "The teacher was marked by the books.",
+        "The books were marked by the teacher.",
+        "The books had marked the teacher."
+      ],
+      "answer": 2,
+      "explain": "The simple past passive is 'were' + past participle, and the object 'the books' becomes the subject."
+    },
+    {
+      "q": "Change into reported speech: He said, 'I am tired.'",
+      "options": [
+        "He said that he is tired.",
+        "He said that I was tired.",
+        "He said that he had been tiring.",
+        "He said that he was tired."
+      ],
+      "answer": 3,
+      "explain": "'I' becomes 'he' and 'am' moves back to 'was' after a past reporting verb."
+    },
+    {
+      "q": "You are a student, ___?",
+      "options": [
+        "aren't you",
+        "are you",
+        "isn't it",
+        "don't you"
+      ],
+      "answer": 0,
+      "explain": "A positive statement with 'are' takes the negative tag 'aren't you'."
+    },
+    {
+      "q": "What is the plural of 'child'?",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "childrens"
+      ],
+      "answer": 2,
+      "explain": "'Child' has an irregular plural: 'children'."
+    },
+    {
+      "q": "Identify the adverb: 'She sang beautifully at the party.'",
+      "options": [
+        "She",
+        "sang",
+        "party",
+        "beautifully"
+      ],
+      "answer": 3,
+      "explain": "'Beautifully' tells us how she sang, so it modifies the verb."
+    },
+    {
+      "q": "Choose the word closest in meaning to 'begin'.",
+      "options": [
+        "commence",
+        "finish",
+        "delay",
+        "stop"
+      ],
+      "answer": 0,
+      "explain": "'Commence' means to start or begin."
+    },
+    {
+      "q": "Choose the opposite of 'generous'.",
+      "options": [
+        "kind",
+        "mean",
+        "rich",
+        "helpful"
+      ],
+      "answer": 1,
+      "explain": "A generous person gives freely; a mean person is unwilling to give."
+    },
+    {
+      "q": "If I were rich, I ___ a big house.",
+      "options": [
+        "would buy",
+        "will buy",
+        "buy",
+        "bought"
+      ],
+      "answer": 0,
+      "explain": "The second conditional uses 'if + past' with 'would + base verb'."
+    },
+    {
+      "q": "By the time we arrived at the station, the train ___.",
+      "options": [
+        "has left",
+        "leaves",
+        "had left",
+        "is leaving"
+      ],
+      "answer": 2,
+      "explain": "The past perfect shows the train left before another past action (our arrival)."
+    },
+    {
+      "q": "Halima is good ___ Mathematics.",
+      "options": [
+        "in",
+        "on",
+        "with",
+        "at"
+      ],
+      "answer": 3,
+      "explain": "The correct expression is 'good at' a subject or skill."
+    },
+    {
+      "q": "'Her teeth are as white as snow' is an example of a:",
+      "options": [
+        "metaphor",
+        "simile",
+        "personification",
+        "hyperbole"
+      ],
+      "answer": 1,
+      "explain": "It compares two things using 'as ... as', which makes it a simile."
+    },
+    {
+      "q": "The sequence of events in a story is called the:",
+      "options": [
+        "setting",
+        "theme",
+        "plot",
+        "style"
+      ],
+      "answer": 2,
+      "explain": "Plot is the arrangement of events in a story."
+    },
+    {
+      "q": "Which closing is correct for a formal letter that begins 'Dear Sir'?",
+      "options": [
+        "Yours faithfully",
+        "Yours lovingly",
+        "Your friend",
+        "Best wishes"
+      ],
+      "answer": 0,
+      "explain": "Letters beginning 'Dear Sir/Madam' end with 'Yours faithfully'."
+    },
+    {
+      "q": "'The wind whispered through the trees' is an example of:",
+      "options": [
+        "simile",
+        "irony",
+        "hyperbole",
+        "personification"
+      ],
+      "answer": 3,
+      "explain": "Whispering is a human action given to the wind, which is personification."
+    },
+    {
+      "q": "Identify the conjunction: 'I was tired but I continued working.'",
+      "options": [
+        "tired",
+        "but",
+        "continued",
+        "working"
+      ],
+      "answer": 1,
+      "explain": "'But' joins the two clauses, so it is a conjunction."
+    },
+    {
+      "q": "What is the comparative form of 'good'?",
+      "options": [
+        "gooder",
+        "more good",
+        "better",
+        "best"
+      ],
+      "answer": 2,
+      "explain": "'Good' is irregular: good, better, best; 'better' is the comparative."
+    },
+    {
+      "q": "I ___ my homework already.",
+      "options": [
+        "have finished",
+        "has finished",
+        "finishing",
+        "am finish"
+      ],
+      "answer": 0,
+      "explain": "'Already' goes with the present perfect, and 'I' takes 'have' + past participle."
+    },
+    {
+      "q": "Neither the teacher nor the students ___ in the classroom.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "has been"
+      ],
+      "answer": 1,
+      "explain": "With 'neither ... nor', the verb agrees with the nearer subject, 'students', which is plural."
+    },
+    {
+      "q": "___ honest man returned the lost wallet.",
+      "options": [
+        "A",
+        "Much",
+        "Few",
+        "An"
+      ],
+      "answer": 3,
+      "explain": "'Honest' begins with a vowel sound (the h is silent), so we use 'an'."
+    }
+  ],
+  "short": [
+    {
+      "q": "Rewrite the following sentences according to the instructions given after each: (a) The headmaster opened the new library. (Begin: The new library …) (b) Fishermen catch a lot of sardines in Lake Victoria every night. (Change into passive voice.) (c) The letters have been posted by Neema. (Change into active voice.) (d) They will announce the results next week. (Begin: The results …) (e) Someone is cleaning the classroom. (Change into passive voice.) (f) The teacher was marking our exercise books when we arrived. (Begin: Our exercise books …)",
+      "points": [
+        "(a) The new library was opened by the headmaster.",
+        "(b) A lot of sardines are caught in Lake Victoria by fishermen every night.",
+        "(c) Neema has posted the letters.",
+        "(d) The results will be announced next week.",
+        "(e) The classroom is being cleaned (by someone).",
+        "(f) Our exercise books were being marked by the teacher when we arrived."
+      ]
+    },
+    {
+      "q": "Change the following sentences into reported (indirect) speech: (a) \"I am going to Dodoma tomorrow,\" said Juma. (b) \"Have you finished your homework?\" the teacher asked me. (c) \"Close the door,\" Mother said to Anna. (d) \"Don't make noise in the library,\" the librarian told us. (e) \"Where do you live?\" the officer asked her. (f) \"We visited Mikumi National Park last year,\" the students said.",
+      "points": [
+        "(a) Juma said that he was going to Dodoma the following day (the next day).",
+        "(b) The teacher asked me if (whether) I had finished my homework.",
+        "(c) Mother told (ordered) Anna to close the door.",
+        "(d) The librarian told us not to make noise in the library.",
+        "(e) The officer asked her where she lived.",
+        "(f) The students said that they had visited Mikumi National Park the previous year (the year before)."
+      ]
+    },
+    {
+      "q": "Rewrite the following sentences according to the instructions given: (a) You will fail. You do not study hard. (Begin: Unless …) (b) The tea was very hot. I could not drink it. (Use: too … to) (c) It was raining heavily. The match continued. (Begin: Although …) (d) He is very rich. He can buy a car. (Use: so … that) (e) Asha did not come. Baraka did not come. (Use: neither … nor) (f) I did not know her number, so I did not call her. (Begin: If I had …)",
+      "points": [
+        "(a) Unless you study hard, you will fail.",
+        "(b) The tea was too hot (for me) to drink.",
+        "(c) Although it was raining heavily, the match continued.",
+        "(d) He is so rich that he can buy a car.",
+        "(e) Neither Asha nor Baraka came.",
+        "(f) If I had known her number, I would have called her."
+      ]
+    },
+    {
+      "q": "Fill in each blank with the correct form of the verb in brackets: (a) By the time we reached the station, the train ___ (leave). (b) Look! The children ___ (play) football in the rain. (c) Water ___ (boil) at 100 degrees Celsius. (d) I ___ (live) in Mwanza since 2019. (e) This time tomorrow, we ___ (sit) for our Mathematics paper. (f) She ___ (cook) supper when the lights went off. (g) If it rains tomorrow, we ___ (stay) at home. (h) By December next year, they ___ (complete) the new bridge. (i) Juma ___ (visit) his grandparents last weekend.",
+      "points": [
+        "(a) had left",
+        "(b) are playing",
+        "(c) boils",
+        "(d) have lived / have been living",
+        "(e) will be sitting",
+        "(f) was cooking",
+        "(g) will stay",
+        "(h) will have completed",
+        "(i) visited"
+      ]
+    },
+    {
+      "q": "Choose the correct word from the box to fill each blank. Box: drought, punctual, lend, scarce, harvest, reliable, borrow, emigrate. (a) Could you ___ me your dictionary until tomorrow? (b) The long ___ in the region destroyed crops and killed many cattle. (c) Water becomes ___ during the dry season. (d) Please be ___; the bus leaves at exactly 6:00 a.m. (e) Farmers in Mbeya ___ their maize in June. (f) He wants to ___ money from the bank to start a business.",
+      "points": [
+        "(a) lend",
+        "(b) drought",
+        "(c) scarce",
+        "(d) punctual",
+        "(e) harvest",
+        "(f) borrow"
+      ]
+    },
+    {
+      "q": "Read the passage and answer the questions that follow.\n\nEvery Saturday, the students of Mto Mdogo Secondary School join villagers to plant trees along the river. Five years ago the riverbanks were bare because people cut trees for charcoal. When the rains came, soil was washed into the river and the water became muddy. The school's environmental club decided to act. They collected seedlings from a nearby nursery and asked each student to care for two trees. Today the banks are green, the water is clearer and birds have returned. Mr. Mollel, the club patron, says the project has taught students that small actions, repeated many times, can change a whole community.\n\n(a) When do the students plant trees? (b) Why were the riverbanks bare five years ago? (c) What happened to the river when it rained? (d) Where did the club get seedlings? (e) How many trees does each student look after? (f) Mention two results of the project. (g) What lesson have the students learnt? (h) What does the word \"bare\" mean as used in the passage? (i) Suggest a suitable title for the passage.",
+      "points": [
+        "(a) Every Saturday",
+        "(b) People cut down the trees for charcoal",
+        "(c) Soil was washed into the river and the water became muddy",
+        "(d) From a nearby nursery",
+        "(e) Two trees",
+        "(f) Any two: the banks are green; the water is clearer; birds have returned",
+        "(g) Small actions, repeated many times, can change a whole community",
+        "(h) Without trees or plants; uncovered",
+        "(i) Any relevant title, e.g. \"Saving Our River\" or \"Students Plant Trees\""
+      ]
+    },
+    {
+      "q": "You are the class monitor of Form Three. You want to write to the District Executive Director asking for desks for your class. Outline nine features (parts) of a formal letter that you must include and where each is placed.",
+      "points": [
+        "Writer's address at the top right-hand corner",
+        "Date written below the writer's address",
+        "Recipient's title and address on the left-hand side, below the date",
+        "Formal salutation, e.g. \"Dear Sir/Madam,\"",
+        "Subject heading (RE: or REF:) in capital letters and underlined",
+        "Body arranged in paragraphs: introduction (purpose), details, conclusion",
+        "Formal, polite and concise language (no slang or contractions)",
+        "Complimentary close \"Yours faithfully,\"",
+        "Writer's signature followed by full name (and position, e.g. Class Monitor)"
+      ]
+    },
+    {
+      "q": "As Secretary of the Health Club of your school, write a notice of not more than 60 words informing all students about a cleanliness campaign to be held at the school.",
+      "points": [
+        "Name of the school or club issuing the notice",
+        "The word NOTICE as a heading",
+        "Date the notice is written",
+        "Title/subject of the event, e.g. CLEANLINESS CAMPAIGN",
+        "Date and time of the campaign",
+        "Venue / meeting point",
+        "What students should do or bring (e.g. hoes, brooms, rakes)",
+        "Signature, name and title of the issuer (Secretary, Health Club)",
+        "Brief and clear; within 60 words"
+      ]
+    },
+    {
+      "q": "Read the passage below and summarise it in not more than 50 words.\n\nMobile money services have changed the way Tanzanians handle money. In the past, a worker in Dar es Salaam who wanted to send money to his parents in Kigoma had to travel or trust a bus driver with the cash. Today he can send it in seconds using his phone. Small traders also use mobile money to pay suppliers and receive payments from customers, so they no longer carry large amounts of cash that could be stolen. Furthermore, people can pay electricity and water bills without standing in long queues. However, users must protect their PIN numbers, because fraudsters sometimes send false messages to trick them into revealing secret information.",
+      "points": [
+        "Mobile money lets people send money quickly over long distances",
+        "Traders pay suppliers and receive payments without carrying cash",
+        "This reduces the risk of theft",
+        "Bills such as electricity and water are paid without queuing",
+        "Users must keep their PINs secret because of fraudsters",
+        "Written in own words as one connected paragraph without examples or names",
+        "Within the 50-word limit with correct grammar"
+      ]
+    },
+    {
+      "q": "State the part of speech of each word written in capital letters: (a) She sings BEAUTIFULLY. (b) The children played UNDER the mango tree. (c) WOW! We have won the match. (d) Musa AND his brother are tailors. (e) THEY arrived late for the meeting. (f) Kilimanjaro is the HIGHEST mountain in Africa. (g) The FARMERS sold their cotton at a good price. (h) The pupils RAN to the gate. (i) She is ALWAYS early.",
+      "points": [
+        "(a) adverb",
+        "(b) preposition",
+        "(c) interjection",
+        "(d) conjunction",
+        "(e) pronoun",
+        "(f) adjective",
+        "(g) noun",
+        "(h) verb",
+        "(i) adverb"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "Write an argumentative essay of about 250–300 words on the topic: \"Mobile phones should be allowed in secondary schools.\" You may support or oppose the motion.",
+      "points": [
+        "Suitable title",
+        "Introduction that explains the issue and clearly states the writer's stand",
+        "At least three relevant arguments, each developed in its own paragraph",
+        "Arguments supported with examples, preferably from Tanzanian school life",
+        "Acknowledges and answers at least one opposing view",
+        "Conclusion that restates the stand and gives a recommendation",
+        "Logical flow using linking words (firstly, moreover, however, in conclusion)",
+        "Correct grammar, spelling and punctuation",
+        "Keeps to the required length"
+      ]
+    },
+    {
+      "q": "Write a story of about 250 words that ends with the words: \"… and that was the day I learnt never to judge people by their appearance.\"",
+      "points": [
+        "Interesting opening that introduces setting and main characters",
+        "Clear sequence of events: beginning, conflict/climax, resolution",
+        "Events build logically to the lesson about judging by appearance",
+        "Consistent use of the past tense",
+        "Vivid description and/or dialogue that is correctly punctuated",
+        "Story ends exactly with the given sentence",
+        "Proper paragraphing",
+        "Correct grammar, spelling and varied vocabulary"
+      ]
+    },
+    {
+      "q": "Your village has suffered frequent water shortages for several months. Write a letter to the District Executive Director of your district explaining the problem and suggesting solutions. Use your own address; sign as \"Neema Juma\".",
+      "points": [
+        "Writer's address and date at the top right",
+        "Recipient's title and address on the left (District Executive Director, P.O. Box …)",
+        "Salutation \"Dear Sir/Madam,\"",
+        "Subject heading, e.g. RE: FREQUENT WATER SHORTAGE IN … VILLAGE, underlined",
+        "Opening paragraph stating the purpose of the letter",
+        "Description of the problem and its effects (e.g. disease, lateness to school, long walks to fetch water)",
+        "Practical suggestions (e.g. repair broken pipes, drill boreholes, rainwater harvesting)",
+        "Polite closing paragraph requesting action",
+        "\"Yours faithfully,\" signature and the name Neema Juma",
+        "Formal, polite language with correct grammar"
+      ]
+    },
+    {
+      "q": "You are the Head Prefect of your school. Write the speech you will deliver on graduation day to Form Four leavers, parents and guests on the importance of hard work and discipline.",
+      "points": [
+        "Greets the audience in order of protocol (Guest of Honour, Head of School, teachers, parents, fellow students)",
+        "Introduces self and states the purpose of the speech",
+        "Explains at least three benefits of hard work (e.g. good results, self-reliance, national development)",
+        "Explains the importance of discipline with examples from school life",
+        "Advises the graduates on life after school",
+        "Speaks directly to the audience using persuasive, lively language",
+        "Thanks teachers, parents and guests",
+        "Proper closing, e.g. \"Thank you for listening.\"",
+        "Correct grammar and appropriate register"
+      ]
+    },
+    {
+      "q": "Using two novels or plays you have read, discuss how the writers present the theme of corruption or misuse of power. Give three points from each book.",
+      "points": [
+        "Introduction explaining the theme and naming the two titles and their authors",
+        "Three relevant points from the first book",
+        "Each point supported with characters or events from the first book",
+        "Three relevant points from the second book",
+        "Each point supported with characters or events from the second book",
+        "Shows how the theme is relevant to present-day society (e.g. Tanzania)",
+        "Conclusion summarising the writers' message",
+        "Essay organised in clear paragraphs",
+        "Correct grammar and literary vocabulary (theme, character, setting)"
+      ]
+    }
   ]
 }

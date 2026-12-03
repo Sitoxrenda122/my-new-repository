@@ -131,11 +131,12 @@ export function Timer({ seconds, onEnd }: { seconds: number; onEnd: () => void }
     }, 500);
     return () => clearInterval(id);
   }, []);
-  const m = Math.floor(left / 60);
+  const h = Math.floor(left / 3600);
+  const m = h ? String(Math.floor(left / 60) % 60).padStart(2, '0') : Math.floor(left / 60);
   const s = String(left % 60).padStart(2, '0');
   return (
     <span class={`timer ${left < 60 ? 'low' : ''}`}>
-      <Icon name="clock" /> {m}:{s}
+      <Icon name="clock" /> {h ? `${h}:` : ''}{m}:{s}
     </span>
   );
 }

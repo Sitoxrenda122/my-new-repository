@@ -1,6 +1,9 @@
 {
   "id": "kiswahili",
-  "name": { "en": "Kiswahili", "sw": "Kiswahili" },
+  "name": {
+    "en": "Kiswahili",
+    "sw": "Kiswahili"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -86,42 +89,496 @@
     }
   ],
   "flashcards": [
-    { "q": "Nomino", "a": "Neno linalotaja mtu, kitu, mahali au hali" },
-    { "q": "Kitenzi", "a": "Neno linaloonyesha tendo au hali" },
-    { "q": "Kivumishi", "a": "Neno linaloeleza zaidi kuhusu nomino" },
-    { "q": "Kielezi", "a": "Neno linaloeleza zaidi kuhusu kitenzi" },
-    { "q": "Kiwakilishi", "a": "Neno linalosimama badala ya nomino" },
-    { "q": "Ngeli", "a": "Makundi ya nomino kwa upatanisho wa kisarufi" },
-    { "q": "Methali", "a": "Usemi mfupi wa kimapokeo wenye funzo" },
-    { "q": "Kitendawili", "a": "Fumbo fupi linalohitaji jibu" },
-    { "q": "Fanani", "a": "Msanii anayewasilisha fasihi simulizi" },
-    { "q": "Hadhira", "a": "Wasikilizaji au watazamaji wa kazi ya fasihi" },
-    { "q": "Mizani", "a": "Idadi ya silabi katika mstari wa shairi" },
-    { "q": "Vina", "a": "Silabi zinazofanana katika vipande vya mistari" },
-    { "q": "Ubeti", "a": "Kifungu cha mistari katika shairi" },
-    { "q": "Tamthilia", "a": "Kazi ya fasihi iliyoandikwa ili iigizwe jukwaani" },
-    { "q": "Riwaya", "a": "Hadithi ndefu ya kubuni yenye wahusika wengi" }
+    {
+      "q": "Nomino",
+      "a": "Neno linalotaja mtu, kitu, mahali au hali"
+    },
+    {
+      "q": "Kitenzi",
+      "a": "Neno linaloonyesha tendo au hali"
+    },
+    {
+      "q": "Kivumishi",
+      "a": "Neno linaloeleza zaidi kuhusu nomino"
+    },
+    {
+      "q": "Kielezi",
+      "a": "Neno linaloeleza zaidi kuhusu kitenzi"
+    },
+    {
+      "q": "Kiwakilishi",
+      "a": "Neno linalosimama badala ya nomino"
+    },
+    {
+      "q": "Ngeli",
+      "a": "Makundi ya nomino kwa upatanisho wa kisarufi"
+    },
+    {
+      "q": "Methali",
+      "a": "Usemi mfupi wa kimapokeo wenye funzo"
+    },
+    {
+      "q": "Kitendawili",
+      "a": "Fumbo fupi linalohitaji jibu"
+    },
+    {
+      "q": "Fanani",
+      "a": "Msanii anayewasilisha fasihi simulizi"
+    },
+    {
+      "q": "Hadhira",
+      "a": "Wasikilizaji au watazamaji wa kazi ya fasihi"
+    },
+    {
+      "q": "Mizani",
+      "a": "Idadi ya silabi katika mstari wa shairi"
+    },
+    {
+      "q": "Vina",
+      "a": "Silabi zinazofanana katika vipande vya mistari"
+    },
+    {
+      "q": "Ubeti",
+      "a": "Kifungu cha mistari katika shairi"
+    },
+    {
+      "q": "Tamthilia",
+      "a": "Kazi ya fasihi iliyoandikwa ili iigizwe jukwaani"
+    },
+    {
+      "q": "Riwaya",
+      "a": "Hadithi ndefu ya kubuni yenye wahusika wengi"
+    }
   ],
   "questions": [
-    { "q": "Katika sentensi 'Alikimbia haraka', neno 'haraka' ni aina gani ya neno?", "options": ["Kivumishi", "Kielezi", "Kitenzi", "Nomino"], "answer": 1, "explain": "Neno 'haraka' linaeleza jinsi tendo la kukimbia lilivyofanyika, hivyo ni kielezi." },
-    { "q": "Nomino 'kiti' iko katika ngeli gani?", "options": ["LI-YA", "U-I", "KI-VI", "A-WA"], "answer": 2, "explain": "Kiti – viti: 'Kiti kimevunjika – Viti vimevunjika', hivyo ni ngeli ya KI-VI." },
-    { "q": "Wingi wa neno 'jicho' ni upi?", "options": ["jicho", "vicho", "micho", "macho"], "answer": 3, "explain": "'Jicho' liko katika ngeli ya LI-YA na wingi wake ni 'macho'." },
-    { "q": "Kauli ya kutendwa ya kitenzi 'pika' ni ipi?", "options": ["pikwa", "pikia", "pikana", "pikisha"], "answer": 0, "explain": "Kauli ya kutendwa huonyesha kitu kufanyiwa tendo, mfano 'Chakula kinapikwa'." },
-    { "q": "Sentensi 'Mama anapika chakula' iko katika wakati gani?", "options": ["Uliopita", "Ujao", "Uliopo", "Timilifu"], "answer": 2, "explain": "Kiambishi '-na-' huonyesha wakati uliopo." },
-    { "q": "Methali ni kipera cha utanzu upi wa fasihi simulizi?", "options": ["Hadithi", "Ushairi", "Sanaa za maonyesho", "Semi"], "answer": 3, "explain": "Methali, vitendawili, nahau na misemo ni vipera vya utanzu wa semi." },
-    { "q": "Tegua kitendawili: 'Nyumba yangu haina mlango.'", "options": ["Yai", "Kisima", "Mti", "Jua"], "answer": 0, "explain": "Yai limefungwa pande zote bila mlango, hivyo ndilo jibu la kitendawili hiki." },
-    { "q": "Msanii anayesimulia hadithi mbele ya hadhira katika fasihi simulizi huitwa nani?", "options": ["Hadhira", "Mhakiki", "Fanani", "Mchapishaji"], "answer": 2, "explain": "Fanani ndiye msanii anayewasilisha kazi ya fasihi simulizi kwa hadhira." },
-    { "q": "Idadi ya silabi katika mstari mmoja wa shairi huitwa?", "options": ["Mizani", "Vina", "Ubeti", "Kibwagizo"], "answer": 0, "explain": "Mizani ni idadi ya silabi zilizomo katika mstari wa shairi." },
-    { "q": "Shairi lenye mistari minne katika kila ubeti huitwa?", "options": ["Tathlitha", "Tarbia", "Takhmisa", "Tathnia"], "answer": 1, "explain": "Tarbia ni shairi la mistari minne kila ubeti (tathnia ni miwili, tathlitha mitatu, takhmisa mitano)." },
-    { "q": "Utanzu wa fasihi andishi ulioandikwa kwa mtindo wa mazungumzo ili uigizwe jukwaani ni upi?", "options": ["Riwaya", "Hadithi fupi", "Ushairi", "Tamthilia"], "answer": 3, "explain": "Tamthilia huandikwa kwa mazungumzo ya wahusika kwa ajili ya kuigizwa jukwaani." },
-    { "q": "Katika sentensi 'Nilitaka kuja lakini mvua ilinyesha', neno 'lakini' ni aina gani ya neno?", "options": ["Kiunganishi", "Kihusishi", "Kielezi", "Kihisishi"], "answer": 0, "explain": "'Lakini' huunganisha sentensi mbili, hivyo ni kiunganishi." },
-    { "q": "Barua rasmi huwa na anwani ngapi?", "options": ["Moja", "Mbili", "Tatu", "Nne"], "answer": 1, "explain": "Barua rasmi ina anwani ya mwandishi na anwani ya mpokeaji." },
-    { "q": "Sehemu ya insha inayobeba hoja kuu huitwa?", "options": ["Utangulizi", "Hitimisho", "Kiini", "Kichwa"], "answer": 2, "explain": "Kiini ndicho sehemu ya insha inayoeleza na kufafanua hoja kuu." },
-    { "q": "Kinyume cha kitenzi 'funga' kwa kauli ya kutendua ni kipi?", "options": ["fungwa", "fungia", "fungana", "fungua"], "answer": 3, "explain": "Kauli ya kutendua huonyesha kinyume cha tendo: funga – fungua." },
-    { "q": "Kitenzi 'wanapendana' kiko katika kauli gani?", "options": ["Kutendana", "Kutendwa", "Kutendesha", "Kutendea"], "answer": 0, "explain": "Kiambishi '-an-' huonyesha tendo linalofanywa na pande mbili kwa pamoja, yaani kauli ya kutendana." },
-    { "q": "Neno 'mwalimu' lina silabi ngapi?", "options": ["Mbili", "Nne", "Tatu", "Tano"], "answer": 2, "explain": "Mwalimu lina silabi tatu: mwa-li-mu." },
-    { "q": "Methali 'Haba na haba hujaza kibaba' inafunza nini?", "options": ["Haraka ina faida kubwa", "Kidogo kidogo hukusanyika kuwa kingi", "Usimwamini mtu yeyote", "Mgeni huleta baraka"], "answer": 1, "explain": "Methali hii inafunza kwamba kuweka kidogo kidogo hatimaye huleta kitu kikubwa." },
-    { "q": "Wingi wa neno 'ukuta' ni upi?", "options": ["maukuta", "kuta", "vikuta", "mikuta"], "answer": 1, "explain": "'Ukuta' uko katika ngeli ya U-ZI na wingi wake ni 'kuta'." },
-    { "q": "Wazo kuu au lengo la mwandishi katika kazi ya fasihi huitwa?", "options": ["Mandhari", "Msuko", "Mtindo", "Dhamira"], "answer": 3, "explain": "Dhamira ni wazo kuu au lengo ambalo mwandishi anakusudia kuliwasilisha." }
+    {
+      "q": "Katika sentensi 'Alikimbia haraka', neno 'haraka' ni aina gani ya neno?",
+      "options": [
+        "Kivumishi",
+        "Kielezi",
+        "Kitenzi",
+        "Nomino"
+      ],
+      "answer": 1,
+      "explain": "Neno 'haraka' linaeleza jinsi tendo la kukimbia lilivyofanyika, hivyo ni kielezi."
+    },
+    {
+      "q": "Nomino 'kiti' iko katika ngeli gani?",
+      "options": [
+        "LI-YA",
+        "U-I",
+        "KI-VI",
+        "A-WA"
+      ],
+      "answer": 2,
+      "explain": "Kiti – viti: 'Kiti kimevunjika – Viti vimevunjika', hivyo ni ngeli ya KI-VI."
+    },
+    {
+      "q": "Wingi wa neno 'jicho' ni upi?",
+      "options": [
+        "jicho",
+        "vicho",
+        "micho",
+        "macho"
+      ],
+      "answer": 3,
+      "explain": "'Jicho' liko katika ngeli ya LI-YA na wingi wake ni 'macho'."
+    },
+    {
+      "q": "Kauli ya kutendwa ya kitenzi 'pika' ni ipi?",
+      "options": [
+        "pikwa",
+        "pikia",
+        "pikana",
+        "pikisha"
+      ],
+      "answer": 0,
+      "explain": "Kauli ya kutendwa huonyesha kitu kufanyiwa tendo, mfano 'Chakula kinapikwa'."
+    },
+    {
+      "q": "Sentensi 'Mama anapika chakula' iko katika wakati gani?",
+      "options": [
+        "Uliopita",
+        "Ujao",
+        "Uliopo",
+        "Timilifu"
+      ],
+      "answer": 2,
+      "explain": "Kiambishi '-na-' huonyesha wakati uliopo."
+    },
+    {
+      "q": "Methali ni kipera cha utanzu upi wa fasihi simulizi?",
+      "options": [
+        "Hadithi",
+        "Ushairi",
+        "Sanaa za maonyesho",
+        "Semi"
+      ],
+      "answer": 3,
+      "explain": "Methali, vitendawili, nahau na misemo ni vipera vya utanzu wa semi."
+    },
+    {
+      "q": "Tegua kitendawili: 'Nyumba yangu haina mlango.'",
+      "options": [
+        "Yai",
+        "Kisima",
+        "Mti",
+        "Jua"
+      ],
+      "answer": 0,
+      "explain": "Yai limefungwa pande zote bila mlango, hivyo ndilo jibu la kitendawili hiki."
+    },
+    {
+      "q": "Msanii anayesimulia hadithi mbele ya hadhira katika fasihi simulizi huitwa nani?",
+      "options": [
+        "Hadhira",
+        "Mhakiki",
+        "Fanani",
+        "Mchapishaji"
+      ],
+      "answer": 2,
+      "explain": "Fanani ndiye msanii anayewasilisha kazi ya fasihi simulizi kwa hadhira."
+    },
+    {
+      "q": "Idadi ya silabi katika mstari mmoja wa shairi huitwa?",
+      "options": [
+        "Mizani",
+        "Vina",
+        "Ubeti",
+        "Kibwagizo"
+      ],
+      "answer": 0,
+      "explain": "Mizani ni idadi ya silabi zilizomo katika mstari wa shairi."
+    },
+    {
+      "q": "Shairi lenye mistari minne katika kila ubeti huitwa?",
+      "options": [
+        "Tathlitha",
+        "Tarbia",
+        "Takhmisa",
+        "Tathnia"
+      ],
+      "answer": 1,
+      "explain": "Tarbia ni shairi la mistari minne kila ubeti (tathnia ni miwili, tathlitha mitatu, takhmisa mitano)."
+    },
+    {
+      "q": "Utanzu wa fasihi andishi ulioandikwa kwa mtindo wa mazungumzo ili uigizwe jukwaani ni upi?",
+      "options": [
+        "Riwaya",
+        "Hadithi fupi",
+        "Ushairi",
+        "Tamthilia"
+      ],
+      "answer": 3,
+      "explain": "Tamthilia huandikwa kwa mazungumzo ya wahusika kwa ajili ya kuigizwa jukwaani."
+    },
+    {
+      "q": "Katika sentensi 'Nilitaka kuja lakini mvua ilinyesha', neno 'lakini' ni aina gani ya neno?",
+      "options": [
+        "Kiunganishi",
+        "Kihusishi",
+        "Kielezi",
+        "Kihisishi"
+      ],
+      "answer": 0,
+      "explain": "'Lakini' huunganisha sentensi mbili, hivyo ni kiunganishi."
+    },
+    {
+      "q": "Barua rasmi huwa na anwani ngapi?",
+      "options": [
+        "Moja",
+        "Mbili",
+        "Tatu",
+        "Nne"
+      ],
+      "answer": 1,
+      "explain": "Barua rasmi ina anwani ya mwandishi na anwani ya mpokeaji."
+    },
+    {
+      "q": "Sehemu ya insha inayobeba hoja kuu huitwa?",
+      "options": [
+        "Utangulizi",
+        "Hitimisho",
+        "Kiini",
+        "Kichwa"
+      ],
+      "answer": 2,
+      "explain": "Kiini ndicho sehemu ya insha inayoeleza na kufafanua hoja kuu."
+    },
+    {
+      "q": "Kinyume cha kitenzi 'funga' kwa kauli ya kutendua ni kipi?",
+      "options": [
+        "fungwa",
+        "fungia",
+        "fungana",
+        "fungua"
+      ],
+      "answer": 3,
+      "explain": "Kauli ya kutendua huonyesha kinyume cha tendo: funga – fungua."
+    },
+    {
+      "q": "Kitenzi 'wanapendana' kiko katika kauli gani?",
+      "options": [
+        "Kutendana",
+        "Kutendwa",
+        "Kutendesha",
+        "Kutendea"
+      ],
+      "answer": 0,
+      "explain": "Kiambishi '-an-' huonyesha tendo linalofanywa na pande mbili kwa pamoja, yaani kauli ya kutendana."
+    },
+    {
+      "q": "Neno 'mwalimu' lina silabi ngapi?",
+      "options": [
+        "Mbili",
+        "Nne",
+        "Tatu",
+        "Tano"
+      ],
+      "answer": 2,
+      "explain": "Mwalimu lina silabi tatu: mwa-li-mu."
+    },
+    {
+      "q": "Methali 'Haba na haba hujaza kibaba' inafunza nini?",
+      "options": [
+        "Haraka ina faida kubwa",
+        "Kidogo kidogo hukusanyika kuwa kingi",
+        "Usimwamini mtu yeyote",
+        "Mgeni huleta baraka"
+      ],
+      "answer": 1,
+      "explain": "Methali hii inafunza kwamba kuweka kidogo kidogo hatimaye huleta kitu kikubwa."
+    },
+    {
+      "q": "Wingi wa neno 'ukuta' ni upi?",
+      "options": [
+        "maukuta",
+        "kuta",
+        "vikuta",
+        "mikuta"
+      ],
+      "answer": 1,
+      "explain": "'Ukuta' uko katika ngeli ya U-ZI na wingi wake ni 'kuta'."
+    },
+    {
+      "q": "Wazo kuu au lengo la mwandishi katika kazi ya fasihi huitwa?",
+      "options": [
+        "Mandhari",
+        "Msuko",
+        "Mtindo",
+        "Dhamira"
+      ],
+      "answer": 3,
+      "explain": "Dhamira ni wazo kuu au lengo ambalo mwandishi anakusudia kuliwasilisha."
+    }
+  ],
+  "short": [
+    {
+      "q": "Bainisha aina ya kila neno lililoandikwa kwa herufi kubwa katika sentensi zifuatazo: (a) MWALIMU amefika shuleni. (b) Wanafunzi WALIIMBA vizuri. (c) Kitabu KIZURI kimepotea. (d) Amina anatembea POLEPOLE. (e) YEYE ni daktari. (f) Juma NA Halima ni ndugu. (g) Kalamu iko JUU YA meza. (h) LO! Umeshinda mtihani. (i) Mtoto HUYU ni mpole.",
+      "points": [
+        "(a) nomino",
+        "(b) kitenzi",
+        "(c) kivumishi",
+        "(d) kielezi",
+        "(e) kiwakilishi",
+        "(f) kiunganishi",
+        "(g) kihusishi",
+        "(h) kihisishi",
+        "(i) kivumishi (kionyeshi)"
+      ]
+    },
+    {
+      "q": "Bainisha ngeli ya kila nomino ifuatayo: (a) kiti (b) mti (c) mtoto (d) gari (e) nyumba (f) ukuta (g) kusoma (h) mahali (i) maji.",
+      "points": [
+        "(a) kiti – KI-VI",
+        "(b) mti – U-I",
+        "(c) mtoto – A-WA",
+        "(d) gari – LI-YA",
+        "(e) nyumba – I-ZI",
+        "(f) ukuta – U-ZI",
+        "(g) kusoma – KU",
+        "(h) mahali – PA-KU-MU",
+        "(i) maji – YA-YA"
+      ]
+    },
+    {
+      "q": "Andika sentensi zifuatazo kama ulivyoelekezwa: (a) Mama anapika chakula. (wakati uliopita) (b) Wanafunzi walisoma kitabu. (wakati ujao) (c) Baba atanunua ng'ombe. (hali timilifu -me-) (d) Mtoto analia. (hali ya mazoea) (e) Juma alikula. (kanusha) (f) Ninaandika barua. (kanusha) (g) Tutacheza mpira. (kanusha) (h) Mvua imenyesha. (kanusha) (i) Wewe unasoma. (wingi)",
+      "points": [
+        "(a) Mama alipika chakula.",
+        "(b) Wanafunzi watasoma kitabu.",
+        "(c) Baba amenunua ng'ombe.",
+        "(d) Mtoto hulia.",
+        "(e) Juma hakula.",
+        "(f) Siandiki barua.",
+        "(g) Hatutacheza mpira.",
+        "(h) Mvua haijanyesha.",
+        "(i) Ninyi mnasoma."
+      ]
+    },
+    {
+      "q": "Nyambua vitenzi vifuatavyo katika kauli ulizoelekezwa: (a) pika – kutendea (b) andika – kutendwa (c) soma – kutendesha (d) penda – kutendana (e) vunja – kutendeka (f) la – kutendwa (g) cheka – kutendesha (h) funga – kutendua (i) piga – kutendeana.",
+      "points": [
+        "(a) pikia",
+        "(b) andikwa",
+        "(c) somesha",
+        "(d) pendana",
+        "(e) vunjika",
+        "(f) liwa",
+        "(g) chekesha",
+        "(h) fungua",
+        "(i) pigiana"
+      ]
+    },
+    {
+      "q": "Soma kifungu kifuatacho kisha ujibu maswali.\n\nBibi Zawadi anaishi katika kijiji cha Mkuranga. Kila siku huamka alfajiri kwenda shambani kulima mihogo na mbaazi. Miaka mitatu iliyopita, mavuno yake yalikuwa duni kwa sababu ya ukame na wadudu waharibifu. Badala ya kukata tamaa, alijiunga na kikundi cha wakulima kilichopata mafunzo kutoka kwa afisa ugani. Walifundishwa kutumia mbegu bora, kupanda kwa wakati na kuhifadhi maji ya mvua. Mwaka jana, Bibi Zawadi alivuna magunia ishirini ya mbaazi na kuuza sehemu kubwa sokoni. Kwa fedha alizopata, aliwalipia wajukuu wake ada na kununua mabati kwa ajili ya nyumba yake. Wanakijiji wengi sasa humwita \"Mama Mfano\".\n\n(a) Bibi Zawadi anaishi wapi? (b) Hulima mazao gani? (c) Kwa nini mavuno yake yalikuwa duni? (d) Alichukua hatua gani ili kutatua tatizo lake? (e) Taja mambo mawili waliyofundishwa. (f) Mwaka jana alivuna magunia mangapi ya mbaazi? (g) Alitumiaje fedha alizopata? (h) Kwa nini wanakijiji humwita \"Mama Mfano\"? (i) Eleza maana ya \"kukata tamaa\" kama lilivyotumika katika kifungu.",
+      "points": [
+        "(a) Katika kijiji cha Mkuranga",
+        "(b) Mihogo na mbaazi",
+        "(c) Kwa sababu ya ukame na wadudu waharibifu",
+        "(d) Alijiunga na kikundi cha wakulima kilichopata mafunzo kutoka kwa afisa ugani",
+        "(e) Mawili kati ya: kutumia mbegu bora; kupanda kwa wakati; kuhifadhi maji ya mvua",
+        "(f) Magunia ishirini",
+        "(g) Aliwalipia wajukuu wake ada na kununua mabati ya nyumba yake",
+        "(h) Kwa sababu ni mfano bora wa bidii na kutokata tamaa kwa wengine",
+        "(i) Kupoteza matumaini; kuacha juhudi"
+      ]
+    },
+    {
+      "q": "Eleza mambo sita yaliyosaidia kuenea kwa lugha ya Kiswahili nchini Tanzania.",
+      "points": [
+        "Biashara: wafanyabiashara wa pwani na misafara ya bara walitumia Kiswahili kuwasiliana",
+        "Dini: Waislamu na wamisionari wa Kikristo walitumia Kiswahili kufundisha na kuandika vitabu vya dini",
+        "Utawala wa kikoloni: Wajerumani na Waingereza walitumia Kiswahili katika utawala na shule",
+        "Harakati za kudai uhuru: TANU ilitumia Kiswahili kuwaunganisha watu wa makabila mbalimbali",
+        "Baada ya uhuru Kiswahili kilifanywa lugha ya taifa na lugha rasmi ya serikali",
+        "Elimu na vyombo vya habari (redio, magazeti) pamoja na asasi kama BAKITA (1967) vilikikuza na kukieneza"
+      ]
+    },
+    {
+      "q": "Eleza maana ya methali zifuatazo: (a) Haba na haba hujaza kibaba. (b) Usipoziba ufa utajenga ukuta. (c) Mchelea mwana kulia hulia yeye. (d) Akili ni nywele, kila mtu ana zake. (e) Asiyesikia la mkuu huvunjika guu. (f) Mtaka cha mvunguni sharti ainame.",
+      "points": [
+        "(a) Kidogo kidogo hukusanyika kuwa kingi; tuweke akiba na kuvumilia",
+        "(b) Tatizo dogo lisiposhughulikiwa mapema huwa kubwa na gumu kutatua",
+        "(c) Mzazi asiyemwonya na kumwadabisha mtoto wake atajuta baadaye",
+        "(d) Kila mtu ana mawazo na uwezo wake binafsi wa kufikiri",
+        "(e) Asiyefuata ushauri wa wazee au wenye uzoefu hupata matatizo",
+        "(f) Anayetaka kupata kitu sharti ajibidiishe na kuvumilia taabu"
+      ]
+    },
+    {
+      "q": "(a) Tegua vitendawili vifuatavyo: (i) Kamba yangu ndefu lakini haifungi kuni. (ii) Nyumba yangu haina mlango. (iii) Popote niendapo hunifuata. (iv) Kuku wangu katagia mibani. (v) Kila nikimpiga mwanangu watu hucheza. (b) Eleza dhima nne za vitendawili katika jamii.",
+      "points": [
+        "(i) Njia",
+        "(ii) Yai",
+        "(iii) Kivuli",
+        "(iv) Nanasi",
+        "(v) Ngoma",
+        "Hukuza uwezo wa kufikiri haraka na kwa kina",
+        "Huburudisha na kuchangamsha hadhira",
+        "Hufundisha kuhusu mazingira, mila na utamaduni wa jamii",
+        "Hukuza lugha na msamiati wa watoto"
+      ]
+    },
+    {
+      "q": "Andika sentensi zifuatazo katika wingi: (a) Kiti kimevunjika. (b) Mwanafunzi anasoma kitabu. (c) Ukuta umebomoka. (d) Jino langu linauma. (e) Mti mrefu umeanguka. (f) Ufunguo wako umepotea. (g) Nimeona ndege mzuri. (h) Gari lake ni jipya. (i) Huyu ni mgeni wetu.",
+      "points": [
+        "(a) Viti vimevunjika.",
+        "(b) Wanafunzi wanasoma vitabu.",
+        "(c) Kuta zimebomoka.",
+        "(d) Meno yetu yanauma. (Meno yangu pia hukubalika)",
+        "(e) Miti mirefu imeanguka.",
+        "(f) Funguo zenu zimepotea. (Funguo zako pia hukubalika)",
+        "(g) Tumeona ndege wazuri.",
+        "(h) Magari yao ni mapya.",
+        "(i) Hawa ni wageni wetu."
+      ]
+    },
+    {
+      "q": "(a) Eleza sifa tano za fasihi simulizi. (b) Taja tanzu nne za fasihi simulizi.",
+      "points": [
+        "Hupokezanwa kwa mdomo kutoka kizazi kimoja hadi kingine",
+        "Huwa na hadhira hai inayoshiriki moja kwa moja wakati wa uwasilishaji",
+        "Hubadilika kulingana na wakati, mazingira na fanani",
+        "Ni mali ya jamii nzima; haina mtunzi maalumu",
+        "Huambatana na matendo, ishara, kiimbo na sauti",
+        "Hadithi (mf. ngano, hekaya, visasili)",
+        "Semi (mf. methali, vitendawili, nahau)",
+        "Ushairi/nyimbo (mf. bembea, tenzi, nyimbo za kazi)",
+        "Sanaa za maonesho (mf. maigizo, ngoma); mazungumzo pia hukubalika"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "Andika insha ya hoja isiyopungua maneno 250 kuhusu mada: \"Kilimo ni uti wa mgongo wa uchumi wa Tanzania.\"",
+      "points": [
+        "Kichwa cha insha kinachofaa",
+        "Utangulizi unaoeleza dhana ya kilimo na msimamo wa mwandishi",
+        "Hoja kuu angalau tano, kila moja katika aya yake (mf. ajira, chakula, malighafi, fedha za kigeni, mapato ya serikali)",
+        "Kila hoja imefafanuliwa kwa mifano halisi ya Tanzania (mf. kahawa, korosho, pamba, tumbaku)",
+        "Kugusia changamoto za kilimo na kupendekeza njia za kuziboresha",
+        "Hitimisho linalosisitiza msimamo na kutoa ushauri",
+        "Mtiririko mzuri wa mawazo kwa kutumia viunganishi (kwanza, aidha, zaidi ya hayo, kwa jumla)",
+        "Lugha fasaha, sarufi na tahajia sahihi",
+        "Urefu wa insha umezingatiwa"
+      ]
+    },
+    {
+      "q": "Umeona tangazo la nafasi ya kazi ya Mhudumu wa Maktaba katika Halmashauri ya Wilaya yako. Andika barua rasmi kwa Mkurugenzi Mtendaji wa Halmashauri ukiomba nafasi hiyo. Jina lako liwe Baraka Mussa.",
+      "points": [
+        "Anwani ya mwandishi upande wa juu kulia",
+        "Tarehe chini ya anwani ya mwandishi",
+        "Anwani ya mwandikiwa upande wa kushoto (Mkurugenzi Mtendaji, Halmashauri ya Wilaya, S.L.P. …)",
+        "Salamu rasmi, mf. \"Ndugu,\" au \"Mheshimiwa,\"",
+        "Kichwa cha barua: YAH: OMBI LA KAZI YA MHUDUMU WA MAKTABA, kimepigiwa mstari",
+        "Utangulizi unaotaja tangazo (chanzo na tarehe) na lengo la barua",
+        "Maelezo ya sifa za mwombaji: elimu, uzoefu, ujuzi na tabia",
+        "Hitimisho linaloomba kufikiriwa na kueleza utayari wa kuhudhuria usaili",
+        "Mwisho: \"Wako mtiifu,\" sahihi na jina kamili Baraka Mussa",
+        "Lugha rasmi, yenye adabu na sarufi sahihi"
+      ]
+    },
+    {
+      "q": "Wewe ni Mwenyekiti wa Klabu ya Mazingira shuleni kwenu. Andika hotuba utakayoitoa siku ya upandaji miti mbele ya Mgeni Rasmi, Mkuu wa Shule, walimu, wazazi na wanafunzi.",
+      "points": [
+        "Kuwatambua wasikilizaji kwa kufuata itifaki (Mgeni Rasmi, Mkuu wa Shule, walimu, wazazi, wanafunzi)",
+        "Salamu na kujitambulisha",
+        "Kueleza madhumuni ya hotuba na ya siku ya upandaji miti",
+        "Hoja kuu kuhusu umuhimu wa miti (mvua, kuzuia mmomonyoko wa udongo, hewa safi, kivuli, makazi ya viumbe)",
+        "Kueleza changamoto (ukataji miti ovyo, uchomaji mkaa, moto) na mapendekezo ya kuzitatua",
+        "Kuwahimiza wasikilizaji kuchukua hatua, mf. kila mwanafunzi kutunza mti",
+        "Shukrani kwa Mgeni Rasmi na wote waliohudhuria",
+        "Hitimisho rasmi, mf. \"Asanteni kwa kunisikiliza.\"",
+        "Lugha fasaha, ya kushawishi na inayowafaa wasikilizaji"
+      ]
+    },
+    {
+      "q": "Kwa kutumia diwani mbili za ushairi ulizosoma, jadili jinsi washairi walivyoishughulikia dhamira ya uongozi. Toa hoja tatu kutoka kila diwani.",
+      "points": [
+        "Utangulizi: maana ya dhamira na kutaja diwani mbili pamoja na watunzi wake",
+        "Hoja tatu sahihi kutoka diwani ya kwanza",
+        "Hoja za diwani ya kwanza zimethibitishwa kwa mifano ya mashairi husika",
+        "Hoja tatu sahihi kutoka diwani ya pili",
+        "Hoja za diwani ya pili zimethibitishwa kwa mifano ya mashairi husika",
+        "Kuhusisha dhamira na hali ya jamii ya leo",
+        "Hitimisho linalotoa msimamo au funzo kuu",
+        "Mpangilio mzuri wa aya na mtiririko wa mawazo",
+        "Lugha fasaha na istilahi sahihi za fasihi (dhamira, mshairi, ubeti)"
+      ]
+    },
+    {
+      "q": "Kwa kutumia riwaya mbili au tamthiliya mbili ulizosoma, onesha jinsi waandishi walivyoichora nafasi ya mwanamke katika jamii. Toa hoja tatu kutoka kila kitabu.",
+      "points": [
+        "Utangulizi: maana ya nafasi ya mwanamke na kutaja vitabu viwili pamoja na waandishi",
+        "Hoja tatu kutoka kitabu cha kwanza (mf. mwanamke kama mlezi, mpiganaji, mnyonywaji)",
+        "Hoja za kitabu cha kwanza zimethibitishwa kwa wahusika na matukio",
+        "Hoja tatu kutoka kitabu cha pili",
+        "Hoja za kitabu cha pili zimethibitishwa kwa wahusika na matukio",
+        "Kuonesha ufaafu wa hoja katika jamii ya sasa ya Tanzania",
+        "Hitimisho linalojumuisha mtazamo wa waandishi",
+        "Muundo wa insha wenye aya zilizopangika vizuri",
+        "Lugha fasaha, sarufi na tahajia sahihi"
+      ]
+    }
   ]
 }

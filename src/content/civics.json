@@ -1,6 +1,9 @@
 {
   "id": "civics",
-  "name": { "en": "Civics", "sw": "Uraia" },
+  "name": {
+    "en": "Civics",
+    "sw": "Uraia"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -84,142 +87,480 @@
     }
   ],
   "flashcards": [
-    { "q": "Motto on Tanzania's coat of arms", "a": "Uhuru na Umoja (Freedom and Unity)" },
-    { "q": "Tanzania's national anthem", "a": "Mungu Ibariki Afrika" },
-    { "q": "Year the current Tanzanian Constitution was adopted", "a": "1977" },
-    { "q": "Date the UDHR was adopted", "a": "10 December 1948" },
-    { "q": "Minimum voting age in Tanzania", "a": "18 years" },
-    { "q": "Organ of government that makes laws", "a": "Parliament (the Legislature)" },
-    { "q": "Organ of government that interprets laws", "a": "The Judiciary" },
-    { "q": "Head of the Executive in Tanzania", "a": "The President" },
-    { "q": "Highest court in Tanzania", "a": "Court of Appeal" },
-    { "q": "Meaning of blue on the national flag", "a": "Water bodies such as lakes and ocean" },
-    { "q": "Meaning of gold on the national flag", "a": "Mineral wealth" },
-    { "q": "Where the Uhuru Torch was first lit", "a": "Top of Mount Kilimanjaro" },
-    { "q": "Democracy", "a": "Government of, by and for the people" },
-    { "q": "Assertiveness", "a": "Expressing your views honestly while respecting others" },
-    { "q": "Frequency of general elections in Tanzania", "a": "Every five years" }
+    {
+      "q": "Motto on Tanzania's coat of arms",
+      "a": "Uhuru na Umoja (Freedom and Unity)"
+    },
+    {
+      "q": "Tanzania's national anthem",
+      "a": "Mungu Ibariki Afrika"
+    },
+    {
+      "q": "Year the current Tanzanian Constitution was adopted",
+      "a": "1977"
+    },
+    {
+      "q": "Date the UDHR was adopted",
+      "a": "10 December 1948"
+    },
+    {
+      "q": "Minimum voting age in Tanzania",
+      "a": "18 years"
+    },
+    {
+      "q": "Organ of government that makes laws",
+      "a": "Parliament (the Legislature)"
+    },
+    {
+      "q": "Organ of government that interprets laws",
+      "a": "The Judiciary"
+    },
+    {
+      "q": "Head of the Executive in Tanzania",
+      "a": "The President"
+    },
+    {
+      "q": "Highest court in Tanzania",
+      "a": "Court of Appeal"
+    },
+    {
+      "q": "Meaning of blue on the national flag",
+      "a": "Water bodies such as lakes and ocean"
+    },
+    {
+      "q": "Meaning of gold on the national flag",
+      "a": "Mineral wealth"
+    },
+    {
+      "q": "Where the Uhuru Torch was first lit",
+      "a": "Top of Mount Kilimanjaro"
+    },
+    {
+      "q": "Democracy",
+      "a": "Government of, by and for the people"
+    },
+    {
+      "q": "Assertiveness",
+      "a": "Expressing your views honestly while respecting others"
+    },
+    {
+      "q": "Frequency of general elections in Tanzania",
+      "a": "Every five years"
+    }
   ],
   "questions": [
     {
       "q": "The motto of the United Republic of Tanzania is:",
-      "options": ["Uhuru na Umoja", "Uhuru na Kazi", "Uhuru ni Kazi", "Umoja ni Nguvu"],
+      "options": [
+        "Uhuru na Umoja",
+        "Uhuru na Kazi",
+        "Uhuru ni Kazi",
+        "Umoja ni Nguvu"
+      ],
       "answer": 0,
       "explain": "'Uhuru na Umoja' (Freedom and Unity) appears on the coat of arms."
     },
     {
       "q": "The organ of government responsible for making laws is:",
-      "options": ["The Judiciary", "The Legislature", "The Executive", "The Police Force"],
+      "options": [
+        "The Judiciary",
+        "The Legislature",
+        "The Executive",
+        "The Police Force"
+      ],
       "answer": 1,
       "explain": "The Legislature (Parliament) makes laws."
     },
     {
       "q": "The black colour on the Tanzanian flag represents:",
-      "options": ["Mineral wealth", "Water bodies", "The people", "Natural vegetation"],
+      "options": [
+        "Mineral wealth",
+        "Water bodies",
+        "The people",
+        "Natural vegetation"
+      ],
       "answer": 2,
       "explain": "Black on the national flag stands for the people of Tanzania."
     },
     {
       "q": "The Universal Declaration of Human Rights was adopted on:",
-      "options": ["26 April 1964", "9 December 1961", "24 October 1945", "10 December 1948"],
+      "options": [
+        "26 April 1964",
+        "9 December 1961",
+        "24 October 1945",
+        "10 December 1948"
+      ],
       "answer": 3,
       "explain": "The UN General Assembly adopted the UDHR on 10 December 1948."
     },
     {
       "q": "The current Constitution of the United Republic of Tanzania was adopted in:",
-      "options": ["1977", "1961", "1964", "1992"],
+      "options": [
+        "1977",
+        "1961",
+        "1964",
+        "1992"
+      ],
       "answer": 0,
       "explain": "The permanent Constitution of the United Republic was adopted in 1977."
     },
     {
       "q": "The minimum age for a Tanzanian citizen to vote is:",
-      "options": ["16 years", "18 years", "21 years", "25 years"],
+      "options": [
+        "16 years",
+        "18 years",
+        "21 years",
+        "25 years"
+      ],
       "answer": 1,
       "explain": "Citizens aged 18 and above may register and vote."
     },
     {
       "q": "The highest court in Tanzania is the:",
-      "options": ["High Court", "Resident Magistrate's Court", "Court of Appeal", "Primary Court"],
+      "options": [
+        "High Court",
+        "Resident Magistrate's Court",
+        "Court of Appeal",
+        "Primary Court"
+      ],
       "answer": 2,
       "explain": "The Court of Appeal of Tanzania is the highest court."
     },
     {
       "q": "Government of the people, by the people and for the people is called:",
-      "options": ["Monarchy", "Dictatorship", "Oligarchy", "Democracy"],
+      "options": [
+        "Monarchy",
+        "Dictatorship",
+        "Oligarchy",
+        "Democracy"
+      ],
       "answer": 3,
       "explain": "This is the common definition of democracy."
     },
     {
       "q": "The principle that no single organ of government should hold all power is called:",
-      "options": ["Separation of powers", "Rule of law", "Decentralisation", "Universal suffrage"],
+      "options": [
+        "Separation of powers",
+        "Rule of law",
+        "Decentralisation",
+        "Universal suffrage"
+      ],
       "answer": 0,
       "explain": "Separation of powers divides authority among the Executive, Legislature and Judiciary."
     },
     {
       "q": "The ability to express your feelings and views honestly while respecting others is:",
-      "options": ["Empathy", "Assertiveness", "Self-esteem", "Negotiation"],
+      "options": [
+        "Empathy",
+        "Assertiveness",
+        "Self-esteem",
+        "Negotiation"
+      ],
       "answer": 1,
       "explain": "Assertiveness means standing up for yourself respectfully."
     },
     {
       "q": "The Uhuru Torch was first lit at independence on:",
-      "options": ["Mount Meru", "Mount Rungwe", "Mount Kilimanjaro", "Mount Hanang"],
+      "options": [
+        "Mount Meru",
+        "Mount Rungwe",
+        "Mount Kilimanjaro",
+        "Mount Hanang"
+      ],
       "answer": 2,
       "explain": "The Uhuru Torch was lit on Mount Kilimanjaro in 1961."
     },
     {
       "q": "Which of the following is a responsibility rather than a right of a citizen?",
-      "options": ["Freedom of worship", "Right to education", "Right to life", "Paying taxes"],
+      "options": [
+        "Freedom of worship",
+        "Right to education",
+        "Right to life",
+        "Paying taxes"
+      ],
       "answer": 3,
       "explain": "Paying taxes is a duty citizens owe to the nation."
     },
     {
       "q": "The main purpose of local government is to:",
-      "options": ["Bring government services closer to the people", "Make laws for the whole country", "Interpret the Constitution", "Command the armed forces"],
+      "options": [
+        "Bring government services closer to the people",
+        "Make laws for the whole country",
+        "Interpret the Constitution",
+        "Command the armed forces"
+      ],
       "answer": 0,
       "explain": "Local government lets people manage local affairs and receive services nearby."
     },
     {
       "q": "Which of these is NOT a national symbol of Tanzania?",
-      "options": ["The national flag", "A political party card", "The coat of arms", "The national anthem"],
+      "options": [
+        "The national flag",
+        "A political party card",
+        "The coat of arms",
+        "The national anthem"
+      ],
       "answer": 1,
       "explain": "A party card belongs to a political party, not to the nation."
     },
     {
       "q": "General elections in Tanzania are held every:",
-      "options": ["Three years", "Four years", "Five years", "Seven years"],
+      "options": [
+        "Three years",
+        "Four years",
+        "Five years",
+        "Seven years"
+      ],
       "answer": 2,
       "explain": "Tanzania holds general elections every five years."
     },
     {
       "q": "The Parliament of the United Republic of Tanzania consists of:",
-      "options": ["The Cabinet and the Judiciary", "The Prime Minister and the Cabinet", "The Chief Justice and the National Assembly", "The President and the National Assembly"],
+      "options": [
+        "The Cabinet and the Judiciary",
+        "The Prime Minister and the Cabinet",
+        "The Chief Justice and the National Assembly",
+        "The President and the National Assembly"
+      ],
       "answer": 3,
       "explain": "Under the Constitution, Parliament is made up of the President and the National Assembly."
     },
     {
       "q": "The national language of Tanzania is:",
-      "options": ["Kiswahili", "English", "Arabic", "Kisukuma"],
+      "options": [
+        "Kiswahili",
+        "English",
+        "Arabic",
+        "Kisukuma"
+      ],
       "answer": 0,
       "explain": "Kiswahili is the national language and unites Tanzanians."
     },
     {
       "q": "A student who says 'no' firmly when friends offer drugs is using:",
-      "options": ["Critical thinking", "Refusal skills", "Empathy", "Creative thinking"],
+      "options": [
+        "Critical thinking",
+        "Refusal skills",
+        "Empathy",
+        "Creative thinking"
+      ],
       "answer": 1,
       "explain": "Refusal skills help a person resist pressure to do harmful things."
     },
     {
       "q": "The principle that every person, including leaders, must obey the law is called:",
-      "options": ["Separation of powers", "Universal suffrage", "Rule of law", "Checks and balances"],
+      "options": [
+        "Separation of powers",
+        "Universal suffrage",
+        "Rule of law",
+        "Checks and balances"
+      ],
       "answer": 2,
       "explain": "Rule of law means no one is above the law."
     },
     {
       "q": "In Tanzania, the village assembly is made up of:",
-      "options": ["Only elected councillors", "Only the village chairperson and executive officer", "District officials", "All adult residents of the village"],
+      "options": [
+        "Only elected councillors",
+        "Only the village chairperson and executive officer",
+        "District officials",
+        "All adult residents of the village"
+      ],
       "answer": 3,
       "explain": "The village assembly includes all adult members living in the village."
+    }
+  ],
+  "short": [
+    {
+      "q": "(a) Mention four national symbols of Tanzania. (b) Explain the meaning of any four colours of the national flag of Tanzania.",
+      "points": [
+        "National flag",
+        "Coat of arms",
+        "National anthem",
+        "Uhuru Torch (Mwenge wa Uhuru)",
+        "Green represents the natural vegetation and agricultural resources of the land",
+        "Yellow (gold) represents the mineral wealth of the country",
+        "Black represents the people of Tanzania",
+        "Blue represents the Indian Ocean, lakes and rivers"
+      ]
+    },
+    {
+      "q": "(a) What is a constitution? (b) Give five reasons why a country like Tanzania needs a constitution.",
+      "points": [
+        "A constitution is the supreme law setting out how a country is governed, the powers of its organs and the rights of citizens",
+        "It establishes the organs of state (Executive, Legislature and Judiciary) and their functions",
+        "It protects the basic rights and freedoms of citizens",
+        "It limits the powers of leaders and prevents abuse of power",
+        "It states the duties and responsibilities of citizens",
+        "It provides procedures for elections and transfer of power, promoting peace and stability",
+        "It is a reference for making other laws; any law contrary to it is void"
+      ]
+    },
+    {
+      "q": "(a) Define democracy. (b) Explain five characteristics of a democratic government.",
+      "points": [
+        "Democracy is government of the people, by the people and for the people",
+        "Free and fair periodic elections allow citizens to choose leaders",
+        "Rule of law: everyone, including leaders, is equal before the law",
+        "Respect for human rights such as freedom of expression and association",
+        "Independent judiciary that settles disputes without interference",
+        "Separation of powers among the Executive, Legislature and Judiciary",
+        "Majority rule with respect for minority views; existence of opposition parties"
+      ]
+    },
+    {
+      "q": "(a) Distinguish between human rights and human rights abuse. (b) Describe five ways in which human rights are abused in Tanzanian society.",
+      "points": [
+        "Human rights are basic entitlements every person has because they are human, e.g. the right to life",
+        "Human rights abuse is the violation or denial of these rights",
+        "Gender-based violence, e.g. wife beating and rape",
+        "Child labour and denying children education",
+        "Killing of people with albinism or of persons accused of witchcraft",
+        "Early and forced marriages of girls",
+        "Unlawful arrest, detention or torture of suspects",
+        "Discrimination against people with disabilities or on grounds of sex, religion or tribe"
+      ]
+    },
+    {
+      "q": "(a) What is local government? (b) Explain five functions of local government authorities in Tanzania.",
+      "points": [
+        "Local government is the system by which people in a local area elect councils to manage their own affairs",
+        "Maintaining law, order and good governance in their area",
+        "Providing social services such as primary education, health centres and water",
+        "Collecting local revenue such as levies, fees and property tax",
+        "Promoting economic development, e.g. agriculture, markets and small businesses",
+        "Making by-laws to govern the area",
+        "Building and maintaining local roads and ensuring sanitation"
+      ]
+    },
+    {
+      "q": "(a) Define life skills. (b) Explain four life skills that can help a secondary school student avoid HIV infection and drug abuse.",
+      "points": [
+        "Life skills are abilities that help a person deal effectively with the demands and challenges of daily life",
+        "Assertiveness: ability to say 'no' firmly to peer pressure towards sex or drugs",
+        "Decision making: choosing wisely after considering consequences",
+        "Self-awareness: knowing one's strengths, values and goals",
+        "Effective communication: expressing needs and seeking help from parents or counsellors",
+        "Critical thinking: analysing messages from media and friends before acting"
+      ]
+    },
+    {
+      "q": "(a) What is the Union of Tanganyika and Zanzibar? (b) Mention four Union matters according to the Constitution of the United Republic of Tanzania of 1977.",
+      "points": [
+        "The Union is the joining of Tanganyika and Zanzibar to form one sovereign state, the United Republic of Tanzania",
+        "It was formed on 26th April 1964 under the Articles of Union",
+        "Defence and security",
+        "Foreign affairs",
+        "Citizenship and immigration",
+        "Police",
+        "Currency, banking and the Bank of Tanzania"
+      ]
+    },
+    {
+      "q": "(a) What is road safety? (b) Give five causes of road accidents in Tanzania.",
+      "points": [
+        "Road safety means measures and behaviour that protect road users from accidents and injury",
+        "Over-speeding and reckless driving",
+        "Drunk driving under the influence of alcohol or drugs",
+        "Poor condition of vehicles, e.g. worn tyres or faulty brakes",
+        "Poor roads, e.g. potholes and lack of road signs",
+        "Ignorance or disobedience of traffic rules by drivers, cyclists and pedestrians",
+        "Overloading of vehicles and motorcycles (bodaboda)"
+      ]
+    },
+    {
+      "q": "(a) What is the East African Community (EAC)? (b) Explain four benefits Tanzania gets from being a member of the EAC.",
+      "points": [
+        "The EAC is a regional organisation of East African states with its headquarters in Arusha, Tanzania",
+        "Wider market for Tanzanian goods through the customs union and common market",
+        "Free movement of people, labour and capital among member states",
+        "Joint infrastructure projects such as roads, railways and energy",
+        "Cooperation in peace and security in the region",
+        "Hosting the EAC headquarters brings jobs, conferences and income to Arusha"
+      ]
+    },
+    {
+      "q": "(a) Define gender. (b) Explain four effects of gender stereotyping in society.",
+      "points": [
+        "Gender refers to socially constructed roles, responsibilities and behaviours of men and women",
+        "Denial of education to girls in favour of boys",
+        "Low participation of women in leadership and decision making",
+        "Gender-based violence against women and girls",
+        "Economic dependence of women due to denial of property and inheritance",
+        "Overburdening women with domestic work, lowering their productivity"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "Explain six functions of the Parliament of the United Republic of Tanzania.",
+      "points": [
+        "Introduction: Parliament is the legislative organ made up of the President and the National Assembly (Bunge), sitting in Dodoma",
+        "Makes laws for Union matters and for Tanzania Mainland matters",
+        "Approves the government budget and authorises taxes and expenditure",
+        "Oversees and checks the government through questions, debates and committees",
+        "Ratifies international treaties and agreements",
+        "Can amend the Constitution with the required two-thirds majority",
+        "Represents the views of citizens through their elected Members of Parliament",
+        "Can pass a vote of no confidence in the Prime Minister",
+        "Conclusion: Parliament is key to democracy, accountability and the rule of law in Tanzania"
+      ]
+    },
+    {
+      "q": "Examine six importance of free and fair elections in a democratic country like Tanzania.",
+      "points": [
+        "Introduction: An election is the process by which citizens choose leaders by voting; free and fair elections are a pillar of democracy",
+        "They give citizens a chance to choose leaders they trust",
+        "They make leaders accountable; poor leaders can be voted out",
+        "They give legitimacy to the government",
+        "They allow peaceful transfer of power, avoiding conflicts",
+        "They promote political participation and civic awareness",
+        "They allow different political parties to present alternative policies",
+        "They protect the right to vote and to be voted for, as stated in the Constitution",
+        "Conclusion: Free and fair elections, run by an independent electoral body, sustain peace and good governance"
+      ]
+    },
+    {
+      "q": "Analyse six measures which can be taken to promote and protect human rights in Tanzania.",
+      "points": [
+        "Introduction: Human rights are basic rights of every person; the Bill of Rights is part of the 1977 Constitution",
+        "Educating citizens on their rights and responsibilities through schools and media",
+        "Strengthening an independent judiciary to handle human rights cases fairly",
+        "Supporting the Commission for Human Rights and Good Governance (CHRAGG) to investigate abuses",
+        "Enacting and enforcing laws against abuses such as gender-based violence and child labour",
+        "Allowing human rights NGOs and a free press to expose violations",
+        "Punishing officials and individuals who violate human rights",
+        "Ratifying and implementing international human rights conventions",
+        "Conclusion: Protecting human rights needs cooperation of the government, civil society and every citizen"
+      ]
+    },
+    {
+      "q": "Discuss six causes of poverty in Tanzania and suggest measures to reduce it.",
+      "points": [
+        "Introduction: Poverty is the state of failing to meet basic needs such as food, shelter, clothing, health and education",
+        "Dependence on rain-fed, low-technology agriculture leads to low production",
+        "Unemployment, especially among youth leaving school",
+        "Low levels of education and skills limit productivity",
+        "Diseases such as malaria and HIV/AIDS reduce the labour force",
+        "Corruption and misuse of public resources reduce funds for development",
+        "Poor infrastructure limits access to markets",
+        "Measures: irrigation and modern farming, vocational training, credit for small businesses and fighting corruption",
+        "Conclusion: Reducing poverty requires hard work, good governance and wise use of resources"
+      ]
+    },
+    {
+      "q": "Assess six advantages and challenges of globalisation to developing countries like Tanzania.",
+      "points": [
+        "Introduction: Globalisation is the process by which the world becomes interconnected through trade, technology, culture and communication",
+        "Advantage: access to modern technology such as mobile phones and the internet",
+        "Advantage: wider markets for exports such as minerals, coffee and tourism services",
+        "Advantage: inflow of foreign investment that creates jobs",
+        "Challenge: unfair competition that collapses local industries",
+        "Challenge: erosion of local culture and moral decay through foreign media",
+        "Challenge: brain drain of skilled workers to developed countries",
+        "Challenge: dependence on developed countries and unequal terms of trade",
+        "Conclusion: Tanzania should use globalisation wisely by protecting local industries and culture while adopting useful technology"
+      ]
     }
   ]
 }

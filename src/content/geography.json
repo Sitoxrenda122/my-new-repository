@@ -1,6 +1,9 @@
 {
   "id": "geography",
-  "name": { "en": "Geography", "sw": "Jiografia" },
+  "name": {
+    "en": "Geography",
+    "sw": "Jiografia"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -83,142 +86,473 @@
     }
   ],
   "flashcards": [
-    { "q": "Highest mountain in Africa", "a": "Mount Kilimanjaro" },
-    { "q": "Largest lake in Africa", "a": "Lake Victoria" },
-    { "q": "Deepest lake in Africa", "a": "Lake Tanganyika" },
-    { "q": "Instrument that measures air pressure", "a": "Barometer" },
-    { "q": "Instrument that measures wind speed", "a": "Anemometer" },
-    { "q": "Instrument that measures rainfall", "a": "Rain gauge" },
-    { "q": "Contours", "a": "Lines joining places of equal height" },
-    { "q": "Time for one rotation of the Earth", "a": "About 24 hours" },
-    { "q": "Time for one revolution of the Earth", "a": "About 365¼ days" },
-    { "q": "Degrees of longitude per hour of time", "a": "15 degrees" },
-    { "q": "Metamorphic form of limestone", "a": "Marble" },
-    { "q": "Rock formed from cooled magma or lava", "a": "Igneous rock" },
-    { "q": "Gemstone found only in Tanzania", "a": "Tanzanite" },
-    { "q": "Climate", "a": "Average weather of a place over a long period" },
-    { "q": "Representative fraction", "a": "Map scale written as a ratio, e.g. 1:50,000" }
+    {
+      "q": "Highest mountain in Africa",
+      "a": "Mount Kilimanjaro"
+    },
+    {
+      "q": "Largest lake in Africa",
+      "a": "Lake Victoria"
+    },
+    {
+      "q": "Deepest lake in Africa",
+      "a": "Lake Tanganyika"
+    },
+    {
+      "q": "Instrument that measures air pressure",
+      "a": "Barometer"
+    },
+    {
+      "q": "Instrument that measures wind speed",
+      "a": "Anemometer"
+    },
+    {
+      "q": "Instrument that measures rainfall",
+      "a": "Rain gauge"
+    },
+    {
+      "q": "Contours",
+      "a": "Lines joining places of equal height"
+    },
+    {
+      "q": "Time for one rotation of the Earth",
+      "a": "About 24 hours"
+    },
+    {
+      "q": "Time for one revolution of the Earth",
+      "a": "About 365¼ days"
+    },
+    {
+      "q": "Degrees of longitude per hour of time",
+      "a": "15 degrees"
+    },
+    {
+      "q": "Metamorphic form of limestone",
+      "a": "Marble"
+    },
+    {
+      "q": "Rock formed from cooled magma or lava",
+      "a": "Igneous rock"
+    },
+    {
+      "q": "Gemstone found only in Tanzania",
+      "a": "Tanzanite"
+    },
+    {
+      "q": "Climate",
+      "a": "Average weather of a place over a long period"
+    },
+    {
+      "q": "Representative fraction",
+      "a": "Map scale written as a ratio, e.g. 1:50,000"
+    }
   ],
   "questions": [
     {
       "q": "Day and night are caused by:",
-      "options": ["The rotation of the Earth", "The revolution of the Earth", "The tilt of the Moon", "The movement of the Sun around the Earth"],
+      "options": [
+        "The rotation of the Earth",
+        "The revolution of the Earth",
+        "The tilt of the Moon",
+        "The movement of the Sun around the Earth"
+      ],
       "answer": 0,
       "explain": "As the Earth rotates on its axis, one side faces the Sun (day) while the other is in darkness (night)."
     },
     {
       "q": "Which instrument is used to measure atmospheric pressure?",
-      "options": ["Anemometer", "Barometer", "Hygrometer", "Rain gauge"],
+      "options": [
+        "Anemometer",
+        "Barometer",
+        "Hygrometer",
+        "Rain gauge"
+      ],
       "answer": 1,
       "explain": "A barometer measures air pressure."
     },
     {
       "q": "Lines on a map joining places of equal height are called:",
-      "options": ["Isobars", "Isotherms", "Contours", "Isohyets"],
+      "options": [
+        "Isobars",
+        "Isotherms",
+        "Contours",
+        "Isohyets"
+      ],
       "answer": 2,
       "explain": "Contours join points of equal height above sea level."
     },
     {
       "q": "The highest mountain in Africa is:",
-      "options": ["Mount Meru", "Mount Kenya", "Mount Rungwe", "Mount Kilimanjaro"],
+      "options": [
+        "Mount Meru",
+        "Mount Kenya",
+        "Mount Rungwe",
+        "Mount Kilimanjaro"
+      ],
       "answer": 3,
       "explain": "Mount Kilimanjaro, about 5,895 m, is the highest mountain in Africa."
     },
     {
       "q": "Which rock is formed when limestone is changed by heat and pressure?",
-      "options": ["Marble", "Slate", "Quartzite", "Granite"],
+      "options": [
+        "Marble",
+        "Slate",
+        "Quartzite",
+        "Granite"
+      ],
       "answer": 0,
       "explain": "Limestone is metamorphosed into marble."
     },
     {
       "q": "The deepest lake in Africa is:",
-      "options": ["Lake Victoria", "Lake Tanganyika", "Lake Nyasa", "Lake Rukwa"],
+      "options": [
+        "Lake Victoria",
+        "Lake Tanganyika",
+        "Lake Nyasa",
+        "Lake Rukwa"
+      ],
       "answer": 1,
       "explain": "Lake Tanganyika, a rift valley lake, is the deepest lake in Africa."
     },
     {
       "q": "On a map with a scale of 1:50,000, 2 cm represents:",
-      "options": ["0.5 km", "2 km", "1 km", "10 km"],
+      "options": [
+        "0.5 km",
+        "2 km",
+        "1 km",
+        "10 km"
+      ],
       "answer": 2,
       "explain": "1 cm = 50,000 cm = 0.5 km, so 2 cm = 1 km."
     },
     {
       "q": "The time taken by the Earth to complete one revolution around the Sun is about:",
-      "options": ["24 hours", "30 days", "12 months and 10 days", "365¼ days"],
+      "options": [
+        "24 hours",
+        "30 days",
+        "12 months and 10 days",
+        "365¼ days"
+      ],
       "answer": 3,
       "explain": "The Earth takes about 365¼ days to go around the Sun."
     },
     {
       "q": "Granite is an example of:",
-      "options": ["An igneous rock", "A sedimentary rock", "A metamorphic rock", "An organic rock"],
+      "options": [
+        "An igneous rock",
+        "A sedimentary rock",
+        "A metamorphic rock",
+        "An organic rock"
+      ],
       "answer": 0,
       "explain": "Granite forms from magma that cools slowly underground, so it is igneous."
     },
     {
       "q": "Which instrument measures wind speed?",
-      "options": ["Wind vane", "Anemometer", "Barometer", "Six's thermometer"],
+      "options": [
+        "Wind vane",
+        "Anemometer",
+        "Barometer",
+        "Six's thermometer"
+      ],
       "answer": 1,
       "explain": "An anemometer measures the speed of wind, while a wind vane shows its direction."
     },
     {
       "q": "The largest lake in Africa is:",
-      "options": ["Lake Tanganyika", "Lake Nyasa", "Lake Victoria", "Lake Eyasi"],
+      "options": [
+        "Lake Tanganyika",
+        "Lake Nyasa",
+        "Lake Victoria",
+        "Lake Eyasi"
+      ],
       "answer": 2,
       "explain": "Lake Victoria is the largest lake in Africa by area."
     },
     {
       "q": "Contours that are very close together on a map show:",
-      "options": ["A flat plain", "A gentle slope", "A river valley floor", "A steep slope"],
+      "options": [
+        "A flat plain",
+        "A gentle slope",
+        "A river valley floor",
+        "A steep slope"
+      ],
       "answer": 3,
       "explain": "Closely spaced contours mean height changes quickly over a short distance."
     },
     {
       "q": "The average weather conditions of a place over a long period is called:",
-      "options": ["Climate", "Weather", "Humidity", "Season"],
+      "options": [
+        "Climate",
+        "Weather",
+        "Humidity",
+        "Season"
+      ],
       "answer": 0,
       "explain": "Climate is the long-term average of weather, usually over about 30 years."
     },
     {
       "q": "The gemstone found only in Tanzania is:",
-      "options": ["Diamond", "Tanzanite", "Ruby", "Emerald"],
+      "options": [
+        "Diamond",
+        "Tanzanite",
+        "Ruby",
+        "Emerald"
+      ],
       "answer": 1,
       "explain": "Tanzanite is mined only at Mererani in Tanzania."
     },
     {
       "q": "A Stevenson screen is used to:",
-      "options": ["Measure rainfall", "Show wind direction", "House thermometers away from direct sunlight", "Measure sunshine hours"],
+      "options": [
+        "Measure rainfall",
+        "Show wind direction",
+        "House thermometers away from direct sunlight",
+        "Measure sunshine hours"
+      ],
       "answer": 2,
       "explain": "The Stevenson screen protects thermometers so they record true air temperature."
     },
     {
       "q": "If it is 12:00 noon at 0° longitude, what is the time at 45°E?",
-      "options": ["9:00 a.m.", "12:45 p.m.", "2:00 p.m.", "3:00 p.m."],
+      "options": [
+        "9:00 a.m.",
+        "12:45 p.m.",
+        "2:00 p.m.",
+        "3:00 p.m."
+      ],
       "answer": 3,
       "explain": "45° ÷ 15° = 3 hours, and places to the east are ahead, so it is 3:00 p.m."
     },
     {
       "q": "Rift valleys are mainly formed by:",
-      "options": ["Faulting", "Wind erosion", "Deposition by rivers", "Glaciation"],
+      "options": [
+        "Faulting",
+        "Wind erosion",
+        "Deposition by rivers",
+        "Glaciation"
+      ],
       "answer": 0,
       "explain": "A rift valley forms when land sinks between parallel faults."
     },
     {
       "q": "Which crop is an important export of Zanzibar and Pemba?",
-      "options": ["Sisal", "Cloves", "Pyrethrum", "Tea"],
+      "options": [
+        "Sisal",
+        "Cloves",
+        "Pyrethrum",
+        "Tea"
+      ],
       "answer": 1,
       "explain": "Cloves are a major export crop of Zanzibar and Pemba."
     },
     {
       "q": "Sandstone, limestone and shale are examples of:",
-      "options": ["Igneous rocks", "Metamorphic rocks", "Sedimentary rocks", "Volcanic rocks"],
+      "options": [
+        "Igneous rocks",
+        "Metamorphic rocks",
+        "Sedimentary rocks",
+        "Volcanic rocks"
+      ],
       "answer": 2,
       "explain": "They form from layers of sediments that are compacted and cemented."
     },
     {
       "q": "As altitude increases, temperature generally:",
-      "options": ["Increases", "Stays the same", "Increases then stays the same", "Decreases"],
+      "options": [
+        "Increases",
+        "Stays the same",
+        "Increases then stays the same",
+        "Decreases"
+      ],
       "answer": 3,
       "explain": "Air becomes thinner and cooler at higher altitudes."
+    }
+  ],
+  "short": [
+    {
+      "q": "(a) What is the solar system? (b) Explain four effects of the rotation of the earth.",
+      "points": [
+        "The solar system is the sun and all the bodies that revolve around it, including eight planets",
+        "Causes day and night",
+        "Causes time difference between places: 1 hour for every 15° of longitude",
+        "Deflects winds and ocean currents (Coriolis force)",
+        "Contributes to the daily rise and fall of tides",
+        "The earth rotates from west to east once in about 24 hours"
+      ]
+    },
+    {
+      "q": "(a) What is a map scale? (b) Describe three ways of showing scale on a map. (c) Convert the scale 1:50,000 into a statement scale.",
+      "points": [
+        "A map scale is the ratio between a distance on a map and the corresponding distance on the ground",
+        "Statement (verbal) scale, e.g. 1 cm represents 1 km",
+        "Representative fraction (RF), e.g. 1:50,000",
+        "Linear (line/graphic) scale drawn as a divided line",
+        "1:50,000 means 1 cm on the map represents 0.5 km (500 m) on the ground"
+      ]
+    },
+    {
+      "q": "(a) Distinguish between weather and climate. (b) Explain five factors that influence the climate of a place.",
+      "points": [
+        "Weather is the condition of the atmosphere at a place over a short period",
+        "Climate is the average weather condition of a place over a long period, about 30–35 years",
+        "Altitude: temperature falls by about 0.6°C for every 100 m rise",
+        "Latitude: places near the equator are hotter than those near the poles",
+        "Distance from the sea: coastal areas have a moderate climate",
+        "Ocean currents: warm currents bring rain, cold currents cause dry conditions",
+        "Prevailing winds and relief, e.g. windward slopes receive more rain"
+      ]
+    },
+    {
+      "q": "(a) What is a rock? (b) Explain the three main types of rocks, giving one example of each.",
+      "points": [
+        "A rock is a natural aggregate of one or more minerals forming the earth's crust",
+        "Igneous rocks form from cooling of magma or lava, e.g. granite or basalt",
+        "Sedimentary rocks form from compression of deposited sediments, e.g. sandstone, limestone or coal",
+        "Metamorphic rocks form when existing rocks are changed by heat and pressure, e.g. marble or gneiss",
+        "Tanzanian examples: volcanic rocks around Kilimanjaro; coal at Kiwira and Mchuchuma"
+      ]
+    },
+    {
+      "q": "(a) What is a drainage basin? (b) Name four major drainage systems of Tanzania, giving one river in each.",
+      "points": [
+        "A drainage basin is the area drained by a river and its tributaries",
+        "Indian Ocean drainage: Rufiji, Pangani, Ruvuma or Wami",
+        "Lake Victoria (Nile) basin: Kagera or Mara",
+        "Lake Tanganyika (Congo) basin: Malagarasi",
+        "Lake Nyasa basin: Ruhuhu",
+        "Inland (internal) drainage: rivers flowing into Lake Rukwa, Lake Eyasi or Lake Natron"
+      ]
+    },
+    {
+      "q": "(a) Define soil erosion. (b) Explain five methods of controlling soil erosion in Tanzania.",
+      "points": [
+        "Soil erosion is the removal of top soil by agents such as running water, wind and animals",
+        "Terracing on steep slopes, e.g. in the Usambara and Uluguru mountains",
+        "Afforestation and reafforestation",
+        "Contour ploughing across slopes",
+        "Controlled grazing to avoid overstocking",
+        "Cover cropping and mulching",
+        "Building gabions and check dams in gullies"
+      ]
+    },
+    {
+      "q": "(a) What is a population census? (b) Explain five importance of conducting a population census in Tanzania.",
+      "points": [
+        "A population census is the official counting of all people in a country at a given time, done in Tanzania about every 10 years",
+        "Helps the government plan social services like schools and hospitals",
+        "Shows population distribution and density",
+        "Gives the age and sex structure for planning",
+        "Helps allocate resources fairly to regions",
+        "Helps in drawing electoral boundaries",
+        "Helps estimate the labour force and employment needs"
+      ]
+    },
+    {
+      "q": "(a) What is mining? (b) Explain five effects of mining on the environment in Tanzania.",
+      "points": [
+        "Mining is the extraction of valuable minerals from the earth",
+        "Land degradation through large pits and heaps of waste",
+        "Water pollution from chemicals such as mercury and cyanide",
+        "Deforestation as land is cleared",
+        "Air pollution from dust and fumes",
+        "Loss of biodiversity and wildlife habitats",
+        "Abandoned pits may collect water and breed mosquitoes or cause accidents"
+      ]
+    },
+    {
+      "q": "(a) What is tourism? (b) Explain four factors favouring the development of tourism in Tanzania.",
+      "points": [
+        "Tourism is travelling to places for leisure, adventure or study",
+        "Wildlife in national parks such as Serengeti and Ruaha",
+        "Attractive physical features like Mount Kilimanjaro and the Ngorongoro Crater",
+        "Beautiful beaches and historical sites, e.g. Zanzibar Stone Town and Kilwa Kisiwani",
+        "Political stability and peace",
+        "Good transport, e.g. Kilimanjaro International Airport"
+      ]
+    },
+    {
+      "q": "(a) What is a lake? (b) Describe four ways in which lakes are formed, giving an example from Tanzania for each.",
+      "points": [
+        "A lake is a large body of water occupying a depression on the earth's surface",
+        "Faulting (rift valley lakes): Lake Tanganyika or Lake Nyasa",
+        "Down-warping: Lake Victoria",
+        "Volcanic activity (crater lakes): Lake Chala or Lake Ngozi",
+        "Human activity (man-made lakes): Nyumba ya Mungu or Mtera dam",
+        "Deposition or erosion may also form lakes"
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "Explain six problems facing agriculture in Tanzania and suggest measures to solve them.",
+      "points": [
+        "Introduction: Agriculture employs most Tanzanians and provides food and raw materials",
+        "Unreliable rainfall and drought; solution: expand irrigation",
+        "Use of poor tools such as hand hoes; solution: mechanisation, e.g. tractors and ox-ploughs",
+        "Pests and diseases; solution: pesticides and resistant varieties",
+        "Poor transport to markets; solution: build rural roads",
+        "Low prices and unreliable markets; solution: cooperatives and agro-processing",
+        "Lack of capital; solution: credit through banks and SACCOS",
+        "Soil exhaustion; solution: crop rotation and use of fertilisers",
+        "Conclusion: Solving these problems will increase production, food security and incomes"
+      ]
+    },
+    {
+      "q": "Examine six importance of rivers to the economy of Tanzania, giving examples.",
+      "points": [
+        "Introduction: Tanzania has many rivers such as Rufiji, Pangani, Ruvuma, Kagera and Malagarasi",
+        "Hydroelectric power, e.g. the Julius Nyerere Hydropower Project on the Rufiji and stations on the Pangani",
+        "Irrigation for crops, e.g. rice and sugarcane in the Kilombero valley",
+        "Water for domestic and industrial use",
+        "Fishing provides food and income",
+        "Tourism, e.g. boat safaris on the Rufiji in Nyerere National Park",
+        "Transport along some navigable sections",
+        "Fertile alluvial soils on floodplains for farming",
+        "Conclusion: Rivers should be conserved to sustain these benefits"
+      ]
+    },
+    {
+      "q": "Describe six factors that influence the distribution of population in Tanzania.",
+      "points": [
+        "Introduction: Population distribution is the way people are spread over an area; in Tanzania it is uneven",
+        "Climate: areas with reliable rainfall like Kilimanjaro and Kagera are densely populated",
+        "Soil fertility: volcanic soils on Kilimanjaro and Meru attract farmers",
+        "Availability of water: dry central areas are sparsely populated",
+        "Pests and diseases: tsetse-infested areas, e.g. parts of western Tanzania, are sparsely populated",
+        "Economic activities: mining, industries and trade attract people, e.g. Dar es Salaam and Geita",
+        "Government policies, e.g. villagisation and game reserves",
+        "Transport and social services attract settlement",
+        "Conclusion: Both physical and human factors cause uneven distribution of population"
+      ]
+    },
+    {
+      "q": "Analyse six causes of deforestation in Tanzania and its effects on the environment.",
+      "points": [
+        "Introduction: Deforestation is the large-scale clearing of forests without replanting",
+        "Clearing land for agriculture due to a growing population",
+        "Cutting trees for charcoal and firewood, the main cooking fuels",
+        "Timber logging for building and furniture",
+        "Bush fires during land preparation and hunting",
+        "Expansion of settlements, roads and mining",
+        "Effects: soil erosion, drying of water sources and loss of biodiversity",
+        "Effects: reduced rainfall and contribution to climate change",
+        "Conclusion: Tree planting, alternative energy and enforcing forest laws can reduce deforestation"
+      ]
+    },
+    {
+      "q": "Explain six advantages of railway transport in Tanzania.",
+      "points": [
+        "Introduction: Tanzania's railways include the Central Railway, TAZARA and the Standard Gauge Railway (SGR)",
+        "Carries heavy and bulky goods such as minerals, cement and containers over long distances",
+        "Cheaper than road transport for bulk goods",
+        "Links Dar es Salaam port to landlocked neighbours like Zambia (TAZARA) and, via the Central line, Burundi and Rwanda",
+        "Reduces road congestion and damage to roads by heavy trucks",
+        "Safer, with fewer accidents than road transport",
+        "SGR electric trains reduce pollution and travel time, e.g. Dar es Salaam to Dodoma",
+        "Creates employment and stimulates trade and towns along the lines",
+        "Conclusion: Railways are important for national and regional economic development"
+      ]
     }
   ]
 }

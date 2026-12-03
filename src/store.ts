@@ -16,9 +16,12 @@ export type Result = {
   total: number;
   date: string; // ISO
   review: ReviewItem[];
+  /** The exam whose format and grade scale a mock followed. */
+  exam?: 'psle' | 'csee' | 'acsee';
 };
 
-export type ReviewItem = { q: string; correct: string; given: string | null; explain?: string };
+/** got/max are set for marked items (mock exams); without them an item is right when given === correct. */
+export type ReviewItem = { q: string; correct: string; given: string | null; explain?: string; got?: number; max?: number; section?: string };
 
 export type Last = { subject: string; kind: 'notes' | 'cards' | 'papers'; topic?: number };
 

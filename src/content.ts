@@ -3,6 +3,8 @@ import { getState } from './store';
 export type Note = { topic: string; points: string[] };
 export type Card = { q: string; a: string };
 export type Question = { q: string; options: string[]; answer: number; explain?: string };
+/** A written question the learner answers in words (or on paper) and marks against the marking points. */
+export type Written = { q: string; points: string[] };
 export type Pack = {
   id: string;
   name: { en: string; sw: string };
@@ -10,6 +12,10 @@ export type Pack = {
   notes: Note[];
   flashcards: Card[];
   questions: Question[];
+  /** Short-answer questions (CSEE Section B; Basic Mathematics Section A). */
+  short?: Written[];
+  /** Essays / long structured questions (CSEE Section C; Basic Mathematics Section B). */
+  long?: Written[];
 };
 
 // Every JSON file in src/content is bundled (and therefore precached for offline use).

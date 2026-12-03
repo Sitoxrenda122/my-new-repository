@@ -1,6 +1,9 @@
 {
   "id": "physics",
-  "name": { "en": "Physics", "sw": "Fizikia" },
+  "name": {
+    "en": "Physics",
+    "sw": "Fizikia"
+  },
   "level": "olevel",
   "notes": [
     {
@@ -84,42 +87,476 @@
     }
   ],
   "flashcards": [
-    { "q": "SI unit of force", "a": "Newton (N)" },
-    { "q": "SI unit of pressure", "a": "Pascal (Pa)" },
-    { "q": "Density", "a": "Mass per unit volume" },
-    { "q": "Weight", "a": "Force of gravity acting on a body" },
-    { "q": "Upthrust", "a": "Upward force exerted by a fluid" },
-    { "q": "Archimedes' principle", "a": "Upthrust equals weight of fluid displaced" },
-    { "q": "Hooke's law", "a": "Extension proportional to load within elastic limit" },
-    { "q": "Micrometer screw gauge accuracy", "a": "0.01 mm" },
-    { "q": "Speed of light in a vacuum", "a": "About 3 × 10⁸ m/s" },
-    { "q": "Ohm's law", "a": "V = IR at constant temperature" },
-    { "q": "Ammeter", "a": "Measures current; connected in series" },
-    { "q": "Voltmeter", "a": "Measures potential difference; connected in parallel" },
-    { "q": "Refraction", "a": "Bending of light passing between media" },
-    { "q": "Lateral inversion", "a": "Left–right reversal of a plane mirror image" },
-    { "q": "Friction", "a": "Force opposing motion between surfaces in contact" }
+    {
+      "q": "SI unit of force",
+      "a": "Newton (N)"
+    },
+    {
+      "q": "SI unit of pressure",
+      "a": "Pascal (Pa)"
+    },
+    {
+      "q": "Density",
+      "a": "Mass per unit volume"
+    },
+    {
+      "q": "Weight",
+      "a": "Force of gravity acting on a body"
+    },
+    {
+      "q": "Upthrust",
+      "a": "Upward force exerted by a fluid"
+    },
+    {
+      "q": "Archimedes' principle",
+      "a": "Upthrust equals weight of fluid displaced"
+    },
+    {
+      "q": "Hooke's law",
+      "a": "Extension proportional to load within elastic limit"
+    },
+    {
+      "q": "Micrometer screw gauge accuracy",
+      "a": "0.01 mm"
+    },
+    {
+      "q": "Speed of light in a vacuum",
+      "a": "About 3 × 10⁸ m/s"
+    },
+    {
+      "q": "Ohm's law",
+      "a": "V = IR at constant temperature"
+    },
+    {
+      "q": "Ammeter",
+      "a": "Measures current; connected in series"
+    },
+    {
+      "q": "Voltmeter",
+      "a": "Measures potential difference; connected in parallel"
+    },
+    {
+      "q": "Refraction",
+      "a": "Bending of light passing between media"
+    },
+    {
+      "q": "Lateral inversion",
+      "a": "Left–right reversal of a plane mirror image"
+    },
+    {
+      "q": "Friction",
+      "a": "Force opposing motion between surfaces in contact"
+    }
   ],
   "questions": [
-    { "q": "What is the SI unit of mass?", "options": ["Gram", "Newton", "Pound", "Kilogram"], "answer": 3, "explain": "The kilogram is the SI base unit of mass." },
-    { "q": "Which instrument measures the diameter of a thin wire most accurately?", "options": ["Metre rule", "Micrometer screw gauge", "Tape measure", "Vernier caliper"], "answer": 1, "explain": "A micrometer screw gauge reads to 0.01 mm." },
-    { "q": "A block has a mass of 200 g and a volume of 50 cm³. What is its density?", "options": ["0.25 g/cm³", "10 g/cm³", "4 g/cm³", "250 g/cm³"], "answer": 2, "explain": "Density = 200 g ÷ 50 cm³ = 4 g/cm³." },
-    { "q": "What is the weight of a 5 kg mass on Earth? (Take g = 10 N/kg)", "options": ["50 N", "5 N", "0.5 N", "500 N"], "answer": 0, "explain": "W = mg = 5 × 10 = 50 N." },
-    { "q": "Which force opposes motion between two surfaces in contact?", "options": ["Upthrust", "Friction", "Tension", "Weight"], "answer": 1, "explain": "Friction always opposes relative motion between surfaces." },
-    { "q": "A spring stretches 2 cm under a load of 4 N. What is its extension under 10 N, within the elastic limit?", "options": ["5 cm", "4 cm", "2.5 cm", "20 cm"], "answer": 0, "explain": "By Hooke's law, extension = (10 ÷ 4) × 2 cm = 5 cm." },
-    { "q": "A body floats in a liquid when:", "options": ["It has no weight", "Its density is greater than that of the liquid", "The upthrust equals its weight", "The liquid pressure is zero"], "answer": 2, "explain": "By the law of flotation, a floating body's weight equals the upthrust." },
-    { "q": "A stone weighs 10 N in air and 6 N when fully immersed in water. What is the upthrust?", "options": ["16 N", "6 N", "10 N", "4 N"], "answer": 3, "explain": "Upthrust = 10 N − 6 N = 4 N." },
-    { "q": "A force of 100 N acts on an area of 2 m². What pressure does it exert?", "options": ["200 Pa", "0.02 Pa", "50 Pa", "102 Pa"], "answer": 2, "explain": "P = F ÷ A = 100 ÷ 2 = 50 Pa." },
-    { "q": "Pressure in a liquid does NOT depend on the:", "options": ["Depth", "Density of the liquid", "Acceleration due to gravity", "Shape of the container"], "answer": 3, "explain": "P = ρgh, so the shape of the container has no effect." },
-    { "q": "Which instrument is used to measure atmospheric pressure?", "options": ["Barometer", "Hydrometer", "Thermometer", "Ammeter"], "answer": 0, "explain": "A barometer measures atmospheric pressure." },
-    { "q": "A ray of light strikes a plane mirror at an angle of incidence of 30°. What is the angle of reflection?", "options": ["60°", "30°", "90°", "15°"], "answer": 1, "explain": "The angle of reflection equals the angle of incidence." },
-    { "q": "The image formed by a plane mirror is:", "options": ["Real and inverted", "Virtual and laterally inverted", "Real and magnified", "Virtual and diminished"], "answer": 1, "explain": "A plane mirror image is virtual, upright, same size and laterally inverted." },
-    { "q": "The bending of light as it passes from air into glass is called:", "options": ["Reflection", "Diffraction", "Refraction", "Lateral inversion"], "answer": 2, "explain": "Light bends at the boundary because its speed changes." },
-    { "q": "Which observation shows that light travels in straight lines?", "options": ["Formation of a rainbow", "Appearance of a mirage", "Magnification by a lens", "Formation of shadows"], "answer": 3, "explain": "Shadows form because light cannot bend around opaque objects." },
-    { "q": "A potential difference of 12 V is applied across a 4 Ω resistor. What current flows?", "options": ["3 A", "48 A", "0.33 A", "16 A"], "answer": 0, "explain": "I = V ÷ R = 12 ÷ 4 = 3 A." },
-    { "q": "What is the total resistance of a 2 Ω and a 3 Ω resistor connected in series?", "options": ["1.2 Ω", "6 Ω", "1 Ω", "5 Ω"], "answer": 3, "explain": "In series, R = 2 Ω + 3 Ω = 5 Ω." },
-    { "q": "How is an ammeter connected in a circuit?", "options": ["In parallel with the component", "Across the battery terminals only", "In series with the component", "Between the earth and live wires"], "answer": 2, "explain": "An ammeter must carry the same current as the component, so it goes in series." },
-    { "q": "Which of the following is a good conductor of electricity?", "options": ["Copper", "Rubber", "Dry wood", "Plastic"], "answer": 0, "explain": "Copper has free electrons that carry current easily." },
-    { "q": "What is the SI unit of electrical resistance?", "options": ["Ampere", "Ohm", "Volt", "Watt"], "answer": 1, "explain": "Resistance is measured in ohms (Ω)." }
+    {
+      "q": "What is the SI unit of mass?",
+      "options": [
+        "Gram",
+        "Newton",
+        "Pound",
+        "Kilogram"
+      ],
+      "answer": 3,
+      "explain": "The kilogram is the SI base unit of mass."
+    },
+    {
+      "q": "Which instrument measures the diameter of a thin wire most accurately?",
+      "options": [
+        "Metre rule",
+        "Micrometer screw gauge",
+        "Tape measure",
+        "Vernier caliper"
+      ],
+      "answer": 1,
+      "explain": "A micrometer screw gauge reads to 0.01 mm."
+    },
+    {
+      "q": "A block has a mass of 200 g and a volume of 50 cm³. What is its density?",
+      "options": [
+        "0.25 g/cm³",
+        "10 g/cm³",
+        "4 g/cm³",
+        "250 g/cm³"
+      ],
+      "answer": 2,
+      "explain": "Density = 200 g ÷ 50 cm³ = 4 g/cm³."
+    },
+    {
+      "q": "What is the weight of a 5 kg mass on Earth? (Take g = 10 N/kg)",
+      "options": [
+        "50 N",
+        "5 N",
+        "0.5 N",
+        "500 N"
+      ],
+      "answer": 0,
+      "explain": "W = mg = 5 × 10 = 50 N."
+    },
+    {
+      "q": "Which force opposes motion between two surfaces in contact?",
+      "options": [
+        "Upthrust",
+        "Friction",
+        "Tension",
+        "Weight"
+      ],
+      "answer": 1,
+      "explain": "Friction always opposes relative motion between surfaces."
+    },
+    {
+      "q": "A spring stretches 2 cm under a load of 4 N. What is its extension under 10 N, within the elastic limit?",
+      "options": [
+        "5 cm",
+        "4 cm",
+        "2.5 cm",
+        "20 cm"
+      ],
+      "answer": 0,
+      "explain": "By Hooke's law, extension = (10 ÷ 4) × 2 cm = 5 cm."
+    },
+    {
+      "q": "A body floats in a liquid when:",
+      "options": [
+        "It has no weight",
+        "Its density is greater than that of the liquid",
+        "The upthrust equals its weight",
+        "The liquid pressure is zero"
+      ],
+      "answer": 2,
+      "explain": "By the law of flotation, a floating body's weight equals the upthrust."
+    },
+    {
+      "q": "A stone weighs 10 N in air and 6 N when fully immersed in water. What is the upthrust?",
+      "options": [
+        "16 N",
+        "6 N",
+        "10 N",
+        "4 N"
+      ],
+      "answer": 3,
+      "explain": "Upthrust = 10 N − 6 N = 4 N."
+    },
+    {
+      "q": "A force of 100 N acts on an area of 2 m². What pressure does it exert?",
+      "options": [
+        "200 Pa",
+        "0.02 Pa",
+        "50 Pa",
+        "102 Pa"
+      ],
+      "answer": 2,
+      "explain": "P = F ÷ A = 100 ÷ 2 = 50 Pa."
+    },
+    {
+      "q": "Pressure in a liquid does NOT depend on the:",
+      "options": [
+        "Depth",
+        "Density of the liquid",
+        "Acceleration due to gravity",
+        "Shape of the container"
+      ],
+      "answer": 3,
+      "explain": "P = ρgh, so the shape of the container has no effect."
+    },
+    {
+      "q": "Which instrument is used to measure atmospheric pressure?",
+      "options": [
+        "Barometer",
+        "Hydrometer",
+        "Thermometer",
+        "Ammeter"
+      ],
+      "answer": 0,
+      "explain": "A barometer measures atmospheric pressure."
+    },
+    {
+      "q": "A ray of light strikes a plane mirror at an angle of incidence of 30°. What is the angle of reflection?",
+      "options": [
+        "60°",
+        "30°",
+        "90°",
+        "15°"
+      ],
+      "answer": 1,
+      "explain": "The angle of reflection equals the angle of incidence."
+    },
+    {
+      "q": "The image formed by a plane mirror is:",
+      "options": [
+        "Real and inverted",
+        "Virtual and laterally inverted",
+        "Real and magnified",
+        "Virtual and diminished"
+      ],
+      "answer": 1,
+      "explain": "A plane mirror image is virtual, upright, same size and laterally inverted."
+    },
+    {
+      "q": "The bending of light as it passes from air into glass is called:",
+      "options": [
+        "Reflection",
+        "Diffraction",
+        "Refraction",
+        "Lateral inversion"
+      ],
+      "answer": 2,
+      "explain": "Light bends at the boundary because its speed changes."
+    },
+    {
+      "q": "Which observation shows that light travels in straight lines?",
+      "options": [
+        "Formation of a rainbow",
+        "Appearance of a mirage",
+        "Magnification by a lens",
+        "Formation of shadows"
+      ],
+      "answer": 3,
+      "explain": "Shadows form because light cannot bend around opaque objects."
+    },
+    {
+      "q": "A potential difference of 12 V is applied across a 4 Ω resistor. What current flows?",
+      "options": [
+        "3 A",
+        "48 A",
+        "0.33 A",
+        "16 A"
+      ],
+      "answer": 0,
+      "explain": "I = V ÷ R = 12 ÷ 4 = 3 A."
+    },
+    {
+      "q": "What is the total resistance of a 2 Ω and a 3 Ω resistor connected in series?",
+      "options": [
+        "1.2 Ω",
+        "6 Ω",
+        "1 Ω",
+        "5 Ω"
+      ],
+      "answer": 3,
+      "explain": "In series, R = 2 Ω + 3 Ω = 5 Ω."
+    },
+    {
+      "q": "How is an ammeter connected in a circuit?",
+      "options": [
+        "In parallel with the component",
+        "Across the battery terminals only",
+        "In series with the component",
+        "Between the earth and live wires"
+      ],
+      "answer": 2,
+      "explain": "An ammeter must carry the same current as the component, so it goes in series."
+    },
+    {
+      "q": "Which of the following is a good conductor of electricity?",
+      "options": [
+        "Copper",
+        "Rubber",
+        "Dry wood",
+        "Plastic"
+      ],
+      "answer": 0,
+      "explain": "Copper has free electrons that carry current easily."
+    },
+    {
+      "q": "What is the SI unit of electrical resistance?",
+      "options": [
+        "Ampere",
+        "Ohm",
+        "Volt",
+        "Watt"
+      ],
+      "answer": 1,
+      "explain": "Resistance is measured in ohms (Ω)."
+    }
+  ],
+  "short": [
+    {
+      "q": "(a) Define the least count of a measuring instrument. (b) State the least count of a vernier caliper. (c) When measuring the diameter of a test tube, the zero of the vernier scale lies between 2.3 cm and 2.4 cm on the main scale, and the 6th vernier division coincides with a main scale division. Find the diameter of the test tube.",
+      "points": [
+        "Least count is the smallest reading that can be measured accurately by an instrument.",
+        "Least count of a vernier caliper = 0.01 cm (0.1 mm).",
+        "Main scale reading = 2.3 cm.",
+        "Vernier scale reading = 6 × 0.01 = 0.06 cm.",
+        "Diameter = 2.3 + 0.06 = 2.36 cm."
+      ]
+    },
+    {
+      "q": "(a) Define friction. (b) Give two advantages and two disadvantages of friction. (c) State three methods of reducing friction in machines.",
+      "points": [
+        "Friction is the force that opposes relative motion between two surfaces in contact.",
+        "Advantage: friction enables us to walk without slipping.",
+        "Advantage: friction enables brakes of bicycles and cars to stop them (also writing, lighting a match).",
+        "Disadvantage: friction causes wear and tear of moving parts.",
+        "Disadvantage: friction produces heat, wasting energy and lowering efficiency of machines.",
+        "Lubrication with oil or grease.",
+        "Using ball bearings or rollers.",
+        "Streamlining or polishing the surfaces."
+      ]
+    },
+    {
+      "q": "A stone weighs 2.5 N in air and 2.0 N when fully immersed in water. (Density of water = 1000 kg/m³, g = 10 N/kg.) (a) State Archimedes' principle. (b) Calculate: (i) the upthrust on the stone (ii) the volume of the stone (iii) the relative density of the stone.",
+      "points": [
+        "Archimedes' principle: when a body is wholly or partially immersed in a fluid, it experiences an upthrust equal to the weight of fluid displaced.",
+        "Upthrust = 2.5 − 2.0 = 0.5 N.",
+        "Volume = upthrust ÷ (ρg) = 0.5 ÷ (1000 × 10).",
+        "Volume = 5 × 10⁻⁵ m³.",
+        "Relative density = weight in air ÷ upthrust = 2.5 ÷ 0.5.",
+        "Relative density = 5 (no unit)."
+      ]
+    },
+    {
+      "q": "(a) Define pressure and state its SI unit. (b) A water tank at a school in Dodoma is 5 m deep and full of water. Calculate the pressure due to the water at the bottom of the tank. (Density of water = 1000 kg/m³, g = 10 N/kg.) (c) Explain why the walls of a dam are made thicker at the bottom than at the top.",
+      "points": [
+        "Pressure is force acting normally per unit area.",
+        "SI unit is the pascal (Pa) or N/m².",
+        "P = hρg.",
+        "P = 5 × 1000 × 10.",
+        "P = 50 000 Pa (5 × 10⁴ Pa).",
+        "Pressure in a liquid increases with depth.",
+        "The thicker base withstands the greater water pressure at the bottom of the dam."
+      ]
+    },
+    {
+      "q": "(a) State the two laws of reflection of light. (b) Give four characteristics of an image formed by a plane mirror. (c) State two uses of plane mirrors.",
+      "points": [
+        "The incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane.",
+        "The angle of incidence is equal to the angle of reflection.",
+        "The image is virtual (cannot be formed on a screen).",
+        "The image is upright (erect).",
+        "The image is the same size as the object.",
+        "The image is laterally inverted.",
+        "The image is as far behind the mirror as the object is in front.",
+        "Uses: dressing mirrors, periscopes, kaleidoscopes, or in shops to make rooms look bigger."
+      ]
+    },
+    {
+      "q": "A 3 Ω resistor and a 6 Ω resistor are connected in parallel. This combination is connected in series with a 4 Ω resistor across a 12 V battery of negligible internal resistance. Calculate: (a) the effective resistance of the circuit (b) the current drawn from the battery (c) the potential difference across the 4 Ω resistor (d) the current through the 3 Ω resistor.",
+      "points": [
+        "Parallel resistance: 1/R = 1/3 + 1/6, so R = 2 Ω.",
+        "Total resistance = 2 + 4 = 6 Ω.",
+        "Current I = V ÷ R = 12 ÷ 6 = 2 A.",
+        "P.d. across 4 Ω = 2 × 4 = 8 V.",
+        "P.d. across the parallel combination = 12 − 8 = 4 V.",
+        "Current in 3 Ω = 4 ÷ 3 ≈ 1.33 A."
+      ]
+    },
+    {
+      "q": "(a) Define linear expansivity of a solid. (b) A steel railway line is laid in sections each 20 m long. Calculate the increase in length of one section when the temperature rises by 30 °C. (Linear expansivity of steel = 1.2 × 10⁻⁵ K⁻¹.) (c) State two applications of expansion of solids.",
+      "points": [
+        "Linear expansivity is the increase in length per unit original length per one degree (kelvin) rise in temperature.",
+        "ΔL = α × L × Δθ.",
+        "ΔL = 1.2 × 10⁻⁵ × 20 × 30.",
+        "ΔL = 7.2 × 10⁻³ m (7.2 mm).",
+        "Gaps are therefore left between rail sections to allow expansion.",
+        "Applications: bimetallic strip in thermostats or fire alarms; fitting steel tyres on wheels; riveting."
+      ]
+    },
+    {
+      "q": "(a) Differentiate speed from velocity. (b) A bus starts from rest at Ubungo terminal and accelerates uniformly to a velocity of 20 m/s in 5 s. Calculate: (i) its acceleration (ii) the distance covered in this time.",
+      "points": [
+        "Speed is distance moved per unit time; it is a scalar quantity.",
+        "Velocity is displacement per unit time (speed in a specified direction); it is a vector quantity.",
+        "a = (v − u) ÷ t = (20 − 0) ÷ 5.",
+        "a = 4 m/s².",
+        "s = ut + ½at² = 0 + ½ × 4 × 5².",
+        "s = 50 m."
+      ]
+    },
+    {
+      "q": "(a) Define work and state its SI unit. (b) An electric pump lifts 500 kg of water into a tank 10 m above the ground in 50 s. Calculate: (i) the work done by the pump (ii) the power of the pump. (g = 10 N/kg)",
+      "points": [
+        "Work is done when a force moves a body in the direction of the force; work = force × distance.",
+        "SI unit of work is the joule (J).",
+        "Weight of water = mg = 500 × 10 = 5000 N.",
+        "Work = mgh = 5000 × 10 = 50 000 J.",
+        "Power = work ÷ time = 50 000 ÷ 50.",
+        "Power = 1000 W (1 kW)."
+      ]
+    },
+    {
+      "q": "(a) What is an echo? (b) A student standing 170 m from a cliff claps her hands and hears the echo 1.0 s later. Calculate the speed of sound in air. (c) State two applications of echoes.",
+      "points": [
+        "An echo is a reflected sound heard after the original sound.",
+        "Total distance travelled by sound = 2 × 170 = 340 m.",
+        "Speed = distance ÷ time = 340 ÷ 1.0.",
+        "Speed of sound = 340 m/s.",
+        "Application: echo sounding (sonar) to measure the depth of the sea or locate fish shoals.",
+        "Application: ultrasound scanning in hospitals, or navigation by bats."
+      ]
+    }
+  ],
+  "long": [
+    {
+      "q": "(a) Define mechanical advantage, velocity ratio and efficiency of a machine. (b) A pulley system with a velocity ratio of 4 is used at a construction site to lift a load of 800 N through a height of 2 m using an effort of 250 N. Calculate: (i) the mechanical advantage (ii) the efficiency (iii) the work done by the effort. (c) Give two reasons why the efficiency of a pulley system is always less than 100%.",
+      "points": [
+        "Mechanical advantage is the ratio of load to effort.",
+        "Velocity ratio is the ratio of distance moved by effort to distance moved by load.",
+        "Efficiency is the ratio of work output to work input, expressed as a percentage.",
+        "MA = 800 ÷ 250 = 3.2.",
+        "Efficiency = (MA ÷ VR) × 100% = (3.2 ÷ 4) × 100% = 80%.",
+        "Effort distance = VR × load distance = 4 × 2 = 8 m.",
+        "Work done by effort = 250 × 8 = 2000 J.",
+        "Friction in the pulley bearings wastes some work as heat.",
+        "Work is wasted in lifting the lower (moving) pulley block and the rope."
+      ]
+    },
+    {
+      "q": "(a) State the principle on which a transformer works and explain why it cannot work with d.c. (b) A transformer steps down the 240 V mains to 12 V for a phone charger. The primary coil has 2000 turns. Calculate: (i) the number of turns in the secondary coil (ii) the primary current if the secondary current is 2 A, assuming the transformer is ideal. (c) Explain three causes of energy loss in a transformer and how each is reduced.",
+      "points": [
+        "A transformer works on the principle of electromagnetic (mutual) induction.",
+        "D.c. produces a constant magnetic flux, so no e.m.f. is induced in the secondary coil.",
+        "Ns/Np = Vs/Vp, so Ns = 2000 × 12 ÷ 240.",
+        "Ns = 100 turns.",
+        "For an ideal transformer VpIp = VsIs, so Ip = (12 × 2) ÷ 240 = 0.1 A.",
+        "Eddy currents in the core cause heating; reduced by using a laminated core.",
+        "Hysteresis loss from repeated magnetisation of the core; reduced by using a soft iron core.",
+        "Resistance of the copper coils causes heating; reduced by using thick copper wires.",
+        "Flux leakage; reduced by winding the secondary coil on top of the primary coil."
+      ]
+    },
+    {
+      "q": "Explain how the design of a vacuum flask keeps hot tea hot for a long time.",
+      "points": [
+        "Introduction: heat is transferred by conduction, convection and radiation; a vacuum flask is designed to reduce all three.",
+        "The flask has a double-walled glass vessel with a vacuum between the walls.",
+        "The vacuum prevents heat loss by conduction because conduction needs a material medium.",
+        "The vacuum prevents heat loss by convection because there are no fluid particles to circulate.",
+        "The inner surfaces of the walls are silvered; they reflect radiant heat back into the tea.",
+        "The silvered outer surface is a poor emitter, reducing heat lost by radiation.",
+        "The stopper is made of cork or plastic, a poor conductor, reducing conduction and preventing convection through the top.",
+        "The glass vessel rests on insulating pads (cork/felt) which reduce conduction to the outer case.",
+        "Glass is itself a poor conductor of heat.",
+        "Conclusion: by reducing conduction, convection and radiation, the flask keeps hot liquids hot (and cold liquids cold)."
+      ]
+    },
+    {
+      "q": "A household in Mwanza uses four 60 W bulbs for 6 hours each day and a 1000 W electric iron for 1 hour each day, on a 230 V supply. (a) Calculate the electrical energy used per day in kWh. (b) Calculate the cost of electricity for 30 days if one unit costs Tsh 350. (c) Calculate the current drawn by the iron and suggest a suitable fuse from 3 A, 5 A and 13 A. (d) Explain why the iron should be earthed.",
+      "points": [
+        "Energy used by bulbs = 4 × 60 × 6 = 1440 Wh = 1.44 kWh per day.",
+        "Energy used by iron = 1000 W × 1 h = 1 kWh per day.",
+        "Total energy per day = 1.44 + 1 = 2.44 kWh.",
+        "Energy in 30 days = 2.44 × 30 = 73.2 kWh (units).",
+        "Cost = 73.2 × 350 = Tsh 25 620.",
+        "Current I = P ÷ V = 1000 ÷ 230 ≈ 4.3 A.",
+        "A 5 A fuse is suitable, just above the normal working current.",
+        "Earthing the metal body provides a low-resistance path for current to flow to earth if a live wire touches the casing.",
+        "The large current then blows the fuse, preventing electric shock to the user."
+      ]
+    },
+    {
+      "q": "(a) Define the principal focus of a converging lens. (b) An object is placed 20 cm in front of a converging lens of focal length 15 cm. Using the lens formula, calculate: (i) the image distance (ii) the magnification. (c) State three characteristics of the image formed. (d) Name one optical instrument that uses a converging lens in this way.",
+      "points": [
+        "Principal focus is the point on the principal axis where rays parallel and close to the axis converge after refraction through the lens.",
+        "Lens formula: 1/f = 1/u + 1/v, so 1/v = 1/15 − 1/20.",
+        "1/v = (4 − 3) ÷ 60 = 1/60.",
+        "Image distance v = 60 cm (on the opposite side of the lens).",
+        "Magnification m = v ÷ u = 60 ÷ 20 = 3.",
+        "The image is real.",
+        "The image is inverted.",
+        "The image is magnified (three times the size of the object).",
+        "Instrument: projector (slide or film projector)."
+      ]
+    }
   ]
 }
